@@ -1,0 +1,3357 @@
+{
+ "https://github.com/sindresorhus/awesome-nodejs#readme": {
+  "name_zh": "Node.js 精选资源",
+  "desc_zh": "收录 Node.js 相关的包资源与学习资料，涵盖开发、测试、部署等主题。",
+  "usage_zh": "适合 Node.js 开发者按类别查找优质库和工具，快速选型与学习。"
+ },
+ "https://github.com/bcoe/awesome-cross-platform-nodejs#readme": {
+  "name_zh": "Cross-Platform Node.js 精选资源",
+  "desc_zh": "收录在 Node.js 上编写跨平台代码的库、工具与最佳实践资源。",
+  "usage_zh": "适合需要让 Node.js 程序兼容 Windows、macOS、Linux 的开发者查阅。"
+ },
+ "https://github.com/dypsilon/frontend-dev-bookmarks#readme": {
+  "name_zh": "前端开发精选资源",
+  "desc_zh": "人工整理的前端 Web 开发资源合集，覆盖各类前端开发主题。",
+  "usage_zh": "适合前端开发者按主题查找学习资料、工具和优质文章。"
+ },
+ "https://github.com/vsouza/awesome-ios#readme": {
+  "name_zh": "iOS 精选资源",
+  "desc_zh": "收录 iOS 开发相关的库、框架、工具与教程等优质资源。",
+  "usage_zh": "适合 iOS 开发者查找框架组件、开发工具和学习资料。"
+ },
+ "https://github.com/JStumpp/awesome-android#readme": {
+  "name_zh": "Android 精选资源",
+  "desc_zh": "收录 Android 开发所需的库、工具、教程等精选资源。",
+  "usage_zh": "适合 Android 开发者按类别查找类库、工具和学习资料。"
+ },
+ "https://github.com/weblancaster/awesome-IoT-hybrid#readme": {
+  "name_zh": "IoT 与混合应用精选资源",
+  "desc_zh": "收录物联网与混合应用相关的框架、工具、资源和视频。",
+  "usage_zh": "适合物联网与混合应用开发者查找框架和工具资源。"
+ },
+ "https://github.com/sindresorhus/awesome-electron#readme": {
+  "name_zh": "Electron 精选资源",
+  "desc_zh": "收录用 JavaScript/HTML/CSS 构建跨平台桌面应用的 Electron 相关资源。",
+  "usage_zh": "适合用 Electron 开发桌面应用的开发者查找库、工具与示例。"
+ },
+ "https://github.com/busterc/awesome-cordova#readme": {
+  "name_zh": "Cordova 精选资源",
+  "desc_zh": "收录 Cordova 混合应用开发相关的插件、工具与资源。",
+  "usage_zh": "适合用 Cordova 开发混合应用的开发者查找插件和工具。"
+ },
+ "https://github.com/jondot/awesome-react-native#readme": {
+  "name_zh": "React Native 精选资源",
+  "desc_zh": "收录 React Native 开发 iOS 与 Android 原生应用的库、工具和学习资源。",
+  "usage_zh": "适合 React Native 开发者查找组件库、工具和参考资料。"
+ },
+ "https://github.com/Friz-zy/awesome-linux-containers#readme": {
+  "name_zh": "Linux 容器精选资源",
+  "desc_zh": "收录 Linux 容器相关的框架、库和软件等精选资源。",
+  "usage_zh": "适合运维和开发者了解和选用 Linux 容器技术方案。"
+ },
+ "https://github.com/zoidbergwill/awesome-ebpf#readme": {
+  "name_zh": "eBPF 精选资源",
+  "desc_zh": "收录 eBPF 相关的工具、教程、论文和项目资源。",
+  "usage_zh": "适合想用 eBPF 做 Linux 跟踪、监控与网络编程的开发者查阅。"
+ },
+ "https://github.com/PandaFoss/Awesome-Arch#readme": {
+  "name_zh": "Arch Linux 精选资源",
+  "desc_zh": "收录基于 Arch Linux 的发行版、项目与相关资源。",
+  "usage_zh": "适合 Arch Linux 用户发现衍生发行版、工具和社区项目。"
+ },
+ "https://github.com/AppImageCommunity/awesome-appimage#readme": {
+  "name_zh": "AppImage 精选资源",
+  "desc_zh": "收录 AppImage 打包格式相关的工具、文档与应用资源。",
+  "usage_zh": "适合想把应用打包成单文件在多个 Linux 发行版运行的开发者查阅。"
+ },
+ "https://github.com/aorumbayev/awesome-omarchy#readme": {
+  "name_zh": "Omarchy 精选资源",
+  "desc_zh": "收录 Omarchy（Arch Linux + Hyprland 桌面环境）相关的配置、工具与资源。",
+  "usage_zh": "适合使用或想尝试 Omarchy 桌面环境的用户查找配置和扩展。"
+ },
+ "https://github.com/agarrharr/awesome-macos-screensavers#readme": {
+  "name_zh": "macOS 屏保精选资源",
+  "desc_zh": "收录 macOS 平台各类屏幕保护程序的精选清单。",
+  "usage_zh": "适合 Mac 用户挑选和安装有趣、美观的屏幕保护程序。"
+ },
+ "https://github.com/jaywcjlove/awesome-mac#readme": {
+  "name_zh": "macOS 软件精选资源",
+  "desc_zh": "按分类系统整理的高质量 macOS 软件合集，便于查找和使用。",
+  "usage_zh": "适合 Mac 用户按类别挑选优质软件，提升工作效率。"
+ },
+ "https://github.com/serhii-londar/open-source-mac-os-apps#readme": {
+  "name_zh": "macOS 开源应用精选资源",
+  "desc_zh": "收录 macOS 平台的优秀开源应用程序清单。",
+  "usage_zh": "适合 Mac 用户寻找开源替代软件，也方便开发者学习参考。"
+ },
+ "https://github.com/yenchenlin/awesome-watchos#readme": {
+  "name_zh": "watchOS 精选资源",
+  "desc_zh": "收录 Apple Watch 的 watchOS 开发相关的库、工具与教程资源。",
+  "usage_zh": "适合 watchOS 应用开发者查找框架、工具和学习资料。"
+ },
+ "https://github.com/deephacks/awesome-jvm#readme": {
+  "name_zh": "JVM 精选资源",
+  "desc_zh": "收录与 JVM 性能相关的工具、库和资料等精选资源。",
+  "usage_zh": "适合 Java 开发者做 JVM 性能调优和监控时查找工具与资料。"
+ },
+ "https://github.com/mailtoharshit/awesome-salesforce#readme": {
+  "name_zh": "Salesforce 精选资源",
+  "desc_zh": "收录 Salesforce 平台相关的开发资源、工具与学习资料。",
+  "usage_zh": "适合 Salesforce 开发者和管理员查找平台资源与学习材料。"
+ },
+ "https://github.com/donnemartin/awesome-aws#readme": {
+  "name_zh": "AWS 精选资源",
+  "desc_zh": "收录 AWS 相关的库、开源项目、指南、博客等资源。",
+  "usage_zh": "适合使用 AWS 的开发者与运维查找工具、指南和开源项目。"
+ },
+ "https://github.com/0pandadev/awesome-windows#readme": {
+  "name_zh": "Windows 精选资源",
+  "desc_zh": "收录 Windows 平台的软件、工具与开发资源等精选内容。",
+  "usage_zh": "适合 Windows 用户查找优质软件和系统工具。"
+ },
+ "https://github.com/hlaueriksson/awesome-powertoys-run-plugins#readme": {
+  "name_zh": "PowerToys Run 插件精选资源",
+  "desc_zh": "收录 Windows 快速启动器 PowerToys Run 的社区插件清单。",
+  "usage_zh": "适合 PowerToys 用户挑选安装插件，扩展快速启动器功能。"
+ },
+ "https://github.com/ipfs/awesome-ipfs#readme": {
+  "name_zh": "IPFS 精选资源",
+  "desc_zh": "收录 IPFS 点对点超媒体协议相关的工具、应用与资源。",
+  "usage_zh": "适合想了解或基于 IPFS 开发分布式应用的开发者查阅。"
+ },
+ "https://github.com/fuse-compound/awesome-fuse#readme": {
+  "name_zh": "Fuse 精选资源",
+  "desc_zh": "收录 Fuse 移动开发工具相关的库、工具与学习资源。",
+  "usage_zh": "适合使用 Fuse 工具进行移动应用开发的开发者查阅。"
+ },
+ "https://github.com/ianstormtaylor/awesome-heroku#readme": {
+  "name_zh": "Heroku 精选资源",
+  "desc_zh": "收录 Heroku 云平台相关的工具、插件与部署资源。",
+  "usage_zh": "适合在 Heroku 上部署应用的开发者查找工具和最佳实践。"
+ },
+ "https://github.com/thibmaek/awesome-raspberry-pi#readme": {
+  "name_zh": "树莓派精选资源",
+  "desc_zh": "收录树莓派相关的操作系统、项目、工具与教程资源。",
+  "usage_zh": "适合树莓派玩家和开发者找项目灵感、系统镜像和工具。"
+ },
+ "https://github.com/fregante/Awesome-WebExtensions#readme": {
+  "name_zh": "WebExtensions 精选资源",
+  "desc_zh": "收录跨浏览器扩展开发相关的库、工具、文档与示例。",
+  "usage_zh": "适合浏览器扩展开发者查找跨浏览器兼容的库和开发资料。"
+ },
+ "https://github.com/vitalets/awesome-smart-tv#readme": {
+  "name_zh": "智能电视精选资源",
+  "desc_zh": "收录为不同智能电视平台开发应用的框架、工具与资源。",
+  "usage_zh": "适合智能电视应用开发者了解各 TV 平台并查找开发资源。"
+ },
+ "https://github.com/Kazhnuz/awesome-gnome#readme": {
+  "name_zh": "GNOME 精选资源",
+  "desc_zh": "收录 GNOME 桌面环境相关的应用、扩展、主题与工具资源。",
+  "usage_zh": "适合 GNOME 用户美化桌面、查找应用和扩展。"
+ },
+ "https://github.com/francoism90/awesome-kde#readme": {
+  "name_zh": "KDE 精选资源",
+  "desc_zh": "收录 KDE 社区相关的应用、主题、工具与开发资源。",
+  "usage_zh": "适合 KDE Plasma 用户查找应用、美化桌面和定制体验。"
+ },
+ "https://github.com/quozd/awesome-dotnet#readme": {
+  "name_zh": ".NET 精选资源",
+  "desc_zh": "收录 .NET 相关的库、工具、框架和软件等精选资源。",
+  "usage_zh": "适合 .NET 开发者按类别查找类库、框架和开发工具。"
+ },
+ "https://github.com/thangchung/awesome-dotnet-core#readme": {
+  "name_zh": ".NET Core 精选资源",
+  "desc_zh": "收录 .NET Core 相关的库、工具、框架和软件等精选资源。",
+  "usage_zh": "适合 .NET Core 开发者查找类库、框架和开发工具。"
+ },
+ "https://github.com/ironcev/awesome-roslyn#readme": {
+  "name_zh": "Roslyn 精选资源",
+  "desc_zh": "收录 C# 与 VB.NET 的 Roslyn 编译器与代码分析 API 相关资源。",
+  "usage_zh": "适合做 C# 代码分析、编译器扩展和开发工具的开发者查阅。"
+ },
+ "https://github.com/jonleibowitz/awesome-digitalocean#readme": {
+  "name_zh": "DigitalOcean 精选资源",
+  "desc_zh": "收录 DigitalOcean 云平台相关的工具、教程与社区资源。",
+  "usage_zh": "适合使用 DigitalOcean 的开发者查找工具、教程和最佳实践。"
+ },
+ "https://github.com/Solido/awesome-flutter#readme": {
+  "name_zh": "Flutter 精选资源",
+  "desc_zh": "收录 Flutter 开发相关的库、工具、教程与示例资源。",
+  "usage_zh": "适合 Flutter 开发者查找组件库、学习资料和开发工具。"
+ },
+ "https://github.com/frenck/awesome-home-assistant#readme": {
+  "name_zh": "Home Assistant 精选资源",
+  "desc_zh": "收录开源家庭自动化平台 Home Assistant 相关的插件、教程与资源。",
+  "usage_zh": "适合智能家居玩家配置 Home Assistant 时查找集成和灵感。"
+ },
+ "https://github.com/victorshinya/awesome-ibmcloud#readme": {
+  "name_zh": "IBM Cloud 精选资源",
+  "desc_zh": "收录 IBM Cloud 平台相关的工具、SDK、服务与开发资源。",
+  "usage_zh": "适合使用 IBM Cloud 的开发者查找工具和服务资料。"
+ },
+ "https://github.com/jthegedus/awesome-firebase#readme": {
+  "name_zh": "Firebase 精选资源",
+  "desc_zh": "收录 Google Firebase 应用开发平台相关的库、工具与资源。",
+  "usage_zh": "适合使用 Firebase 开发应用的开发者查找工具和学习资料。"
+ },
+ "https://github.com/adafruit/awesome-adafruitio#readme": {
+  "name_zh": "Adafruit IO 精选资源",
+  "desc_zh": "收录 Adafruit IO 数据可视化与存储平台相关的项目与资源。",
+  "usage_zh": "适合物联网开发者用 Adafruit IO 接入设备、存储和展示数据。"
+ },
+ "https://github.com/irazasyed/awesome-cloudflare#readme": {
+  "name_zh": "Cloudflare 精选资源",
+  "desc_zh": "收录 Cloudflare 的 CDN、DNS、防护等服务相关的工具与资源。",
+  "usage_zh": "适合使用 Cloudflare 的站长与开发者查找工具、指南和集成方案。"
+ },
+ "https://github.com/ravirupareliya/awesome-actions-on-google#readme": {
+  "name_zh": "Actions on Google 精选资源",
+  "desc_zh": "收录 Google Assistant 开发者平台相关的工具、库与教程资源。",
+  "usage_zh": "适合为 Google Assistant 开发语音应用的开发者查阅资料。"
+ },
+ "https://github.com/agucova/awesome-esp#readme": {
+  "name_zh": "ESP 精选资源",
+  "desc_zh": "收录 ESP 系列低成本 WiFi 微控制器相关的项目、工具与资源。",
+  "usage_zh": "适合用 ESP 做物联网项目的开发者查找固件、工具和灵感。"
+ },
+ "https://github.com/denolib/awesome-deno#readme": {
+  "name_zh": "Deno 精选资源",
+  "desc_zh": "收录 Deno JavaScript/TypeScript 运行时相关的模块、工具与资源。",
+  "usage_zh": "适合 Deno 开发者查找模块、学习资料和开发工具。"
+ },
+ "https://github.com/balintkissdev/awesome-dos#readme": {
+  "name_zh": "DOS 精选资源",
+  "desc_zh": "收录 DOS 系统相关的游戏、开发工具、模拟器与历史资料。",
+  "usage_zh": "适合复古计算爱好者和 DOS 游戏开发者查找资料与工具。"
+ },
+ "https://github.com/nix-community/awesome-nix#readme": {
+  "name_zh": "Nix 精选资源",
+  "desc_zh": "收录 Nix 包管理器相关的工具、教程、模块与社区资源。",
+  "usage_zh": "适合想用 Nix 实现可复现包管理的开发者和运维查阅。"
+ },
+ "https://github.com/stn1slv/awesome-integration#readme": {
+  "name_zh": "系统集成精选资源",
+  "desc_zh": "收录 IT 系统集成相关的工具、协议、标准与解决方案资源。",
+  "usage_zh": "适合做系统集成的工程师查找集成工具、协议和方案参考。"
+ },
+ "https://github.com/naimo84/awesome-nodered#readme": {
+  "name_zh": "Node-RED 精选资源",
+  "desc_zh": "收录 Node-RED 流程编排工具相关的节点库、教程与资源。",
+  "usage_zh": "适合用 Node-RED 连接硬件、API 与在线服务的用户找节点和教程。"
+ },
+ "https://github.com/zenitysec/awesome-low-code#readme": {
+  "name_zh": "低代码精选资源",
+  "desc_zh": "收录低代码开发平台相关的工具、框架与学习资源。",
+  "usage_zh": "适合业务人员和技术团队挑选低代码平台并快速搭建应用。"
+ },
+ "https://github.com/riderx/awesome-capacitor#readme": {
+  "name_zh": "Capacitor 精选资源",
+  "desc_zh": "收录 Capacitor 跨平台 Web Native 应用运行时相关的插件与工具。",
+  "usage_zh": "适合用 Capacitor 构建 Web Native 应用的开发者查找插件和工具。"
+ },
+ "https://github.com/Esri/awesome-arcgis-developer#readme": {
+  "name_zh": "ArcGIS 开发者精选资源",
+  "desc_zh": "面向开发者的 ArcGIS 地图与位置分析平台资源，涵盖 API、SDK、工具与教程。",
+  "usage_zh": "适合需要在应用中集成地图与地理分析功能的开发者，按需查找 SDK 与示例。"
+ },
+ "https://github.com/dotintent/awesome-ble#readme": {
+  "name_zh": "蓝牙低功耗（BLE）精选资源",
+  "desc_zh": "收录蓝牙低功耗协议相关的库、工具与教程，适用于 IoT 与可穿戴等低功耗场景。",
+  "usage_zh": "适合开发物联网或可穿戴设备的工程师，查找 BLE 开发库与调试工具。"
+ },
+ "https://github.com/MartinZikmund/awesome-uno-platform#readme": {
+  "name_zh": "Uno Platform 精选资源",
+  "desc_zh": "Uno Platform 跨平台 .NET UI 框架的库、示例与工具资源合集。",
+  "usage_zh": "适合用 .NET 做跨平台应用的开发者，查找控件、示例与最佳实践。"
+ },
+ "https://github.com/xavidop/awesome-firebase-genkit#readme": {
+  "name_zh": "Firebase Genkit 精选资源",
+  "desc_zh": "Firebase Genkit 框架的资源合集，用于构建 AI 驱动的应用与功能。",
+  "usage_zh": "适合用 Genkit 开发 AI 功能的工程师，查找文档、插件与示例。"
+ },
+ "https://github.com/shano/awesome-backstage#readme": {
+  "name_zh": "Backstage 精选资源",
+  "desc_zh": "Backstage 内部开发者门户平台的插件、工具与教程资源合集。",
+  "usage_zh": "适合搭建内部开发者门户的团队，查找插件与集成方案。"
+ },
+ "https://github.com/sorrycc/awesome-javascript#readme": {
+  "name_zh": "JavaScript 精选资源",
+  "desc_zh": "收录浏览器端 JavaScript 库、资源与优秀项目，覆盖前端开发各类场景。",
+  "usage_zh": "适合前端开发者按类别查找浏览器端 JS 库与工具。"
+ },
+ "https://github.com/wbinnssmith/awesome-promises#readme": {
+  "name_zh": "Promises 精选资源",
+  "desc_zh": "收录 JavaScript Promise 相关的实用资源，含教程、规范与工具库。",
+  "usage_zh": "适合 JS 开发者深入学习异步编程，查找 Promise 相关资料。"
+ },
+ "https://github.com/standard/awesome-standard#readme": {
+  "name_zh": "Standard Style 精选资源",
+  "desc_zh": "JavaScript Standard 风格规范与配套 linter 的相关资源合集。",
+  "usage_zh": "适合想统一 JS 代码风格的团队，了解规范用法与 lint 配置。"
+ },
+ "https://github.com/bolshchikov/js-must-watch#readme": {
+  "name_zh": "JavaScript 必看演讲精选资源",
+  "desc_zh": "收录关于 JavaScript 的必看演讲视频，涵盖语言核心与工程实践。",
+  "usage_zh": "适合 JS 开发者观看经典演讲提升技术视野与语言理解。"
+ },
+ "https://github.com/loverajoel/jstips#readme": {
+  "name_zh": "JS Tips 精选资源",
+  "desc_zh": "收集实用的 JavaScript 技巧，每条简短可上手。",
+  "usage_zh": "适合 JS 开发者日常浏览小技巧，改进代码写法。"
+ },
+ "https://github.com/Kikobeats/awesome-network-js#readme": {
+  "name_zh": "JS 网络层精选资源",
+  "desc_zh": "收录用纯 JavaScript 编写的网络层资源，覆盖网络请求与协议相关工具。",
+  "usage_zh": "适合需要在 Node 或浏览器中处理网络任务的开发者查找工具。"
+ },
+ "https://github.com/parro-it/awesome-micro-npm-packages#readme": {
+  "name_zh": "微型 npm 包精选资源",
+  "desc_zh": "收录小而专、功能单一的 npm 微型包，按用途分类整理。",
+  "usage_zh": "适合 Node 开发者按需挑选小型专用包，避免引入臃肿依赖。"
+ },
+ "https://github.com/feross/awesome-mad-science#readme": {
+  "name_zh": "Mad Science npm 包精选资源",
+  "desc_zh": "收录听起来不可思议却真实存在的 npm 模块，充满创意的实验性项目。",
+  "usage_zh": "适合想探索 npm 生态新奇项目的开发者浏览灵感。"
+ },
+ "https://github.com/maxogden/maintenance-modules#readme": {
+  "name_zh": "维护类 npm 模块精选资源",
+  "desc_zh": "收录用于 npm 包维护的模块，帮助管理版本、更新与发布流程。",
+  "usage_zh": "适合 npm 包维护者查找自动化维护与发布工具。"
+ },
+ "https://github.com/sindresorhus/awesome-npm#readme": {
+  "name_zh": "npm 精选资源",
+  "desc_zh": "收录 npm 相关资源与技巧，覆盖包管理、配置与常见问题。",
+  "usage_zh": "适合 Node 开发者提升 npm 使用效率，查找技巧与工具。"
+ },
+ "https://github.com/avajs/awesome-ava#readme": {
+  "name_zh": "AVA 精选资源",
+  "desc_zh": "收录 AVA 测试运行器相关的资源，含插件、教程与示例。",
+  "usage_zh": "适合使用 AVA 写测试的 JS 开发者查找最佳实践。"
+ },
+ "https://github.com/dustinspecker/awesome-eslint#readme": {
+  "name_zh": "ESLint 精选资源",
+  "desc_zh": "收录 ESLint 插件、配置与预设等资源，按类别整理。",
+  "usage_zh": "适合前端工程师按项目需求挑选 ESLint 插件与配置。"
+ },
+ "https://github.com/stoeffel/awesome-fp-js#readme": {
+  "name_zh": "JS 函数式编程精选资源",
+  "desc_zh": "收录 JavaScript 函数式编程相关的库、文章与教程。",
+  "usage_zh": "适合想在 JS 中实践函数式编程的开发者系统学习。"
+ },
+ "https://github.com/sindresorhus/awesome-observables#readme": {
+  "name_zh": "Observables 精选资源",
+  "desc_zh": "收录 Observable 相关资源，Observable 是随时间到达的数据集合。",
+  "usage_zh": "适合学习响应式编程的 JS 开发者查找库与教程。"
+ },
+ "https://github.com/RyanZim/awesome-npm-scripts#readme": {
+  "name_zh": "npm scripts 精选资源",
+  "desc_zh": "收录 npm scripts 相关资源，介绍用 npm 作为构建工具的用法与技巧。",
+  "usage_zh": "适合想用 npm scripts 替代复杂构建工具的开发者学习。"
+ },
+ "https://github.com/30-seconds/30-seconds-of-code#readme": {
+  "name_zh": "30 Seconds of Code 精选资源",
+  "desc_zh": "收录 30 秒内即可看懂的代码片段，短小实用、便于速查。",
+  "usage_zh": "适合开发者快速查找可复用的代码片段与写法。"
+ },
+ "https://github.com/Richienb/awesome-ponyfills#readme": {
+  "name_zh": "Ponyfills 精选资源",
+  "desc_zh": "收录 ponyfill 资源，与 polyfill 类似但不覆盖原生 API。",
+  "usage_zh": "适合需要跨环境兼容又不污染原生 API 的开发者查找方案。"
+ },
+ "https://github.com/matteocrippa/awesome-swift#readme": {
+  "name_zh": "Swift 精选资源",
+  "desc_zh": "收录苹果 Swift 语言的库、工具与资源，覆盖 iOS 与 macOS 开发。",
+  "usage_zh": "适合苹果平台开发者按类别查找 Swift 库与工具。"
+ },
+ "https://github.com/hsavit1/Awesome-Swift-Education#readme": {
+  "name_zh": "Swift 学习精选资源",
+  "desc_zh": "收录学习 Swift 的免费资源，帮助系统入门与进阶。",
+  "usage_zh": "适合 Swift 初学者寻找教程与学习路径。"
+ },
+ "https://github.com/uraimo/Awesome-Swift-Playgrounds#readme": {
+  "name_zh": "Swift Playgrounds 精选资源",
+  "desc_zh": "收录优秀的 Swift Playgrounds，可在交互环境中学习与实验。",
+  "usage_zh": "适合用 Playground 学习或演示 Swift 的开发者浏览资源。"
+ },
+ "https://github.com/vinta/awesome-python#readme": {
+  "name_zh": "Python 精选资源",
+  "desc_zh": "Python 生态的权威资源合集，覆盖框架、库、工具等各领域。",
+  "usage_zh": "适合 Python 开发者按类别查找库与工具，快速选型。"
+ },
+ "https://github.com/timofurrer/awesome-asyncio#readme": {
+  "name_zh": "Asyncio 精选资源",
+  "desc_zh": "收录 Python 3 异步 I/O（asyncio）相关的库、文档与示例。",
+  "usage_zh": "适合写异步 Python 的开发者查找库与最佳实践。"
+ },
+ "https://github.com/faroit/awesome-python-scientific-audio#readme": {
+  "name_zh": "Python 科学音频精选资源",
+  "desc_zh": "收录音频与音乐科研相关的 Python 库与资源。",
+  "usage_zh": "适合做音频分析或音乐信息检索的研究者查找工具。"
+ },
+ "https://github.com/adafruit/awesome-circuitpython#readme": {
+  "name_zh": "CircuitPython 精选资源",
+  "desc_zh": "收录面向微控制器的 CircuitPython 相关库、教程与硬件资源。",
+  "usage_zh": "适合用 Python 玩硬件与嵌入式开发的创客查找资料。"
+ },
+ "https://github.com/krzjoa/awesome-python-data-science#readme": {
+  "name_zh": "Python 数据科学精选资源",
+  "desc_zh": "收录 Python 数据分析与机器学习相关的库、框架与工具。",
+  "usage_zh": "适合数据科学家按环节挑选分析与建模工具。"
+ },
+ "https://github.com/typeddjango/awesome-python-typing#readme": {
+  "name_zh": "Python 类型标注精选资源",
+  "desc_zh": "收录 Python 可选静态类型相关的工具、库与文章。",
+  "usage_zh": "适合想给 Python 项目加类型检查的开发者查找工具。"
+ },
+ "https://github.com/mcauser/awesome-micropython#readme": {
+  "name_zh": "MicroPython 精选资源",
+  "desc_zh": "收录面向微控制器的 MicroPython 3 相关库、教程与硬件资源。",
+  "usage_zh": "适合嵌入式爱好者按硬件平台查找 MicroPython 库与示例。"
+ },
+ "https://github.com/rust-unofficial/awesome-rust#readme": {
+  "name_zh": "Rust 精选资源",
+  "desc_zh": "收录 Rust 代码与资源，涵盖库、工具、应用与学习资料。",
+  "usage_zh": "适合 Rust 开发者按类别查找库与工具，快速选型。"
+ },
+ "https://github.com/pest-parser/awesome-pest#readme": {
+  "name_zh": "Pest 精选资源",
+  "desc_zh": "收录 Rust 的 pest 解析器生成器相关资源、项目与工具。",
+  "usage_zh": "适合在 Rust 中写解析器的开发者查找 pest 资料与示例。"
+ },
+ "https://github.com/krispo/awesome-haskell#readme": {
+  "name_zh": "Haskell 精选资源",
+  "desc_zh": "收录 Haskell 的链接、框架、库与软件资源。",
+  "usage_zh": "适合 Haskell 开发者查找框架与库，按需选型。"
+ },
+ "https://github.com/passy/awesome-purescript#readme": {
+  "name_zh": "PureScript 精选资源",
+  "desc_zh": "收录 PureScript 的库、资源与优秀项目。",
+  "usage_zh": "适合 PureScript 开发者查找库与学习资料。"
+ },
+ "https://github.com/avelino/awesome-go#readme": {
+  "name_zh": "Go 精选资源",
+  "desc_zh": "收录 Go 语言的框架、库与软件，社区维护的经典资源合集。",
+  "usage_zh": "适合 Go 开发者按类别查找框架与库，快速选型。"
+ },
+ "https://github.com/lauris/awesome-scala#readme": {
+  "name_zh": "Scala 精选资源",
+  "desc_zh": "社区驱动的 Scala 实用库、框架与软件资源清单。",
+  "usage_zh": "适合 Scala 开发者按类别查找库与框架。"
+ },
+ "https://github.com/tindzk/awesome-scala-native#readme": {
+  "name_zh": "Scala Native 精选资源",
+  "desc_zh": "收录 Scala Native 相关资源，它是基于 LLVM 的 Scala 提前优化编译器。",
+  "usage_zh": "适合用 Scala Native 编译本地代码的开发者查找库与工具。"
+ },
+ "https://github.com/markets/awesome-ruby#readme": {
+  "name_zh": "Ruby 精选资源",
+  "desc_zh": "收录 Ruby 的库、工具、框架与软件资源。",
+  "usage_zh": "适合 Ruby 开发者按类别查找库与工具，快速选型。"
+ },
+ "https://github.com/razum2um/awesome-clojure#readme": {
+  "name_zh": "Clojure 精选资源",
+  "desc_zh": "收录 Clojure 的库与资源合集。",
+  "usage_zh": "适合 Clojure 开发者按类别查找库与工具。"
+ },
+ "https://github.com/hantuzun/awesome-clojurescript#readme": {
+  "name_zh": "ClojureScript 精选资源",
+  "desc_zh": "社区维护的 ClojureScript 框架、库与包装器资源清单。",
+  "usage_zh": "适合用 ClojureScript 做前端的开发者查找库与框架。"
+ },
+ "https://github.com/h4cc/awesome-elixir#readme": {
+  "name_zh": "Elixir 精选资源",
+  "desc_zh": "收录 Elixir 与 Erlang 的库、资源与优秀项目。",
+  "usage_zh": "适合 Elixir 开发者按类别查找库与学习资料。"
+ },
+ "https://github.com/sporto/awesome-elm#readme": {
+  "name_zh": "Elm 精选资源",
+  "desc_zh": "收录 Elm 的实用教程、库与软件资源。",
+  "usage_zh": "适合 Elm 开发者查找教程与库，入门进阶皆宜。"
+ },
+ "https://github.com/drobakowski/awesome-erlang#readme": {
+  "name_zh": "Erlang 精选资源",
+  "desc_zh": "收录 Erlang 的库、资源与优秀项目。",
+  "usage_zh": "适合 Erlang 开发者按类别查找库与工具。"
+ },
+ "https://github.com/svaksha/Julia.jl#readme": {
+  "name_zh": "Julia 精选资源",
+  "desc_zh": "收录面向高性能数值分析与计算科学的 Julia 语言资源。",
+  "usage_zh": "适合科学计算领域的研究者与开发者查找 Julia 资源。"
+ },
+ "https://github.com/LewisJEllis/awesome-lua#readme": {
+  "name_zh": "Lua 精选资源",
+  "desc_zh": "收录优质的 Lua 包与资源合集。",
+  "usage_zh": "适合 Lua 开发者查找库与工具，快速选型。"
+ },
+ "https://github.com/fffaraz/awesome-cpp#readme": {
+  "name_zh": "C/C++ 精选资源",
+  "desc_zh": "收录 C/C++ 的库、框架与工具，偏重系统编程与嵌入式场景。",
+  "usage_zh": "适合系统与嵌入式开发者按类别查找 C/C++ 库。"
+ },
+ "https://github.com/qinwf/awesome-R#readme": {
+  "name_zh": "R 精选资源",
+  "desc_zh": "收录统计计算与绘图语言 R 的包、工具与学习资源。",
+  "usage_zh": "适合做统计分析与可视化的用户查找 R 包与教程。"
+ },
+ "https://github.com/iamericfletcher/awesome-r-learning-resources#readme": {
+  "name_zh": "R 语言学习精选资源",
+  "desc_zh": "收录免费 R 语言学习资源，帮助深入理解该语言，定期更新。",
+  "usage_zh": "适合 R 学习者按主题查找免费教程与资料。"
+ },
+ "https://github.com/dlang-community/awesome-d#readme": {
+  "name_zh": "D 精选资源",
+  "desc_zh": "D 语言文档、框架、库和软件的精选清单。",
+  "usage_zh": "适合 D 语言开发者，用来查找优质文档和常用库。"
+ },
+ "https://github.com/CodyReichert/awesome-cl#readme": {
+  "name_zh": "Common Lisp 精选资源",
+  "desc_zh": "Common Lisp 框架、库和开发工具的精选资源清单。",
+  "usage_zh": "适合 Common Lisp 开发者，用来挑选可用的库和搭建开发环境。"
+ },
+ "https://github.com/GustavBertram/awesome-common-lisp-learning#readme": {
+  "name_zh": "Common Lisp 学习资源精选",
+  "desc_zh": "Common Lisp 学习资源的精选清单。",
+  "usage_zh": "适合初学者，用来系统查找 Common Lisp 教程和学习材料。"
+ },
+ "https://github.com/hachiojipm/awesome-perl#readme": {
+  "name_zh": "Perl 精选资源",
+  "desc_zh": "Perl 框架和库的精选清单。",
+  "usage_zh": "适合 Perl 开发者，用来查找成熟的框架和第三方库。"
+ },
+ "https://github.com/kdabir/awesome-groovy#readme": {
+  "name_zh": "Groovy 精选资源",
+  "desc_zh": "Groovy 库、框架和相关资源的精选清单。",
+  "usage_zh": "适合 Groovy 开发者，用来发现常用库和实用资源。"
+ },
+ "https://github.com/yissachar/awesome-dart#readme": {
+  "name_zh": "Dart 精选资源",
+  "desc_zh": "Dart 框架、库和软件的精选清单。",
+  "usage_zh": "适合 Dart 开发者，用来查找框架和常用工具库。"
+ },
+ "https://github.com/akullpp/awesome-java#readme": {
+  "name_zh": "Java 精选资源",
+  "desc_zh": "Java 框架、库、工具和软件的精选资源清单。",
+  "usage_zh": "适合 Java 开发者，用来按类别挑选成熟的项目依赖和工具。"
+ },
+ "https://github.com/eleventigers/awesome-rxjava#readme": {
+  "name_zh": "RxJava 精选资源",
+  "desc_zh": "RxJava 响应式编程的实用资源集合。",
+  "usage_zh": "适合 Java/Android 开发者，用来学习 RxJava 并查找相关库和文章。"
+ },
+ "https://github.com/hstsethi/awesome-j2me#readme": {
+  "name_zh": "J2ME 精选资源",
+  "desc_zh": "面向老式按键手机和 PDA 的 Java（J2ME）资源清单。",
+  "usage_zh": "适合维护老设备 Java 应用或怀旧开发的程序员，用来找 J2ME 工具和资料。"
+ },
+ "https://github.com/KotlinBy/awesome-kotlin#readme": {
+  "name_zh": "Kotlin 精选资源",
+  "desc_zh": "Kotlin 相关的库、框架、工具和资料的精选清单。",
+  "usage_zh": "适合 Kotlin 开发者，用来发现常用库和学习资料。"
+ },
+ "https://github.com/ocaml-community/awesome-ocaml#readme": {
+  "name_zh": "OCaml 精选资源",
+  "desc_zh": "OCaml 工具、框架、库和文章的精选合集。",
+  "usage_zh": "适合 OCaml 开发者，用来查找工具、库和深度阅读材料。"
+ },
+ "https://github.com/seancoyne/awesome-coldfusion#readme": {
+  "name_zh": "ColdFusion 精选资源",
+  "desc_zh": "ColdFusion 框架、库和软件的精选清单。",
+  "usage_zh": "适合 ColdFusion 开发者，用来查找框架和可复用的组件。"
+ },
+ "https://github.com/rabbiabram/awesome-fortran#readme": {
+  "name_zh": "Fortran 精选资源",
+  "desc_zh": "Fortran 库的精选清单。",
+  "usage_zh": "适合科学计算开发者，用来查找 Fortran 现成库。"
+ },
+ "https://github.com/ziadoz/awesome-php#readme": {
+  "name_zh": "PHP 精选资源",
+  "desc_zh": "PHP 服务端开发相关的库、框架和工具精选清单。",
+  "usage_zh": "适合 PHP 开发者，用来挑选框架、库和开发工具。"
+ },
+ "https://github.com/jakoch/awesome-composer#readme": {
+  "name_zh": "Composer 精选资源",
+  "desc_zh": "Composer、Packagist、Satis、插件脚本及相关教程的精选清单。",
+  "usage_zh": "适合 PHP 开发者，用来用好 Composer 依赖管理和查找相关插件。"
+ },
+ "https://github.com/Fr0sT-Brutal/awesome-pascal#readme": {
+  "name_zh": "Pascal 精选资源",
+  "desc_zh": "Delphi/FreePascal 等 Pascal 方言的框架、库和资源精选，仅收录开源免费项目。",
+  "usage_zh": "适合 Delphi 或 FreePascal 开发者，用来找开源免费的库和组件。"
+ },
+ "https://github.com/ahkscript/awesome-AutoHotkey#readme": {
+  "name_zh": "AutoHotkey 精选资源",
+  "desc_zh": "AutoHotkey 库、脚本、工具和资源的精选清单。",
+  "usage_zh": "适合 Windows 自动化用户，用来找脚本库和写热键工具。"
+ },
+ "https://github.com/J2TeaM/awesome-AutoIt#readme": {
+  "name_zh": "AutoIt 精选资源",
+  "desc_zh": "AutoIt 的 UDF 函数库、示例脚本、工具和实用资源精选。",
+  "usage_zh": "适合 Windows 自动化脚本作者，用来查 UDF 和示例代码。"
+ },
+ "https://github.com/veelenga/awesome-crystal#readme": {
+  "name_zh": "Crystal 精选资源",
+  "desc_zh": "Crystal 语言库、工具、框架和软件的精选合集。",
+  "usage_zh": "适合 Crystal 开发者，用来查找常用库和开发工具。"
+ },
+ "https://github.com/onqtam/awesome-cmake#readme": {
+  "name_zh": "CMake 精选资源",
+  "desc_zh": "CMake 构建、测试和打包相关的工具与资源精选清单。",
+  "usage_zh": "适合 C/C++ 开发者，用来改进构建脚本和选择 CMake 工具。"
+ },
+ "https://github.com/robinrodricks/awesome-actionscript3#readme": {
+  "name_zh": "ActionScript 3 精选资源",
+  "desc_zh": "面向 Adobe AIR 的 ActionScript 3 库、框架和工具精选清单。",
+  "usage_zh": "适合 Flash/AIR 开发者，用来查找 ActionScript 3 类库和工具。"
+ },
+ "https://github.com/joaomilho/awesome-idris#readme": {
+  "name_zh": "Idris 精选资源",
+  "desc_zh": "带依赖类型的纯函数式语言 Idris 的资源精选清单。",
+  "usage_zh": "适合对依赖类型编程感兴趣的开发者，用来入门和查找 Idris 资料。"
+ },
+ "https://github.com/ohenley/awesome-ada#readme": {
+  "name_zh": "Ada/SPARK 精选资源",
+  "desc_zh": "Ada 与 SPARK 语言工具、库和学习资料的精选清单。",
+  "usage_zh": "适合高可靠性系统开发者，用来查找 Ada/SPARK 工具和学习资源。"
+ },
+ "https://github.com/ebraminio/awesome-qsharp#readme": {
+  "name_zh": "Q# 精选资源",
+  "desc_zh": "量子算法编程语言 Q# 的代码、工具和资料精选清单。",
+  "usage_zh": "适合量子计算学习者，用来入门 Q# 并查找开发资源。"
+ },
+ "https://github.com/koolamusic/awesome-imba#readme": {
+  "name_zh": "Imba 精选资源",
+  "desc_zh": "受 Ruby 和 Python 启发、可编译为高性能 JavaScript 的 Imba 语言资源精选。",
+  "usage_zh": "适合想用 Imba 做 Web 开发的程序员，用来找库和示例项目。"
+ },
+ "https://github.com/desiderantes/awesome-vala#readme": {
+  "name_zh": "Vala 精选资源",
+  "desc_zh": "面向 GLib 和 GNOME 生态、保持 C 速度的 Vala 语言资源精选。",
+  "usage_zh": "适合 GNOME 应用开发者，用来查找 Vala 库和开发资料。"
+ },
+ "https://github.com/coq-community/awesome-coq#readme": {
+  "name_zh": "Coq 精选资源",
+  "desc_zh": "Coq 证明辅助工具相关的库、插件和资料精选清单。",
+  "usage_zh": "适合做形式化验证的研究者和开发者，用来查找 Coq 资源。"
+ },
+ "https://github.com/vlang/awesome-v#readme": {
+  "name_zh": "V 精选资源",
+  "desc_zh": "简洁、快速、安全的编译型语言 V 的库和工具精选清单。",
+  "usage_zh": "适合 V 语言开发者，用来查找官方社区收录的库和工具。"
+ },
+ "https://github.com/MystenLabs/awesome-move#readme": {
+  "name_zh": "Move 精选资源",
+  "desc_zh": "用于编写安全智能合约的 Move 语言资源精选清单。",
+  "usage_zh": "适合区块链合约开发者，用来学习 Move 并查找工具和框架。"
+ },
+ "https://github.com/angrykoala/awesome-esolangs#readme": {
+  "name_zh": "Esolangs 精选资源",
+  "desc_zh": "为实验或玩笑设计的深奥编程语言（Esolangs）资源精选。",
+  "usage_zh": "适合编程语言爱好者，用来探索和玩转各种趣味深奥语言。"
+ },
+ "https://github.com/sancarn/awesome-vba#readme": {
+  "name_zh": "VBA 精选资源",
+  "desc_zh": "Office 内置的 VBA 自动化脚本相关的库、工具和资料精选。",
+  "usage_zh": "适合 Office 自动化用户，用来查找 VBA 代码库和提升脚本效率。"
+ },
+ "https://github.com/fsprojects/awesome-fsharp#readme": {
+  "name_zh": "F# 精选资源",
+  "desc_zh": ".NET 平台上函数式语言 F# 的库、工具和资料精选清单。",
+  "usage_zh": "适合 F#/.NET 开发者，用来查找函数式编程库和工具。"
+ },
+ "https://github.com/addyosmani/es6-tools#readme": {
+  "name_zh": "ES6 工具精选",
+  "desc_zh": "在当下使用 ES6 的各类工具汇总，含转译、构建和 polyfill 等。",
+  "usage_zh": "适合前端开发者，用来挑选 ES6 转译和构建工具。"
+ },
+ "https://github.com/davidsonfellipe/awesome-wpo#readme": {
+  "name_zh": "Web 性能优化精选资源",
+  "desc_zh": "Web 性能优化工具、文章和资源的精选清单。",
+  "usage_zh": "适合前端工程师，用来查找页面提速的分析工具和优化方案。"
+ },
+ "https://github.com/lvwzhen/tools#readme": {
+  "name_zh": "在线 Web 工具精选",
+  "desc_zh": "各类在线开发小工具的汇总清单。",
+  "usage_zh": "适合开发者和设计师，用来快速找到现成的在线转换与生成工具。"
+ },
+ "https://github.com/awesome-css-group/awesome-css#readme": {
+  "name_zh": "CSS 精选资源",
+  "desc_zh": "CSS 框架、库、工具和文章的精选资源清单。",
+  "usage_zh": "适合前端开发者和设计师，用来系统查找 CSS 学习与开发资源。"
+ },
+ "https://github.com/addyosmani/critical-path-css-tools#readme": {
+  "name_zh": "首屏关键 CSS 工具精选",
+  "desc_zh": "提取和内联首屏关键路径 CSS 的工具汇总。",
+  "usage_zh": "适合做首屏加载优化的前端工程师，用来挑选关键 CSS 提取工具。"
+ },
+ "https://github.com/davidtheclark/scalable-css-reading-list#readme": {
+  "name_zh": "可扩展 CSS 阅读清单",
+  "desc_zh": "关于大型项目中可扩展 CSS 架构的文章与演讲汇总。",
+  "usage_zh": "适合大型项目前端团队，用来学习 CSS 架构和规范设计。"
+ },
+ "https://github.com/AllThingsSmitty/must-watch-css#readme": {
+  "name_zh": "CSS 必看演讲精选",
+  "desc_zh": "涵盖 Grid、flexbox、性能、框架和工具等的 CSS 演讲合集。",
+  "usage_zh": "适合前端开发者，用来观看优质演讲提升 CSS 技能。"
+ },
+ "https://github.com/AllThingsSmitty/css-protips#readme": {
+  "name_zh": "CSS 技巧精选",
+  "desc_zh": "帮助你把 CSS 技能提升到专业水平的实用技巧合集。",
+  "usage_zh": "适合前端开发者，用来日常查阅实用 CSS 写法和避坑经验。"
+ },
+ "https://github.com/troxler/awesome-css-frameworks#readme": {
+  "name_zh": "CSS 框架精选",
+  "desc_zh": "收录各类 CSS 框架的精选清单，按年份持续更新。",
+  "usage_zh": "适合前端开发者，用来为新项目挑选合适的 CSS 框架。"
+ },
+ "https://github.com/enaqx/awesome-react#readme": {
+  "name_zh": "React 精选资源",
+  "desc_zh": "React 生态的库、工具、教程和示例项目精选清单。",
+  "usage_zh": "适合 React 开发者，用来查找生态资源和学习路线。"
+ },
+ "https://github.com/expede/awesome-relay#readme": {
+  "name_zh": "Relay 精选资源",
+  "desc_zh": "用 Relay 构建数据驱动 React 应用的框架资源合集。",
+  "usage_zh": "适合 React + GraphQL 开发者，用来学习 Relay 和查找相关工具。"
+ },
+ "https://github.com/glauberfc/awesome-react-hooks#readme": {
+  "name_zh": "React Hooks 精选资源",
+  "desc_zh": "React Hooks 相关的库、教程和示例资源精选清单。",
+  "usage_zh": "适合 React 函数组件开发者，用来发现好用的 Hooks 库和用法。"
+ },
+ "https://github.com/web-padawan/awesome-web-components#readme": {
+  "name_zh": "Web Components 精选资源",
+  "desc_zh": "Web Components 标准相关的库、工具和资料精选清单。",
+  "usage_zh": "适合前端开发者，用来学习和构建跨框架的自定义组件。"
+ },
+ "https://github.com/Granze/awesome-polymer#readme": {
+  "name_zh": "Polymer 精选资源",
+  "desc_zh": "用 Polymer 开发 Web Components 的库、工具和教程精选。",
+  "usage_zh": "适合 Web Components 开发者，用来查找 Polymer 组件和资料。"
+ },
+ "https://github.com/PatrickJS/awesome-angular#readme": {
+  "name_zh": "Angular 精选资源",
+  "desc_zh": "Angular 框架相关的库、工具、教程和资源精选清单。",
+  "usage_zh": "适合 Angular 开发者，用来搭建项目时挑选库和学习资料。"
+ },
+ "https://github.com/sadcitizen/awesome-backbone#readme": {
+  "name_zh": "Backbone 精选资源",
+  "desc_zh": "Backbone.js 框架相关的库、教程和资源清单。",
+  "usage_zh": "适合维护 Backbone 遗留项目的开发者，用来查找资料和插件。"
+ },
+ "https://github.com/diegocard/awesome-html5#readme": {
+  "name_zh": "HTML5 精选资源",
+  "desc_zh": "HTML5 网站与 Web 应用开发相关的工具、教程和资源精选。",
+  "usage_zh": "适合前端开发者，用来系统学习 HTML5 各项特性和配套工具。"
+ },
+ "https://github.com/willianjusten/awesome-svg#readme": {
+  "name_zh": "SVG 精选资源",
+  "desc_zh": "SVG 矢量图形相关的库、工具、教程和示例精选清单。",
+  "usage_zh": "适合前端和动画开发者，用来学习 SVG 并查找绘图与动画库。"
+ },
+ "https://github.com/raphamorim/awesome-canvas#readme": {
+  "name_zh": "Canvas 精选资源",
+  "desc_zh": "收录 HTML5 Canvas 精选资源，附示例、相关文章与帖子。",
+  "usage_zh": "适合前端开发者学习 Canvas 绘图，查找示例和教程。"
+ },
+ "https://github.com/dnbard/awesome-knockout#readme": {
+  "name_zh": "KnockoutJS 精选资源",
+  "desc_zh": "收录 Knockout.js 的优质插件与相关资源清单。",
+  "usage_zh": "适合使用 Knockout 的开发者查找插件扩展功能。"
+ },
+ "https://github.com/petk/awesome-dojo#readme": {
+  "name_zh": "Dojo Toolkit 精选资源",
+  "desc_zh": "收录 Dojo JavaScript 工具包的库、资源与相关资料。",
+  "usage_zh": "适合使用 Dojo 的开发者查找库和参考资料。"
+ },
+ "https://github.com/NoahBuscher/Inspire#readme": {
+  "name_zh": "前端灵感精选资源",
+  "desc_zh": "收录前端开发与网页设计相关的链接合集，提供灵感参考。",
+  "usage_zh": "适合前端开发者与设计师寻找设计灵感和学习资料。"
+ },
+ "https://github.com/ember-community-russia/awesome-ember#readme": {
+  "name_zh": "Ember 精选资源",
+  "desc_zh": "收录 Ember.js 的插件、文章、视频、代码片段等资源。",
+  "usage_zh": "适合 Ember.js 开发者查找插件和学习资料。"
+ },
+ "https://github.com/wasabeef/awesome-android-ui#readme": {
+  "name_zh": "Android UI 精选资源",
+  "desc_zh": "收录 Android UI/UX 相关的优质库，涵盖界面与交互组件。",
+  "usage_zh": "适合 Android 开发者挑选 UI 组件库美化应用界面。"
+ },
+ "https://github.com/cjwirth/awesome-ios-ui#readme": {
+  "name_zh": "iOS UI 精选资源",
+  "desc_zh": "收录 iOS UI/UX 相关的优质库，涵盖界面与交互设计组件。",
+  "usage_zh": "适合 iOS 开发者查找 UI 库提升应用界面体验。"
+ },
+ "https://github.com/Urigo/awesome-meteor#readme": {
+  "name_zh": "Meteor 精选资源",
+  "desc_zh": "社区维护的 Meteor 包、库与资源精选清单。",
+  "usage_zh": "适合 Meteor 开发者查找包和库扩展应用功能。"
+ },
+ "https://github.com/sturobson/BEM-resources#readme": {
+  "name_zh": "BEM 精选资源",
+  "desc_zh": "汇集 BEM 命名方法论相关的学习资源与资料。",
+  "usage_zh": "适合前端开发者学习 BEM 规范，规范 CSS 命名。"
+ },
+ "https://github.com/afonsopacifer/awesome-flexbox#readme": {
+  "name_zh": "Flexbox 精选资源",
+  "desc_zh": "收录 CSS 弹性盒布局模块 Flexbox 的精选学习资源。",
+  "usage_zh": "适合前端开发者学习 Flexbox 布局，掌握弹性排版。"
+ },
+ "https://github.com/deanhume/typography#readme": {
+  "name_zh": "Web 字体排印精选资源",
+  "desc_zh": "收录网页字体排印相关的资源与学习资料。",
+  "usage_zh": "适合网页设计师改进站点字体与排版效果。"
+ },
+ "https://github.com/brunopulis/awesome-a11y#readme": {
+  "name_zh": "Web 无障碍精选资源",
+  "desc_zh": "收录无障碍访问 A11Y 相关的精选资源与资料。",
+  "usage_zh": "适合开发者学习无障碍规范，提升网站可用性。"
+ },
+ "https://github.com/sachin1092/awesome-material#readme": {
+  "name_zh": "Material Design 精选资源",
+  "desc_zh": "收录不同框架下可用的 Google Material Design 库。",
+  "usage_zh": "适合开发者按所用框架挑选 Material 设计库。"
+ },
+ "https://github.com/wbkd/awesome-d3#readme": {
+  "name_zh": "D3 精选资源",
+  "desc_zh": "收录 D3.js 数据可视化库的精选资源与示例。",
+  "usage_zh": "适合开发者用 D3 制作动态交互式数据可视化。"
+ },
+ "https://github.com/jonathandion/awesome-emails#readme": {
+  "name_zh": "邮件开发精选资源",
+  "desc_zh": "收录构建更高质量邮件的资源，含模板与工具。",
+  "usage_zh": "适合开发者制作兼容性好的 HTML 邮件模板。"
+ },
+ "https://github.com/petk/awesome-jquery#readme": {
+  "name_zh": "jQuery 精选资源",
+  "desc_zh": "收录易用的 DOM 操作库 jQuery 的精选资源与插件。",
+  "usage_zh": "适合前端开发者查找 jQuery 插件和学习资料。"
+ },
+ "https://github.com/AllThingsSmitty/jquery-tips-everyone-should-know#readme": {
+  "name_zh": "jQuery 技巧精选资源",
+  "desc_zh": "收录实用的 jQuery 使用技巧合集，帮助提升代码水平。",
+  "usage_zh": "适合 jQuery 使用者学习实用技巧，改进代码写法。"
+ },
+ "https://github.com/notthetup/awesome-webaudio#readme": {
+  "name_zh": "Web Audio 精选资源",
+  "desc_zh": "收录 WebAudio 包与资源的精选清单，涉及网页音频处理。",
+  "usage_zh": "适合开发网页音频应用的开发者查找包和资料。"
+ },
+ "https://github.com/pazguille/offline-first#readme": {
+  "name_zh": "离线优先精选资源",
+  "desc_zh": "收录创建离线优先 Web 应用所需的各类知识与资源。",
+  "usage_zh": "适合开发者学习构建弱网可用离线优先的应用。"
+ },
+ "https://github.com/agarrharr/awesome-static-website-services#readme": {
+  "name_zh": "静态网站服务精选资源",
+  "desc_zh": "收录静态网站可用的各类服务，如表单、评论、搜索等。",
+  "usage_zh": "适合静态站点搭建者按需挑选第三方服务。"
+ },
+ "https://github.com/cyclejs-community/awesome-cyclejs#readme": {
+  "name_zh": "Cycle.js 精选资源",
+  "desc_zh": "收录函数式响应式框架 Cycle.js 的精选资源。",
+  "usage_zh": "适合 Cycle.js 开发者查找库、教程和示例项目。"
+ },
+ "https://github.com/dok/awesome-text-editing#readme": {
+  "name_zh": "文本编辑精选资源",
+  "desc_zh": "收录 Web 端文本编辑相关的资源与库。",
+  "usage_zh": "适合开发者为网页应用选型富文本编辑器库。"
+ },
+ "https://github.com/fliptheweb/motion-ui-design#readme": {
+  "name_zh": "动效 UI 设计精选资源",
+  "desc_zh": "收录动效 UI 设计的灵感来源、软件与库等资源。",
+  "usage_zh": "适合设计师与前端查找动效灵感及实现工具。"
+ },
+ "https://github.com/vuejs/awesome-vue#readme": {
+  "name_zh": "Vue.js 精选资源",
+  "desc_zh": "收录与 Vue.js 相关的组件库、插件、教程等优质资源。",
+  "usage_zh": "适合 Vue.js 开发者查找组件库和学习资料。"
+ },
+ "https://github.com/sadcitizen/awesome-marionette#readme": {
+  "name_zh": "Marionette.js 精选资源",
+  "desc_zh": "收录 Marionette.js 框架的学习资源与相关资料。",
+  "usage_zh": "适合 Marionette.js 开发者查找教程和参考资料。"
+ },
+ "https://github.com/aurelia-contrib/awesome-aurelia#readme": {
+  "name_zh": "Aurelia 精选资源",
+  "desc_zh": "收录 Aurelia 框架的优质库与相关资源。",
+  "usage_zh": "适合 Aurelia 开发者查找库和插件扩展项目。"
+ },
+ "https://github.com/zingchart/awesome-charting#readme": {
+  "name_zh": "图表绘制精选资源",
+  "desc_zh": "收录图表与数据可视化优质资源，含最佳 JavaScript 图表库。",
+  "usage_zh": "适合开发者按项目需求挑选合适的图表库。"
+ },
+ "https://github.com/candelibas/awesome-ionic#readme": {
+  "name_zh": "Ionic Framework 精选资源",
+  "desc_zh": "收录 Ionic 框架相关的优质资源与工具。",
+  "usage_zh": "适合 Ionic 跨端开发者查找插件和学习资料。"
+ },
+ "https://github.com/ChromeDevTools/awesome-chrome-devtools#readme": {
+  "name_zh": "Chrome DevTools 精选资源",
+  "desc_zh": "收录 Chrome DevTools 与 DevTools 协议生态的工具和资源。",
+  "usage_zh": "适合前端开发者查找调试工具与协议扩展资料。"
+ },
+ "https://github.com/jdrgomes/awesome-postcss#readme": {
+  "name_zh": "PostCSS 精选资源",
+  "desc_zh": "收录 CSS 工具 PostCSS 的插件、教程与相关资源。",
+  "usage_zh": "适合前端开发者查找 PostCSS 插件配置构建流程。"
+ },
+ "https://github.com/nikgraf/awesome-draft-js#readme": {
+  "name_zh": "Draft.js 精选资源",
+  "desc_zh": "收录 React 富文本编辑器框架 Draft.js 的精选资源。",
+  "usage_zh": "适合 React 开发者用 Draft.js 构建富文本编辑器。"
+ },
+ "https://github.com/TalAter/awesome-service-workers#readme": {
+  "name_zh": "Service Workers 精选资源",
+  "desc_zh": "收录学习 Service Workers 的优质资源与资料。",
+  "usage_zh": "适合前端开发者学习 Service Worker 离线缓存技术。"
+ },
+ "https://github.com/TalAter/awesome-progressive-web-apps#readme": {
+  "name_zh": "PWA 精选资源",
+  "desc_zh": "收录构建渐进式 Web 应用 PWA 的优质资源与教程。",
+  "usage_zh": "适合开发者学习构建类原生体验的渐进式应用。"
+ },
+ "https://github.com/choojs/awesome-choo#readme": {
+  "name_zh": "choo 精选资源",
+  "desc_zh": "收录 choo 框架相关的优质资源与资料。",
+  "usage_zh": "适合 choo 框架使用者查找插件和学习资料。"
+ },
+ "https://github.com/brillout/awesome-redux#readme": {
+  "name_zh": "Redux 精选资源",
+  "desc_zh": "收录 JavaScript 应用状态容器 Redux 的精选资源。",
+  "usage_zh": "适合开发者查找 Redux 中间件与状态管理方案。"
+ },
+ "https://github.com/browserify/awesome-browserify#readme": {
+  "name_zh": "Browserify 精选资源",
+  "desc_zh": "收录模块打包工具 Browserify 的资源、库与工具。",
+  "usage_zh": "适合前端开发者查找 Browserify 插件与打包方案。"
+ },
+ "https://github.com/Famolus/awesome-sass#readme": {
+  "name_zh": "Sass 精选资源",
+  "desc_zh": "收录 Sass 与 SCSS 的框架、库、样式指南和文章资源。",
+  "usage_zh": "适合前端开发者学习 Sass 并查找框架和工具。"
+ },
+ "https://github.com/websemantics/awesome-ant-design#readme": {
+  "name_zh": "Ant Design 精选资源",
+  "desc_zh": "收录企业级 UI 设计语言 Ant Design 的相关资源。",
+  "usage_zh": "适合开发者查找 Ant Design 组件库与实现资源。"
+ },
+ "https://github.com/LucasBassetti/awesome-less#readme": {
+  "name_zh": "Less 精选资源",
+  "desc_zh": "收录 CSS 预处理器 Less 的库、工具与学习资源。",
+  "usage_zh": "适合前端开发者查找 Less 库并学习其用法。"
+ },
+ "https://github.com/sjfricke/awesome-webgl#readme": {
+  "name_zh": "WebGL 精选资源",
+  "desc_zh": "收录用于渲染 3D 图形的 JavaScript API WebGL 的精选资源。",
+  "usage_zh": "适合开发者学习 WebGL，开发网页 3D 图形应用。"
+ },
+ "https://github.com/preactjs/awesome-preact#readme": {
+  "name_zh": "Preact 精选资源",
+  "desc_zh": "收录 Preact 生态相关的优质库、工具与教程资源。",
+  "usage_zh": "适合 Preact 开发者查找组件库和学习资料。"
+ },
+ "https://github.com/jbmoelker/progressive-enhancement-resources#readme": {
+  "name_zh": "渐进增强精选资源",
+  "desc_zh": "收录渐进增强概念、策略、特性检测与测试方法及代码示例。",
+  "usage_zh": "适合前端开发者学习渐进增强策略与特性检测实践。"
+ },
+ "https://github.com/unicodeveloper/awesome-nextjs#readme": {
+  "name_zh": "Next.js 精选资源",
+  "desc_zh": "收录服务端渲染 React 框架 Next.js 的精选资源。",
+  "usage_zh": "适合 Next.js 开发者查找模板、工具和学习资料。"
+ },
+ "https://github.com/web-padawan/awesome-lit#readme": {
+  "name_zh": "lit 精选资源",
+  "desc_zh": "收录用声明式模板构建 Web Components 的库 lit 的精选资源。",
+  "usage_zh": "适合开发者用 lit 构建标准 Web Components 组件。"
+ },
+ "https://github.com/automata/awesome-jamstack#readme": {
+  "name_zh": "JAMstack 精选资源",
+  "desc_zh": "收录基于客户端 JavaScript、可复用 API 与预构建标记的 JAMstack 架构资源。",
+  "usage_zh": "适合开发者按 JAMstack 架构搭建现代静态站点。"
+ },
+ "https://github.com/henrikwirth/awesome-wordpress-gatsby#readme": {
+  "name_zh": "WordPress-Gatsby 精选资源",
+  "desc_zh": "收录以 WordPress 为后端、Gatsby 为前端的开发技术栈资源。",
+  "usage_zh": "适合开发者用 WordPress 做无头后端配合 Gatsby 建站。"
+ },
+ "https://github.com/myshov/awesome-mobile-web-development#readme": {
+  "name_zh": "移动 Web 开发精选资源",
+  "desc_zh": "收录打造优秀移动 Web 体验相关的开发资源与资料。",
+  "usage_zh": "适合前端开发者学习移动端网页优化与适配技巧。"
+ },
+ "https://github.com/lauthieb/awesome-storybook#readme": {
+  "name_zh": "Storybook 精选资源",
+  "desc_zh": "收录 UI 组件开发环境 Storybook 的精选资源与工具。",
+  "usage_zh": "适合前端开发者用 Storybook 展示和测试 UI 组件。"
+ },
+ "https://github.com/AdrienTorris/awesome-blazor#readme": {
+  "name_zh": "Blazor 精选资源",
+  "desc_zh": "收录基于 C#/Razor 并经 WebAssembly 运行于浏览器的 .NET 框架 Blazor 的资源。",
+  "usage_zh": "适合 .NET 开发者用 Blazor 构建浏览器端 Web 应用。"
+ },
+ "https://github.com/csabapalfi/awesome-pagespeed-metrics#readme": {
+  "name_zh": "页面性能指标精选资源",
+  "desc_zh": "收录帮助理解页面速度与用户体验的各项性能指标资源。",
+  "usage_zh": "适合前端开发者了解页面性能指标并优化加载体验。"
+ },
+ "https://github.com/aniftyco/awesome-tailwindcss#readme": {
+  "name_zh": "Tailwind CSS 精选资源",
+  "desc_zh": "收录 Tailwind CSS 工具类 CSS 框架的相关资源，助力快速开发 UI。",
+  "usage_zh": "适合前端开发者，查找 Tailwind 插件、组件和工具来加快页面开发。"
+ },
+ "https://github.com/seed-rs/awesome-seed-rs#readme": {
+  "name_zh": "Seed 精选资源",
+  "desc_zh": "收录 Rust 框架 Seed 的相关资源，用于构建运行在 WebAssembly 中的 Web 应用。",
+  "usage_zh": "适合想用 Rust 写前端 Web 应用的开发者，查找 Seed 框架的库、教程和示例。"
+ },
+ "https://github.com/pajaydev/awesome-web-performance-budget#readme": {
+  "name_zh": "Web 性能预算精选资源",
+  "desc_zh": "收录保障网站性能指标的技术与工具，涵盖性能预算的制定与执行方法。",
+  "usage_zh": "适合前端和性能优化工程师，学习如何为网站设定并落实性能预算。"
+ },
+ "https://github.com/sergey-pimenov/awesome-web-animation#readme": {
+  "name_zh": "Web 动画精选资源",
+  "desc_zh": "收录浏览器端动画资源，涵盖 JavaScript、CSS、SVG 等技术实现的动画方案。",
+  "usage_zh": "适合前端开发者，查找动画库、教程和示例来为网页添加动效。"
+ },
+ "https://github.com/jetli/awesome-yew#readme": {
+  "name_zh": "Yew 精选资源",
+  "desc_zh": "收录 Rust 框架 Yew 的资源，借鉴 Elm 和 React，用 WebAssembly 构建多线程前端应用。",
+  "usage_zh": "适合用 Rust 开发前端应用的工程师，查找 Yew 组件、工具和教程。"
+ },
+ "https://github.com/nadunindunil/awesome-material-ui#readme": {
+  "name_zh": "Material-UI 精选资源",
+  "desc_zh": "收录 Material Design 风格的 React 组件库 Material-UI 的相关资源。",
+  "usage_zh": "适合 React 开发者，查找 MUI 组件、模板和示例来快速搭建界面。"
+ },
+ "https://github.com/componently-com/awesome-building-blocks-for-web-apps#readme": {
+  "name_zh": "Web 应用构建模块精选资源",
+  "desc_zh": "收录可独立集成到 Web 应用中的功能模块，如即插即用的构建块。",
+  "usage_zh": "适合 Web 开发者，寻找可直接集成到项目里的现成功能组件。"
+ },
+ "https://github.com/TheComputerM/awesome-svelte#readme": {
+  "name_zh": "Svelte 精选资源",
+  "desc_zh": "收录 Svelte 应用框架的精选资源，涵盖相关库、工具与教程。",
+  "usage_zh": "适合 Svelte 开发者，查找框架生态中的组件库和学习资料。"
+ },
+ "https://github.com/klaufel/awesome-design-systems#readme": {
+  "name_zh": "设计系统精选资源",
+  "desc_zh": "收录可复用组件集合与设计规范，通过统一规则保证设计一致性与开发效率。",
+  "usage_zh": "适合设计师和前端团队，参考知名设计系统来搭建自己的组件规范。"
+ },
+ "https://github.com/innocenzi/awesome-inertiajs#readme": {
+  "name_zh": "Inertia.js 精选资源",
+  "desc_zh": "收录 Inertia.js 框架资源，无需单独构建 API 即可开发单页应用。",
+  "usage_zh": "适合 Laravel 等后端框架用户，查找用 Inertia.js 构建 SPA 的资料。"
+ },
+ "https://github.com/mdbootstrap/awesome-mdbootstrap#readme": {
+  "name_zh": "MDBootstrap 精选资源",
+  "desc_zh": "收录 MDBootstrap 的模板、布局、组件和小部件，用于快速搭建网站。",
+  "usage_zh": "适合需要快速建站的开发者，查找 MDBootstrap 现成模板和组件。"
+ },
+ "https://github.com/master-co/awesome-master-css#readme": {
+  "name_zh": "Master CSS 精选资源",
+  "desc_zh": "收录 Master CSS 虚拟 CSS 语言的资源，其语法有增强特性。",
+  "usage_zh": "适合前端开发者，了解和使用 Master CSS 这门增强语法的 CSS 语言。"
+ },
+ "https://github.com/shopify/awesome-hydrogen#readme": {
+  "name_zh": "Hydrogen 精选资源",
+  "desc_zh": "收录 Shopify 边缘优先框架 Hydrogen 的资源，用 React 构建电商店面。",
+  "usage_zh": "适合 Shopify 商店开发者，查找 Hydrogen 组件、示例和教程来建站。"
+ },
+ "https://github.com/thoughtspile/awesome-tiny-js#readme": {
+  "name_zh": "Tiny JS 精选资源",
+  "desc_zh": "收录含依赖不超过 2 kB 的前端小体积 JavaScript 库。",
+  "usage_zh": "适合在意包体积的前端开发者，挑选轻量库替代臃肿依赖。"
+ },
+ "https://github.com/joewdavies/awesome-frontend-gis#readme": {
+  "name_zh": "前端 GIS 精选资源",
+  "desc_zh": "收录浏览器端地理信息系统（GIS）相关资源，如地图库与可视化工具。",
+  "usage_zh": "适合开发地图类 Web 应用的工程师，查找前端 GIS 库和教程。"
+ },
+ "https://github.com/mikbry/awesome-webgpu#readme": {
+  "name_zh": "WebGPU 精选资源",
+  "desc_zh": "收录 WebGPU 相关资源，这是一套在 GPU 上进行渲染与通用计算的 JavaScript API。",
+  "usage_zh": "适合图形和计算密集型 Web 应用开发者，查找 WebGPU 库与示例。"
+ },
+ "https://github.com/idematos/awesome-webassembly#readme": {
+  "name_zh": "WebAssembly 精选资源",
+  "desc_zh": "收录 WebAssembly 可移植二进制格式的资源，用于跨平台高效运行代码。",
+  "usage_zh": "适合想让代码跑在浏览器或多平台的开发者，查找 Wasm 工具与资料。"
+ },
+ "https://github.com/mjhea0/awesome-flask#readme": {
+  "name_zh": "Flask 精选资源",
+  "desc_zh": "收录 Python Web 框架 Flask 相关的精选资源，涵盖扩展、教程与项目。",
+  "usage_zh": "适合 Python 后端开发者，查找 Flask 扩展、示例和学习资料。"
+ },
+ "https://github.com/veggiemonk/awesome-docker#readme": {
+  "name_zh": "Docker 精选资源",
+  "desc_zh": "收录 Docker 相关的资源与项目，覆盖工具、镜像、教程等内容。",
+  "usage_zh": "适合使用容器技术的开发者运维，查找 Docker 工具和最佳实践。"
+ },
+ "https://github.com/iJackUA/awesome-vagrant#readme": {
+  "name_zh": "Vagrant 精选资源",
+  "desc_zh": "收录 Vagrant 虚拟机环境自动化工具的相关资源。",
+  "usage_zh": "适合需要搭建可复现开发环境的开发者，查找 Vagrant 盒子与插件。"
+ },
+ "https://github.com/uralbash/awesome-pyramid#readme": {
+  "name_zh": "Pyramid 精选资源",
+  "desc_zh": "收录 Python 框架 Pyramid 的应用、项目和资源。",
+  "usage_zh": "适合 Python 开发者，查找 Pyramid 框架的项目案例与扩展资源。"
+ },
+ "https://github.com/PerfectCarl/awesome-play1#readme": {
+  "name_zh": "Play1 Framework 精选资源",
+  "desc_zh": "收录 Java 框架 Play 1 的模块、工具和资源合集。",
+  "usage_zh": "适合维护 Play 1 旧项目的 Java 开发者，查找可用模块与工具。"
+ },
+ "https://github.com/friendsofcake/awesome-cakephp#readme": {
+  "name_zh": "CakePHP 精选资源",
+  "desc_zh": "收录 CakePHP 框架的优秀插件、资源和工具。",
+  "usage_zh": "适合 PHP 开发者，查找 CakePHP 插件和资源来加速项目开发。"
+ },
+ "https://github.com/sitepoint-editors/awesome-symfony#readme": {
+  "name_zh": "Symfony 精选资源",
+  "desc_zh": "收录 Symfony 框架的 Bundle、实用工具和资源列表。",
+  "usage_zh": "适合 PHP 开发者，查找 Symfony Bundle 和工具来增强项目功能。"
+ },
+ "https://github.com/pehapkari/awesome-symfony-education#readme": {
+  "name_zh": "Symfony 学习资料精选资源",
+  "desc_zh": "收录 Symfony 周边的学习资料，包括文章、系列教程和书籍，不含 Bundle。",
+  "usage_zh": "适合想系统学习 Symfony 的开发者，按文章、书籍等资料循序渐进。"
+ },
+ "https://github.com/chiraggude/awesome-laravel#readme": {
+  "name_zh": "Laravel 精选资源",
+  "desc_zh": "收录 Laravel 生态的书签、包、教程、视频等优质资源。",
+  "usage_zh": "适合 PHP 开发者，查找 Laravel 包、教程和视频来学习与开发。"
+ },
+ "https://github.com/fukuball/Awesome-Laravel-Education#readme": {
+  "name_zh": "Laravel 学习资料精选资源",
+  "desc_zh": "收录学习 Laravel PHP 框架的精选教育资源。",
+  "usage_zh": "适合 Laravel 初学者，按资源清单系统学习框架知识。"
+ },
+ "https://github.com/gramantin/awesome-rails#readme": {
+  "name_zh": "Rails 精选资源",
+  "desc_zh": "收录 Ruby Web 应用框架 Rails 的精选资源。",
+  "usage_zh": "适合 Ruby 开发者，查找 Rails 的库、教程和工具来开发应用。"
+ },
+ "https://github.com/hothero/awesome-rails-gem#readme": {
+  "name_zh": "Rails Gems 精选资源",
+  "desc_zh": "收录 Rails 开发中常用的优秀 Ruby Gems 合集。",
+  "usage_zh": "适合 Rails 开发者，按功能挑选合适的 Gem 集成到项目中。"
+ },
+ "https://github.com/phalcon/awesome-phalcon#readme": {
+  "name_zh": "Phalcon 精选资源",
+  "desc_zh": "收录 PHP 框架 Phalcon 的库和资源列表。",
+  "usage_zh": "适合 PHP 开发者，查找 Phalcon 的库和资源来构建高性能应用。"
+ },
+ "https://github.com/phanan/htaccess#readme": {
+  "name_zh": ".htaccess 实用片段精选资源",
+  "desc_zh": "收录实用的 Apache .htaccess 配置片段合集。",
+  "usage_zh": "适合网站管理员，直接复制所需的 .htaccess 片段解决重写等配置。"
+ },
+ "https://github.com/fcambus/nginx-resources#readme": {
+  "name_zh": "nginx 精选资源",
+  "desc_zh": "收录 Nginx、Nginx + Lua、OpenResty 和 Tengine 相关的资源合集。",
+  "usage_zh": "适合运维和后端工程师，查找 Nginx 配置、模块与教程。"
+ },
+ "https://github.com/stve/awesome-dropwizard#readme": {
+  "name_zh": "Dropwizard 精选资源",
+  "desc_zh": "收录 Java 框架 Dropwizard 的相关资源。",
+  "usage_zh": "适合 Java 后端开发者，查找 Dropwizard 的库与工具。"
+ },
+ "https://github.com/ramitsurana/awesome-kubernetes#readme": {
+  "name_zh": "Kubernetes 精选资源",
+  "desc_zh": "收录 Kubernetes 的资源，这是一个自动化 Linux 容器操作的开源平台。",
+  "usage_zh": "适合运维和云原生工程师，查找 K8s 工具、教程与最佳实践。"
+ },
+ "https://github.com/unicodeveloper/awesome-lumen#readme": {
+  "name_zh": "Lumen 精选资源",
+  "desc_zh": "收录 Lumen（Laravel 出品的 PHP 微框架）相关资源，含书籍、视频和文章。",
+  "usage_zh": "适合想用 Lumen 构建轻量 API 的 PHP 开发者，查找学习资料。"
+ },
+ "https://github.com/pmuens/awesome-serverless#readme": {
+  "name_zh": "Serverless 精选资源",
+  "desc_zh": "收录无服务器计算与无服务器架构相关的资源和工具。",
+  "usage_zh": "适合构建无服务器应用的开发者，查找框架、教程与最佳实践。"
+ },
+ "https://github.com/PhantomYdn/awesome-wicket#readme": {
+  "name_zh": "Apache Wicket 精选资源",
+  "desc_zh": "收录 Java Web 应用框架 Apache Wicket 的相关资源。",
+  "usage_zh": "适合 Java 开发者，查找 Wicket 的组件、示例和学习资料。"
+ },
+ "https://github.com/vert-x3/vertx-awesome#readme": {
+  "name_zh": "Vert.x 精选资源",
+  "desc_zh": "收录 Vert.x 工具包的资源，用于在 JVM 上构建响应式应用。",
+  "usage_zh": "适合 JVM 开发者，查找 Vert.x 模块和示例来构建响应式服务。"
+ },
+ "https://github.com/shuaibiyy/awesome-terraform#readme": {
+  "name_zh": "Terraform 精选资源",
+  "desc_zh": "收录基础设施即代码工具 Terraform 的相关资源，用于构建、变更和版本化管理基础设施。",
+  "usage_zh": "适合 DevOps 工程师，查找 Terraform 模块、Provider 和工具。"
+ },
+ "https://github.com/vapor-community/awesome-vapor#readme": {
+  "name_zh": "Vapor 精选资源",
+  "desc_zh": "收录 Swift 服务端开发框架 Vapor 的相关资源。",
+  "usage_zh": "适合 iOS/Swift 开发者，用 Vapor 框架查找资料进行服务端开发。"
+ },
+ "https://github.com/ucg8j/awesome-dash#readme": {
+  "name_zh": "Dash 精选资源",
+  "desc_zh": "收录 Python Web 应用框架 Dash 的相关资源。",
+  "usage_zh": "适合数据分析师，查找 Dash 库和示例来搭建数据可视化应用。"
+ },
+ "https://github.com/mjhea0/awesome-fastapi#readme": {
+  "name_zh": "FastAPI 精选资源",
+  "desc_zh": "收录 Python Web 框架 FastAPI 的相关资源。",
+  "usage_zh": "适合 Python 后端开发者，查找 FastAPI 教程、扩展与示例项目。"
+ },
+ "https://github.com/kolomied/awesome-cdk#readme": {
+  "name_zh": "CDK 精选资源",
+  "desc_zh": "收录开源框架 AWS CDK 的资源，用代码方式定义云基础设施。",
+  "usage_zh": "适合云基础设施工程师，查找 CDK 构造库和模式来写 IaC。"
+ },
+ "https://github.com/kdeldycke/awesome-iam#readme": {
+  "name_zh": "IAM 精选资源",
+  "desc_zh": "收录身份与访问管理相关资源，涵盖用户账户、认证与授权。",
+  "usage_zh": "适合后端和安全工程师，查找认证授权方案与身份管理工具。"
+ },
+ "https://github.com/nekofar/awesome-slim#readme": {
+  "name_zh": "Slim 精选资源",
+  "desc_zh": "收录 PHP 框架 Slim 的优秀包和资源。",
+  "usage_zh": "适合 PHP 开发者，查找 Slim 框架的包和资源来构建轻量应用。"
+ },
+ "https://github.com/gofiber/awesome-fiber#readme": {
+  "name_zh": "Fiber 精选资源",
+  "desc_zh": "收录基于 Fasthttp（Go 最快 HTTP 引擎）构建的 Web 框架 Fiber 的资源。",
+  "usage_zh": "适合 Go 开发者，查找 Fiber 中间件、示例和教程来写高性能服务。"
+ },
+ "https://github.com/DevOpsHiveHQ/awesome-kustomize#readme": {
+  "name_zh": "Kustomize 精选资源",
+  "desc_zh": "收录 Kubernetes 原生声明式配置管理工具 Kustomize 的相关资源。",
+  "usage_zh": "适合 Kubernetes 用户，查找 Kustomize 的配置技巧与工具。"
+ },
+ "https://github.com/virtualroot/awesome-opentofu#readme": {
+  "name_zh": "OpenTofu 精选资源",
+  "desc_zh": "收录开源基础设施即代码工具 OpenTofu 的相关资源。",
+  "usage_zh": "适合 DevOps 工程师，查找 OpenTofu 模块和工具来管理基础设施。"
+ },
+ "https://github.com/reflex-dev/awesome-reflex#readme": {
+  "name_zh": "Reflex 精选资源",
+  "desc_zh": "收录 Python Web 框架 Reflex 的资源，纯 Python 即可同时编写前后端，无需 JavaScript。",
+  "usage_zh": "适合 Python 开发者，用 Reflex 查找资料快速搭建全栈 Web 应用。"
+ },
+ "https://github.com/prakhar1989/awesome-courses#readme": {
+  "name_zh": "大学课程精选资源",
+  "desc_zh": "收录学习计算机科学的大学课程清单，涵盖各方向公开课程。",
+  "usage_zh": "适合计算机专业学生和自学者，按方向挑选名校公开课程学习。"
+ },
+ "https://github.com/academic/awesome-datascience#readme": {
+  "name_zh": "Data Science 精选资源",
+  "desc_zh": "数据科学学习与应用资源合集，面向真实世界问题，覆盖理论与实践资料。",
+  "usage_zh": "适合想学数据科学并应用到实际问题的人查找学习路径和工具。"
+ },
+ "https://github.com/siboehm/awesome-learn-datascience#readme": {
+  "name_zh": "Data Science 入门教程精选",
+  "desc_zh": "帮助初学者入门数据科学的精选资源清单，涵盖学习材料与工具。",
+  "usage_zh": "适合零基础新手按清单从头开始学习数据科学。"
+ },
+ "https://github.com/josephmisiti/awesome-machine-learning#readme": {
+  "name_zh": "Machine Learning 精选资源",
+  "desc_zh": "机器学习框架、库和软件的精选清单，按语言和主题分类整理。",
+  "usage_zh": "适合开发者按语言挑选机器学习框架和库用于项目开发。"
+ },
+ "https://github.com/ujjwalkarn/Machine-Learning-Tutorials#readme": {
+  "name_zh": "Machine Learning 教程精选",
+  "desc_zh": "机器学习与深度学习的教程、文章及其他学习资源合集。",
+  "usage_zh": "适合想系统学习机器学习和深度学习方法的人查找教程。"
+ },
+ "https://github.com/arbox/machine-learning-with-ruby#readme": {
+  "name_zh": "ML with Ruby 精选资源",
+  "desc_zh": "用 Ruby 学习、实现和应用机器学习的资源清单。",
+  "usage_zh": "适合 Ruby 开发者查找库和资料来做机器学习项目。"
+ },
+ "https://github.com/likedan/Awesome-CoreML-Models#readme": {
+  "name_zh": "Core ML Models 精选资源",
+  "desc_zh": "Apple 机器学习框架 Core ML 的可用模型合集。",
+  "usage_zh": "适合 iOS/macOS 开发者找现成模型集成到应用里。"
+ },
+ "https://github.com/h2oai/awesome-h2o#readme": {
+  "name_zh": "H2O 精选资源",
+  "desc_zh": "H2O 开源分布式机器学习平台相关资源，提供 R、Python、Scala API。",
+  "usage_zh": "适合用 H2O 做分布式机器学习的开发者查找资料与工具。"
+ },
+ "https://github.com/SE-ML/awesome-seml#readme": {
+  "name_zh": "机器学习软件工程精选资源",
+  "desc_zh": "机器学习软件工程资源，覆盖从实验到生产落地的完整流程。",
+  "usage_zh": "适合要把模型从实验推向生产环境的工程师参考实践方法。"
+ },
+ "https://github.com/georgezouq/awesome-ai-in-finance#readme": {
+  "name_zh": "AI in Finance 精选资源",
+  "desc_zh": "用机器学习解决金融问题的资源合集，覆盖金融 AI 应用。",
+  "usage_zh": "适合想把机器学习用于金融场景的研究者和开发者查找资料。"
+ },
+ "https://github.com/n2cholas/awesome-jax#readme": {
+  "name_zh": "JAX 精选资源",
+  "desc_zh": "JAX 生态资源，结合自动微分与 XLA 编译，面向高性能机器学习研究。",
+  "usage_zh": "适合用 JAX 做高性能机器学习研究的人查库和项目。"
+ },
+ "https://github.com/altamiracorp/awesome-xai#readme": {
+  "name_zh": "XAI 精选资源",
+  "desc_zh": "可解释人工智能资源合集，为机器学习方法提供洞察、解释与可解释性。",
+  "usage_zh": "适合需要解释模型决策的研究者和工程师查找方法与工具。"
+ },
+ "https://github.com/edobashira/speech-language-processing#readme": {
+  "name_zh": "语音与自然语言处理精选资源",
+  "desc_zh": "语音处理与自然语言处理领域资源的精选清单。",
+  "usage_zh": "适合做语音识别或 NLP 研发的人查找资料和工具。"
+ },
+ "https://github.com/dav009/awesome-spanish-nlp#readme": {
+  "name_zh": "Spanish NLP 精选资源",
+  "desc_zh": "面向西班牙语的 NLP 与计算语言学语言资源精选清单。",
+  "usage_zh": "适合处理西班牙语文本的 NLP 开发者查找语料和工具。"
+ },
+ "https://github.com/arbox/nlp-with-ruby#readme": {
+  "name_zh": "NLP with Ruby 精选资源",
+  "desc_zh": "用 Ruby 做实用自然语言处理的精选资源清单。",
+  "usage_zh": "适合 Ruby 开发者查找库和工具来实现文本处理功能。"
+ },
+ "https://github.com/seriousran/awesome-qa#readme": {
+  "name_zh": "Question Answering 精选资源",
+  "desc_zh": "问答系统资源合集，研究机器如何用自然语言提问与回答。",
+  "usage_zh": "适合做问答系统或对话机器人的开发者查找论文与数据集。"
+ },
+ "https://github.com/accelerated-text/awesome-nlg#readme": {
+  "name_zh": "Natural Language Generation 精选资源",
+  "desc_zh": "自然语言生成资源合集，覆盖数据转文本、对话代理与叙事生成应用。",
+  "usage_zh": "适合做文本生成、对话系统的人查找 NLG 方法与项目。"
+ },
+ "https://github.com/theimpossibleastronaut/awesome-linguistics#readme": {
+  "name_zh": "Linguistics 精选资源",
+  "desc_zh": "与语言学相关的各类资源精选清单。",
+  "usage_zh": "适合语言学学习者研究者查找相关学习与研究资料。"
+ },
+ "https://github.com/sobolevn/awesome-cryptography#readme": {
+  "name_zh": "Cryptography 精选资源",
+  "desc_zh": "密码学资源与链接的精选清单，覆盖理论与工具。",
+  "usage_zh": "适合开发者和学习者查找密码学资料、库与实践指导。"
+ },
+ "https://github.com/pFarb/awesome-crypto-papers#readme": {
+  "name_zh": "Crypto Papers 精选资源",
+  "desc_zh": "面向非密码学专家的密码学理论基础论文精选清单。",
+  "usage_zh": "适合开发者阅读密码学理论论文，正确使用加密技术。"
+ },
+ "https://github.com/jbhuang0604/awesome-computer-vision#readme": {
+  "name_zh": "Computer Vision 精选资源",
+  "desc_zh": "计算机视觉领域资源的精选清单，覆盖论文、教程与数据集。",
+  "usage_zh": "适合计算机视觉方向的学生和研究者查找学习资料。"
+ },
+ "https://github.com/ChristosChristofidis/awesome-deep-learning#readme": {
+  "name_zh": "Deep Learning 精选资源",
+  "desc_zh": "深度学习教程、项目与社区资源合集，涵盖神经网络相关内容。",
+  "usage_zh": "适合学深度神经网络的人找教程、项目和社区交流。"
+ },
+ "https://github.com/jtoy/awesome-tensorflow#readme": {
+  "name_zh": "TensorFlow 精选资源",
+  "desc_zh": "TensorFlow 机器智能库相关资源的精选清单。",
+  "usage_zh": "适合 TensorFlow 使用者查找教程、模型和项目示例。"
+ },
+ "https://github.com/aaronhma/awesome-tensorflow-js#readme": {
+  "name_zh": "TensorFlow.js 精选资源",
+  "desc_zh": "TensorFlow.js 资源合集，该库基于 WebGL 加速，用于训练和部署模型。",
+  "usage_zh": "适合想在浏览器或 Node.js 里做机器学习的开发者查找资料。"
+ },
+ "https://github.com/margaretmz/awesome-tensorflow-lite#readme": {
+  "name_zh": "TensorFlow Lite 精选资源",
+  "desc_zh": "TensorFlow Lite 资源合集，该框架为端上机器学习优化 TensorFlow 模型。",
+  "usage_zh": "适合移动端开发者部署轻量模型时查教程与示例。"
+ },
+ "https://github.com/terryum/awesome-deep-learning-papers#readme": {
+  "name_zh": "Deep Learning Papers 精选资源",
+  "desc_zh": "引用最多的深度学习论文精选清单。",
+  "usage_zh": "适合想系统阅读深度学习经典论文的研究者按图索骥。"
+ },
+ "https://github.com/guillaume-chevalier/awesome-deep-learning-resources#readme": {
+  "name_zh": "Deep Learning 学习资源精选",
+  "desc_zh": "作者精心研读过的深度学习资源清单，可用于复习和参考。",
+  "usage_zh": "适合学过深度学习的人复习知识点或查阅参考资料。"
+ },
+ "https://github.com/kjw0612/awesome-deep-vision#readme": {
+  "name_zh": "Deep Vision 精选资源",
+  "desc_zh": "计算机视觉方向的深度学习资源精选清单。",
+  "usage_zh": "适合做视觉深度学习研究的人查找论文、代码和数据集。"
+ },
+ "https://github.com/ossu/computer-science#readme": {
+  "name_zh": "Open Source Society University 精选资源",
+  "desc_zh": "免费的计算机科学自学教育路径，内容按大学课程体系组织。",
+  "usage_zh": "适合自学计算机科学的人按课程路径系统完成学业。"
+ },
+ "https://github.com/lucasviola/awesome-functional-programming#readme": {
+  "name_zh": "Functional Programming 精选资源",
+  "desc_zh": "函数式编程资源合集，包含博客文章、社区、讨论话题和 Wiki 等。",
+  "usage_zh": "适合想学函数式编程的人查找博客、社区和讨论资料。"
+ },
+ "https://github.com/dspinellis/awesome-msr#readme": {
+  "name_zh": "Empirical Software Engineering 精选资源",
+  "desc_zh": "软件系统实证研究资源合集，聚焦基于证据的软件工程研究。",
+  "usage_zh": "适合做软件工程研究的人查找数据、工具和论文。"
+ },
+ "https://github.com/analysis-tools-dev/static-analysis#readme": {
+  "name_zh": "Static Analysis 精选资源",
+  "desc_zh": "各编程语言的静态分析（SAST）工具与 Linter 清单，聚焦提升代码质量。",
+  "usage_zh": "适合开发者按语言挑选静态分析工具来改进代码质量。"
+ },
+ "https://github.com/harpribot/awesome-information-retrieval#readme": {
+  "name_zh": "Information Retrieval 精选资源",
+  "desc_zh": "信息检索领域资源合集，助力开发自己的搜索引擎。",
+  "usage_zh": "适合想做搜索引擎或检索系统的人查找论文与工具。"
+ },
+ "https://github.com/desireevl/awesome-quantum-computing#readme": {
+  "name_zh": "Quantum Computing 精选资源",
+  "desc_zh": "量子计算资源合集，涵盖利用量子力学与量子比特进行计算的内容。",
+  "usage_zh": "适合量子计算入门者和研究者查找学习资料与工具。"
+ },
+ "https://github.com/mostafatouny/awesome-theoretical-computer-science#readme": {
+  "name_zh": "Theoretical Computer Science 精选资源",
+  "desc_zh": "理论计算机科学资源合集，注重数学严谨性，连接计算机科学与纯数学。",
+  "usage_zh": "适合研究计算理论的人查找严谨的数学化教材与论文。"
+ },
+ "https://github.com/jyguyomarch/awesome-conversational-ai#readme": {
+  "name_zh": "Conversational AI 精选资源",
+  "desc_zh": "对话式人工智能资源合集，用于构建聊天机器人和数字助手。",
+  "usage_zh": "适合开发聊天机器人或智能助手的工程师查找工具与实践。"
+ },
+ "https://github.com/steven2358/awesome-generative-ai#readme": {
+  "name_zh": "Generative AI 精选资源",
+  "desc_zh": "生成式人工智能资源合集，覆盖文本、图像、音频等内容的自动生成。",
+  "usage_zh": "适合想了解或开发生成式 AI 应用的开发者查找模型与工具。"
+ },
+ "https://github.com/Renaller/awesome-position-based-quantum-cryptography#readme": {
+  "name_zh": "Position-Based Quantum Cryptography 精选资源",
+  "desc_zh": "基于位置的量子密码学理论资源，利用狭义相对论约束实现特定条件下的量子安全。",
+  "usage_zh": "适合量子密码学方向的研究者查找相关理论与论文。"
+ },
+ "https://github.com/0xnr/awesome-bigdata#readme": {
+  "name_zh": "Big Data 精选资源",
+  "desc_zh": "大数据框架、资源及相关项目的精选清单。",
+  "usage_zh": "适合大数据工程师按需挑选框架和工具搭建数据平台。"
+ },
+ "https://github.com/awesomedata/awesome-public-datasets#readme": {
+  "name_zh": "Public Datasets 精选资源",
+  "desc_zh": "按主题分类的高质量公开数据集清单。",
+  "usage_zh": "适合数据分析者和机器学习研究者找数据集做实验。"
+ },
+ "https://github.com/youngwookim/awesome-hadoop#readme": {
+  "name_zh": "Hadoop 精选资源",
+  "desc_zh": "Hadoop 相关资源合集，该框架用于超大规模数据集的分布式存储与处理。",
+  "usage_zh": "适合用 Hadoop 搭建大数据平台的工程师查资料与工具。"
+ },
+ "https://github.com/igorbarinov/awesome-data-engineering#readme": {
+  "name_zh": "Data Engineering 精选资源",
+  "desc_zh": "面向软件开发者的数据工程工具精选清单。",
+  "usage_zh": "适合数据工程师挑选 ETL、调度等工具搭建数据管道。"
+ },
+ "https://github.com/manuzhang/awesome-streaming#readme": {
+  "name_zh": "Streaming 精选资源",
+  "desc_zh": "流式计算框架与应用等资源的精选清单。",
+  "usage_zh": "适合做实时数据处理的工程师挑选流式框架和方案。"
+ },
+ "https://github.com/awesome-spark/awesome-spark#readme": {
+  "name_zh": "Apache Spark 精选资源",
+  "desc_zh": "Apache Spark 相关资源合集，Spark 是大规模数据处理的统一计算引擎。",
+  "usage_zh": "适合 Spark 使用者查找教程、库和最佳实践案例。"
+ },
+ "https://github.com/ambster-public/awesome-qlik#readme": {
+  "name_zh": "Qlik 精选资源",
+  "desc_zh": "Qlik 商业智能平台相关资源，覆盖数据可视化、分析报表与应用。",
+  "usage_zh": "适合 Qlik 开发者和分析师查找扩展、教程与工具。"
+ },
+ "https://github.com/sduff/awesome-splunk#readme": {
+  "name_zh": "Splunk 精选资源",
+  "desc_zh": "Splunk 平台相关资源，用于实时搜索、监控和分析机器生成的大数据。",
+  "usage_zh": "适合运维和安全分析师查找 Splunk 应用与查询技巧。"
+ },
+ "https://github.com/briatte/awesome-network-analysis#readme": {
+  "name_zh": "Network Analysis 精选资源",
+  "desc_zh": "网络分析领域资源的精选清单。",
+  "usage_zh": "适合做社会网络或图数据分析的人查找工具与文献。"
+ },
+ "https://github.com/papers-we-love/papers-we-love#readme": {
+  "name_zh": "Papers We Love 精选资源",
+  "desc_zh": "计算机科学社区供阅读和讨论的经典论文合集。",
+  "usage_zh": "适合工程师和学爱者阅读经典论文并参与社区讨论。"
+ },
+ "https://github.com/JanVanRyswyck/awesome-talks#readme": {
+  "name_zh": "Talks 精选资源",
+  "desc_zh": "优质的在线技术演讲与屏幕录像视频精选清单。",
+  "usage_zh": "适合开发者观看技术演讲视频学习行业经验。"
+ },
+ "https://github.com/tayllan/awesome-algorithms#readme": {
+  "name_zh": "Algorithms 精选资源",
+  "desc_zh": "学习和练习算法的优质资源精选清单。",
+  "usage_zh": "适合学算法的人找教程、书籍和刷题网站练习。"
+ },
+ "https://github.com/gaerae/awesome-algorithms-education#readme": {
+  "name_zh": "Algorithms 教育精选资源",
+  "desc_zh": "算法学习与练习的教育资源精选清单。",
+  "usage_zh": "适合算法初学者按清单找入门材料并动手练习。"
+ },
+ "https://github.com/enjalot/algovis#readme": {
+  "name_zh": "算法可视化精选资源",
+  "desc_zh": "收录算法可视化相关的项目与链接合集。",
+  "usage_zh": "适合想直观理解算法运行过程的人，查找可视化项目学习。"
+ },
+ "https://github.com/owainlewis/awesome-artificial-intelligence#readme": {
+  "name_zh": "AI 精选资源",
+  "desc_zh": "收录人工智能领域的课程、书籍、视频讲座和论文。",
+  "usage_zh": "适合 AI 学习者，系统查找课程、书籍与论文等学习资料。"
+ },
+ "https://github.com/marcobiedermann/search-engine-optimization#readme": {
+  "name_zh": "SEO 精选资源",
+  "desc_zh": "收录搜索引擎优化的技巧与实用清单。",
+  "usage_zh": "适合网站开发者和运营者，按清单逐项优化站点搜索排名。"
+ },
+ "https://github.com/lnishan/awesome-competitive-programming#readme": {
+  "name_zh": "竞赛编程精选资源",
+  "desc_zh": "收录竞赛编程、算法与数据结构的优质资源。",
+  "usage_zh": "适合备战算法竞赛的选手，查找训练资料与刷题资源。"
+ },
+ "https://github.com/rossant/awesome-math#readme": {
+  "name_zh": "数学精选资源",
+  "desc_zh": "收录数学领域的优质学习资源。",
+  "usage_zh": "适合学生与研究者，按数学分支查找教材和学习材料。"
+ },
+ "https://github.com/passy/awesome-recursion-schemes#readme": {
+  "name_zh": "递归方案精选资源",
+  "desc_zh": "收录递归方案相关资源，用于遍历嵌套数据结构。",
+  "usage_zh": "适合函数式编程爱好者，深入学习递归方案理论与实践。"
+ },
+ "https://github.com/erwanlemerrer/awesome-audit-algorithms#readme": {
+  "name_zh": "算法审计精选资源",
+  "desc_zh": "收录对算法进行算法式审计的相关资源。",
+  "usage_zh": "适合研究算法公平性与透明度的学者，查找审计方法与论文。"
+ },
+ "https://github.com/YuzheSHI/awesome-agi-cocosci#readme": {
+  "name_zh": "AGI & CoCoSci 精选资源",
+  "desc_zh": "收录通用人工智能与计算认知科学相互交融的资源。",
+  "usage_zh": "适合 AGI 与认知科学方向的研究者，查找交叉领域文献。"
+ },
+ "https://github.com/sellisd/awesome-complexity#readme": {
+  "name_zh": "复杂系统精选资源",
+  "desc_zh": "收录研究多部分交互与涌现特性的复杂系统科学资源。",
+  "usage_zh": "适合复杂系统方向的学生和研究者，查找入门与进阶资料。"
+ },
+ "https://github.com/gokayfem/awesome-vlm-architectures#readme": {
+  "name_zh": "VLM 架构精选资源",
+  "desc_zh": "收录视觉语言模型的各种架构相关资源。",
+  "usage_zh": "适合多模态模型研究者，了解和对比各类 VLM 架构设计。"
+ },
+ "https://github.com/EbookFoundation/free-programming-books#readme": {
+  "name_zh": "免费编程书籍精选资源",
+  "desc_zh": "收录可免费阅读的编程类书籍，覆盖多种语言和主题。",
+  "usage_zh": "适合程序员和学习者，按语言或主题查找免费编程电子书。"
+ },
+ "https://github.com/dariubs/GoBooks#readme": {
+  "name_zh": "Go Books 精选资源",
+  "desc_zh": "收录 Go 语言相关书籍清单。",
+  "usage_zh": "适合 Go 开发者，从入门到进阶挑选合适的 Go 书籍。"
+ },
+ "https://github.com/RomanTsegelskyi/rbooks#readme": {
+  "name_zh": "R Books 精选资源",
+  "desc_zh": "收录 R 语言相关书籍的精选清单。",
+  "usage_zh": "适合数据分析师和统计学习者，挑选合适的 R 语言书籍。"
+ },
+ "https://github.com/hackerkid/Mind-Expanding-Books#readme": {
+  "name_zh": "思维拓展书籍精选资源",
+  "desc_zh": "收录能开拓思维、值得阅读的好书清单。",
+  "usage_zh": "适合爱读书的人，寻找下一本拓展视野的好书。"
+ },
+ "https://github.com/TalAter/awesome-book-authoring#readme": {
+  "name_zh": "书籍写作精选资源",
+  "desc_zh": "收录技术书籍作者所需的写作与出版资源。",
+  "usage_zh": "适合计划写技术书的人，查找写作流程与出版指南。"
+ },
+ "https://github.com/sger/ElixirBooks#readme": {
+  "name_zh": "Elixir Books 精选资源",
+  "desc_zh": "收录 Elixir 语言相关书籍清单。",
+  "usage_zh": "适合 Elixir 学习者和开发者，挑选合适的学习书籍。"
+ },
+ "https://github.com/dreikanter/sublime-bookmarks#readme": {
+  "name_zh": "Sublime Text 精选资源",
+  "desc_zh": "收录 Sublime Text 的必备插件与相关资源。",
+  "usage_zh": "适合 Sublime Text 用户，挑选插件提升编辑效率。"
+ },
+ "https://github.com/mhinz/vim-galore#readme": {
+  "name_zh": "Vim 精选资源",
+  "desc_zh": "收录关于 Vim 的各类知识、技巧与学习资料。",
+  "usage_zh": "适合 Vim 使用者，系统学习和深入掌握 Vim 技巧。"
+ },
+ "https://github.com/rockerBOO/awesome-neovim#readme": {
+  "name_zh": "Neovim 精选资源",
+  "desc_zh": "收录 Neovim 编辑器的插件与扩展相关资源。",
+  "usage_zh": "适合 Neovim 用户，查找插件定制自己的开发环境。"
+ },
+ "https://github.com/emacs-tw/awesome-emacs#readme": {
+  "name_zh": "Emacs 精选资源",
+  "desc_zh": "社区维护的 Emacs 实用包、库及其他资源的清单。",
+  "usage_zh": "适合 Emacs 用户，查找扩展包打造自己的工作环境。"
+ },
+ "https://github.com/viatsko/awesome-vscode#readme": {
+  "name_zh": "VS Code 精选资源",
+  "desc_zh": "收录跨平台开源编辑器 VS Code 的插件与资源。",
+  "usage_zh": "适合 VS Code 用户，挑选插件和技巧优化编辑体验。"
+ },
+ "https://github.com/ellisonleao/magictools#readme": {
+  "name_zh": "游戏开发精选资源",
+  "desc_zh": "收录游戏开发所需的引擎、工具与教程等资源。",
+  "usage_zh": "适合独立游戏开发者，按开发环节查找工具和资料。"
+ },
+ "https://github.com/hzoo/awesome-gametalks#readme": {
+  "name_zh": "游戏演讲精选资源",
+  "desc_zh": "收录游戏开发、设计等主题的演讲视频清单。",
+  "usage_zh": "适合游戏从业者，观看行业演讲学习设计与开发经验。"
+ },
+ "https://github.com/godotengine/awesome-godot#readme": {
+  "name_zh": "Godot 精选资源",
+  "desc_zh": "收录 Godot 引擎的自由开源插件、脚本和扩展资源。",
+  "usage_zh": "适合 Godot 开发者，查找插件和脚本扩展游戏功能。"
+ },
+ "https://github.com/michelpereira/awesome-open-source-games#readme": {
+  "name_zh": "开源游戏精选资源",
+  "desc_zh": "收录源代码公开在 GitHub 上的游戏合集。",
+  "usage_zh": "适合玩家和开发者，寻找可玩、可学习的开源游戏项目。"
+ },
+ "https://github.com/hkirat/awesome-chess#readme": {
+  "name_zh": "国际象棋精选资源",
+  "desc_zh": "收录国际象棋相关的资源清单。",
+  "usage_zh": "适合国际象棋爱好者和开发者，查找学习与开发资源。"
+ },
+ "https://github.com/love2d-community/awesome-love2d#readme": {
+  "name_zh": "LÖVE 精选资源",
+  "desc_zh": "收录 LÖVE 游戏引擎的库、资源与实用工具。",
+  "usage_zh": "适合用 LÖVE 做游戏的人，查找库和教程加快开发。"
+ },
+ "https://github.com/pico-8/awesome-PICO-8#readme": {
+  "name_zh": "PICO-8 精选资源",
+  "desc_zh": "收录 PICO-8 虚拟游戏机的资源、游戏卡带与工具。",
+  "usage_zh": "适合 PICO-8 创作者，查找工具、卡带和学习范例。"
+ },
+ "https://github.com/gbdev/awesome-gbdev#readme": {
+  "name_zh": "Game Boy 开发精选资源",
+  "desc_zh": "收录 Game Boy 开发的工具、文档、模拟器与开源 ROM 等资源。",
+  "usage_zh": "适合复古游戏机爱好者，学习 Game Boy 游戏开发。"
+ },
+ "https://github.com/ConstructCommunity/awesome-construct#readme": {
+  "name_zh": "Construct 2 精选资源",
+  "desc_zh": "收录 Construct 2 与 Construct 3 引擎的工具、教程和示例。",
+  "usage_zh": "适合用 Construct 做游戏的人，查找教程与工具上手开发。"
+ },
+ "https://github.com/stetso/awesome-gideros#readme": {
+  "name_zh": "Gideros 精选资源",
+  "desc_zh": "收录 Gideros 游戏引擎的资源、类库与技巧。",
+  "usage_zh": "适合 Gideros 开发者，查找类库和技巧提升开发效率。"
+ },
+ "https://github.com/bs-community/awesome-minecraft#readme": {
+  "name_zh": "Minecraft 精选资源",
+  "desc_zh": "收录沙盒游戏 Minecraft 相关的资源清单。",
+  "usage_zh": "适合 Minecraft 玩家和模组开发者，查找相关工具资料。"
+ },
+ "https://github.com/tomodachi94/awesome-computercraft#readme": {
+  "name_zh": "ComputerCraft 精选资源",
+  "desc_zh": "收录 Minecraft 模组 ComputerCraft 相关的资源清单。",
+  "usage_zh": "适合玩 ComputerCraft 的玩家，查找程序与开发资料。"
+ },
+ "https://github.com/leomaurodesenv/game-datasets#readme": {
+  "name_zh": "游戏数据集精选资源",
+  "desc_zh": "收录用于游戏中人工智能的数据集与相关材料。",
+  "usage_zh": "适合游戏 AI 研究者，查找数据集训练和评测模型。"
+ },
+ "https://github.com/Dvergar/awesome-haxe-gamedev#readme": {
+  "name_zh": "Haxe 游戏开发精选资源",
+  "desc_zh": "收录用 Haxe 语言进行跨平台游戏开发的资源。",
+  "usage_zh": "适合 Haxe 游戏开发者，查找框架与工具做跨平台游戏。"
+ },
+ "https://github.com/rafaskb/awesome-libgdx#readme": {
+  "name_zh": "libGDX 精选资源",
+  "desc_zh": "收录 Java 游戏框架 libGDX 的相关资源。",
+  "usage_zh": "适合用 libGDX 开发游戏的 Java 程序员，查找库与教程。"
+ },
+ "https://github.com/playcanvas/awesome-playcanvas#readme": {
+  "name_zh": "PlayCanvas 精选资源",
+  "desc_zh": "收录 PlayCanvas 引擎的素材、资源与相关内容。",
+  "usage_zh": "适合 PlayCanvas 开发者，查找素材和资源构建网页游戏。"
+ },
+ "https://github.com/radek-sprta/awesome-game-remakes#readme": {
+  "name_zh": "游戏重制精选资源",
+  "desc_zh": "收录持续维护的经典游戏开源重制项目。",
+  "usage_zh": "适合怀旧玩家和开发者，寻找经典游戏的开源重制版。"
+ },
+ "https://github.com/flame-engine/awesome-flame#readme": {
+  "name_zh": "Flame 精选资源",
+  "desc_zh": "收录 Flutter 游戏引擎 Flame 的相关资源。",
+  "usage_zh": "适合 Flutter 开发者，用 Flame 引擎查找资源做游戏。"
+ },
+ "https://github.com/mhxion/awesome-discord-communities#readme": {
+  "name_zh": "Discord 社区精选资源",
+  "desc_zh": "收录可与朋友和同好交流的 Discord 社区清单。",
+  "usage_zh": "适合想找技术交流圈的人，加入合适的 Discord 社区。"
+ },
+ "https://github.com/tobiasvl/awesome-chip-8#readme": {
+  "name_zh": "CHIP-8 精选资源",
+  "desc_zh": "收录 70 年代虚拟计算机游戏机 CHIP-8 的相关资源。",
+  "usage_zh": "适合复古计算爱好者，学习 CHIP-8 模拟器开发。"
+ },
+ "https://github.com/michelpereira/awesome-games-of-coding#readme": {
+  "name_zh": "编程游戏精选资源",
+  "desc_zh": "收录通过制作游戏来学习编程语言的资源。",
+  "usage_zh": "适合想边玩边学编程的人，用游戏方式练习编程语言。"
+ },
+ "https://github.com/strift/awesome-esports#readme": {
+  "name_zh": "电竞精选资源",
+  "desc_zh": "收录电子竞技相关的资源清单。",
+  "usage_zh": "适合电竞爱好者和从业者，查找行业资料与数据资源。"
+ },
+ "https://github.com/notpresident35/awesome-learn-gamedev#readme": {
+  "name_zh": "游戏开发学习精选资源",
+  "desc_zh": "收录学习视频游戏制作技艺的相关资源。",
+  "usage_zh": "适合游戏开发初学者，系统查找入门学习材料。"
+ },
+ "https://github.com/stevinz/awesome-game-engine-dev#readme": {
+  "name_zh": "游戏引擎开发精选资源",
+  "desc_zh": "收录构建加速游戏创作软件的相关资源。",
+  "usage_zh": "适合想自研游戏引擎的开发者，查找学习资料与参考。"
+ },
+ "https://github.com/bytecauldron/awesome-gamemaker#readme": {
+  "name_zh": "GameMaker 精选资源",
+  "desc_zh": "收录 GameMaker 引擎的库、代码片段、指南和项目。",
+  "usage_zh": "适合 GameMaker 开发者，查找库和指南加快游戏制作。"
+ },
+ "https://github.com/vhladiienko/awesome-game-production#readme": {
+  "name_zh": "游戏制作管理精选资源",
+  "desc_zh": "收录从概念到发行的游戏设计、开发、测试与发行流程管理资源。",
+  "usage_zh": "适合游戏制作人，学习项目管理和团队协作流程。"
+ },
+ "https://github.com/Symbitic/awesome-babylonjs#readme": {
+  "name_zh": "Babylon.js 精选资源",
+  "desc_zh": "收录跨平台网页与原生游戏开发引擎 Babylon.js 的资源。",
+  "usage_zh": "适合 WebGL 游戏开发者，查找 Babylon.js 教程与工具。"
+ },
+ "https://github.com/awesome-roblox/awesome-roblox#readme": {
+  "name_zh": "Roblox 精选资源",
+  "desc_zh": "收录承载海量沉浸式体验的平台 Roblox 的相关资源。",
+  "usage_zh": "适合 Roblox 创作者和开发者，查找开发工具与资料。"
+ },
+ "https://github.com/sindresorhus/quick-look-plugins#readme": {
+  "name_zh": "Quick Look 插件精选资源",
+  "desc_zh": "收录面向开发者的 macOS Quick Look 实用插件。",
+  "usage_zh": "适合 macOS 开发者，安装插件预览各类文件格式。"
+ },
+ "https://github.com/jondot/awesome-devenv#readme": {
+  "name_zh": "Dev Env 精选资源",
+  "desc_zh": "打造优秀开发环境的工具、资源和工作流技巧精选清单。",
+  "usage_zh": "开发者搭建和优化本地开发环境时，来这里找工具和最佳实践。"
+ },
+ "https://github.com/webpro/awesome-dotfiles#readme": {
+  "name_zh": "Dotfiles 精选资源",
+  "desc_zh": "收录 dotfiles 相关的框架、教程和示例配置等资源。",
+  "usage_zh": "想管理和分享自己的环境配置文件时，来这里找方案和参考。"
+ },
+ "https://github.com/alebcay/awesome-shell#readme": {
+  "name_zh": "Shell 精选资源",
+  "desc_zh": "命令行框架、工具包、指南和小工具的精选清单。",
+  "usage_zh": "想提升命令行效率的开发者，来这里挑选 shell 框架和工具。"
+ },
+ "https://github.com/jorgebucaran/awsm.fish#readme": {
+  "name_zh": "Fish 精选资源",
+  "desc_zh": "Fish shell 的提示符、插件及其他宝藏资源的精选集。",
+  "usage_zh": "Fish shell 用户想美化终端、加装插件时，来这里挑选资源。"
+ },
+ "https://github.com/agarrharr/awesome-cli-apps#readme": {
+  "name_zh": "Command-Line Apps 精选资源",
+  "desc_zh": "各类实用命令行应用的精选清单。",
+  "usage_zh": "想用命令行工具替代图形软件的用户，来这里按需挑选应用。"
+ },
+ "https://github.com/unixorn/awesome-zsh-plugins#readme": {
+  "name_zh": "ZSH Plugins 精选资源",
+  "desc_zh": "收录 ZSH 框架、插件、主题和教程的资源合集。",
+  "usage_zh": "ZSH 用户配置插件和主题时，来这里寻找合适的框架与教程。"
+ },
+ "https://github.com/phillipadsmith/awesome-github#readme": {
+  "name_zh": "GitHub 精选资源",
+  "desc_zh": "围绕 Git 托管服务 GitHub 的资源精选清单。",
+  "usage_zh": "想深入了解和用好 GitHub 的用户，来这里发现相关工具与资源。"
+ },
+ "https://github.com/stefanbuck/awesome-browser-extensions-for-github#readme": {
+  "name_zh": "GitHub 浏览器扩展精选资源",
+  "desc_zh": "收录为 GitHub 增强功能的优秀浏览器扩展合集。",
+  "usage_zh": "常用 GitHub 网页端的用户，来这里挑选浏览器扩展提升体验。"
+ },
+ "https://github.com/tiimgreen/github-cheat-sheet#readme": {
+  "name_zh": "GitHub Cheat Sheet 精选资源",
+  "desc_zh": "汇总 Git 与 GitHub 的各种实用功能和技巧清单。",
+  "usage_zh": "想快速掌握 Git 和 GitHub 冷门实用功能的用户，速查这份清单。"
+ },
+ "https://github.com/matchai/awesome-pinned-gists#readme": {
+  "name_zh": "Pinned Gists 精选资源",
+  "desc_zh": "收录用于 GitHub 个人主页的动态置顶 Gist 资源。",
+  "usage_zh": "想美化 GitHub 个人主页、展示动态卡片的开发者，来这里找工具。"
+ },
+ "https://github.com/arslanbilal/git-cheat-sheet#readme": {
+  "name_zh": "Git Cheat Sheet & Git Flow 精选资源",
+  "desc_zh": "Git 命令与 Git Flow 工作流的速查表资源。",
+  "usage_zh": "开发者日常查 Git 命令用法、学习 Git Flow 分支流程时使用。"
+ },
+ "https://github.com/git-tips/tips#readme": {
+  "name_zh": "Git Tips 精选资源",
+  "desc_zh": "汇总最常用的 Git 使用技巧和窍门。",
+  "usage_zh": "遇到 Git 操作问题或想提升熟练度的开发者，速查这些技巧。"
+ },
+ "https://github.com/stevemao/awesome-git-addons#readme": {
+  "name_zh": "Git Add-ons 精选资源",
+  "desc_zh": "收录增强 git 命令行体验的插件和扩展工具。",
+  "usage_zh": "想让 git 命令行更强大的开发者，来这里挑选插件和附加工具。"
+ },
+ "https://github.com/compscilauren/awesome-git-hooks#readme": {
+  "name_zh": "Git Hooks 精选资源",
+  "desc_zh": "收录在 git 工作流中自动执行任务的钩子脚本资源。",
+  "usage_zh": "想在提交、推送等环节自动化检查的开发者，来找现成钩子脚本。"
+ },
+ "https://github.com/moul/awesome-ssh#readme": {
+  "name_zh": "SSH 精选资源",
+  "desc_zh": "SSH 相关的工具、库、教程等资源精选清单。",
+  "usage_zh": "经常远程管理服务器的运维和开发者，来这里找 SSH 工具与方案。"
+ },
+ "https://github.com/tvvocold/FOSS-for-Dev#readme": {
+  "name_zh": "FOSS for Developers 精选资源",
+  "desc_zh": "面向开发者的自由开源软件资源汇总。",
+  "usage_zh": "想寻找免费开源的开发工具替代付费软件的开发者，来这里查找。"
+ },
+ "https://github.com/bnb/awesome-hyper#readme": {
+  "name_zh": "Hyper 精选资源",
+  "desc_zh": "收录 Hyper 终端的主题、插件等扩展资源。",
+  "usage_zh": "Hyper 终端用户想定制外观和功能时，来这里挑选主题和插件。"
+ },
+ "https://github.com/k4m4/terminals-are-sexy#readme": {
+  "name_zh": "Terminals Are Sexy 精选资源",
+  "desc_zh": "面向命令行爱好者的终端框架、插件与资源精选清单。",
+  "usage_zh": "命令行爱好者打造美观强大的终端环境时，来这里挑选资源。"
+ },
+ "https://github.com/sdras/awesome-actions#readme": {
+  "name_zh": "GitHub Actions 精选资源",
+  "desc_zh": "收录 GitHub Actions 工作流自动化相关的动作与资源。",
+  "usage_zh": "想用 GitHub Actions 自动化构建部署的开发者，来找现成动作。"
+ },
+ "https://github.com/michaelbrusegard/awesome-wezterm#readme": {
+  "name_zh": "WezTerm 精选资源",
+  "desc_zh": "收录 WezTerm 终端模拟器的配置、主题和插件资源。",
+  "usage_zh": "WezTerm 用户想定制终端外观与功能时，来这里找配置和插件。"
+ },
+ "https://github.com/sindresorhus/awesome-scifi#readme": {
+  "name_zh": "Science Fiction 精选资源",
+  "desc_zh": "值得消费的科幻作品精选清单。",
+  "usage_zh": "科幻爱好者想找值得一看的科幻作品时，来这里按类挑选。"
+ },
+ "https://github.com/RichardLitt/awesome-fantasy#readme": {
+  "name_zh": "Fantasy 精选资源",
+  "desc_zh": "值得阅读的奇幻文学作品精选清单。",
+  "usage_zh": "奇幻文学爱好者挑选下一本读物时，来这里找口碑作品。"
+ },
+ "https://github.com/ayr-ton/awesome-geek-podcasts#readme": {
+  "name_zh": "Podcasts 精选资源",
+  "desc_zh": "收录值得一听的极客播客节目清单。",
+  "usage_zh": "想在通勤或休息时听科技类播客的极客，来这里挑节目订阅。"
+ },
+ "https://github.com/zudochkin/awesome-newsletters#readme": {
+  "name_zh": "Email Newsletters 精选资源",
+  "desc_zh": "收录优质电子邮件通讯（Newsletter）的清单。",
+  "usage_zh": "想定期通过邮件获取技术与行业资讯的人，来这里挑选订阅源。"
+ },
+ "https://github.com/victorlaerte/awesome-it-quotes#readme": {
+  "name_zh": "IT Quotes 精选资源",
+  "desc_zh": "汇集 IT 历史上名人名言的语录清单。",
+  "usage_zh": "想引用 IT 界经典名言写文章或演讲的人，来这里查找语录。"
+ },
+ "https://github.com/numetriclabz/awesome-db#readme": {
+  "name_zh": "Database 精选资源",
+  "desc_zh": "各类数据库库、资源及相关工具的精选清单。",
+  "usage_zh": "为项目选型数据库或查找学习资料的开发者，从这里总览入手。"
+ },
+ "https://github.com/shlomi-noach/awesome-mysql#readme": {
+  "name_zh": "MySQL 精选资源",
+  "desc_zh": "MySQL 相关软件、库、工具和资源的精选清单。",
+  "usage_zh": "MySQL 用户查找管理工具、监控方案和学习资源时使用。"
+ },
+ "https://github.com/dahlia/awesome-sqlalchemy#readme": {
+  "name_zh": "SQLAlchemy 精选资源",
+  "desc_zh": "SQLAlchemy 相关工具和扩展库的精选清单。",
+  "usage_zh": "用 Python 做 ORM 开发的工程师，来找 SQLAlchemy 的扩展与工具。"
+ },
+ "https://github.com/mark-rushakoff/awesome-influxdb#readme": {
+  "name_zh": "InfluxDB 精选资源",
+  "desc_zh": "InfluxDB 相关项目、库和工具的精选清单。",
+  "usage_zh": "用时序数据库做监控和物联网数据存储的工程师，来找配套工具。"
+ },
+ "https://github.com/neueda/awesome-neo4j#readme": {
+  "name_zh": "Neo4j 精选资源",
+  "desc_zh": "Neo4j 图数据库相关资源的精选清单。",
+  "usage_zh": "用图数据库开发知识图谱或关系分析的工程师，来找工具和库。"
+ },
+ "https://github.com/ramnes/awesome-mongodb#readme": {
+  "name_zh": "MongoDB 精选资源",
+  "desc_zh": "MongoDB 相关资源、库、工具和应用的精选清单。",
+  "usage_zh": "MongoDB 开发者查找驱动、GUI 工具和学习资料时使用。"
+ },
+ "https://github.com/d3viant0ne/awesome-rethinkdb#readme": {
+  "name_zh": "RethinkDB 精选资源",
+  "desc_zh": "RethinkDB 相关资源、库、工具和应用的精选清单。",
+  "usage_zh": "RethinkDB 用户查找客户端库和配套工具时使用。"
+ },
+ "https://github.com/mohataher/awesome-tinkerpop#readme": {
+  "name_zh": "TinkerPop 精选资源",
+  "desc_zh": "TinkerPop 图计算框架相关的资源精选清单。",
+  "usage_zh": "使用 Apache TinkerPop 做图计算的开发者，来找工具和学习资料。"
+ },
+ "https://github.com/dhamaniasad/awesome-postgres#readme": {
+  "name_zh": "PostgreSQL 精选资源",
+  "desc_zh": "PostgreSQL 相关软件、库、工具和资源的精选清单。",
+  "usage_zh": "PostgreSQL 用户查找扩展、管理工具和学习资源时使用。"
+ },
+ "https://github.com/quangv/awesome-couchdb#readme": {
+  "name_zh": "CouchDB 精选资源",
+  "desc_zh": "CouchDB 文档型 NoSQL 数据库的资源精选清单。",
+  "usage_zh": "CouchDB 开发者查找库、工具和学习资料时使用。"
+ },
+ "https://github.com/rayokota/awesome-hbase#readme": {
+  "name_zh": "HBase 精选资源",
+  "desc_zh": "分布式可扩展大数据存储 HBase 的资源精选清单。",
+  "usage_zh": "做大数据存储开发的工程师，来找 HBase 的工具、库和资料。"
+ },
+ "https://github.com/erictleung/awesome-nosql-guides#readme": {
+  "name_zh": "NoSQL Guides 精选资源",
+  "desc_zh": "非关系型、分布式、可水平扩展数据库的使用指南合集。",
+  "usage_zh": "想学习 NoSQL 数据库选型和使用方法的开发者，来读这些指南。"
+ },
+ "https://github.com/mgramin/awesome-db-tools#readme": {
+  "name_zh": "Database Tools 精选资源",
+  "desc_zh": "让数据库工作更轻松的各类工具精选清单。",
+  "usage_zh": "开发运维人员挑选数据库管理、监控、迁移等工具时使用。"
+ },
+ "https://github.com/vaticle/typedb-awesome#readme": {
+  "name_zh": "TypeDB 精选资源",
+  "desc_zh": "TypeDB 逻辑数据库相关的资源精选清单。",
+  "usage_zh": "用 TypeDB 构建复杂数据网络和知识层的开发者，来找工具资料。"
+ },
+ "https://github.com/lyqht/awesome-supabase#readme": {
+  "name_zh": "Supabase 精选资源",
+  "desc_zh": "Firebase 开源替代品 Supabase 的资源精选清单。",
+  "usage_zh": "想用 Supabase 快速搭建应用后端的开发者，来找工具和教程。"
+ },
+ "https://github.com/benallfree/awesome-pocketbase#readme": {
+  "name_zh": "PocketBase 精选资源",
+  "desc_zh": "基于 Go 的单文件开源后端 PocketBase 的资源合集。",
+  "usage_zh": "想用单文件后端快速开发小型应用的开发者，来找扩展和资料。"
+ },
+ "https://github.com/tyaga001/awesome-neon#readme": {
+  "name_zh": "Neon 精选资源",
+  "desc_zh": "AWS Aurora 开源替代品 Neon 的资源精选清单。",
+  "usage_zh": "使用 Neon 云数据库的开发者，来找工具、集成和学习资源。"
+ },
+ "https://github.com/brabadu/awesome-fonts#readme": {
+  "name_zh": "Fonts 精选资源",
+  "desc_zh": "字体及相关资源的精选清单。",
+  "usage_zh": "设计师和开发者挑选项目用字体的字体资源时使用。"
+ },
+ "https://github.com/chrissimpkins/codeface#readme": {
+  "name_zh": "Codeface 精选资源",
+  "desc_zh": "适用于代码编辑器的等宽字体资源合集。",
+  "usage_zh": "想给编辑器换一款舒适编程字体的开发者，来这里挑选。"
+ },
+ "https://github.com/neutraltone/awesome-stock-resources#readme": {
+  "name_zh": "Stock Resources 精选资源",
+  "desc_zh": "免费图库、视频和插画等素材网站的链接合集。",
+  "usage_zh": "设计师和内容创作者找免费图片、视频、插画素材时使用。"
+ },
+ "https://github.com/davisonio/awesome-gif#readme": {
+  "name_zh": "GIF 精选资源",
+  "desc_zh": "GIF 动图相关的工具、库和资源精选清单。",
+  "usage_zh": "需要制作、处理或查找 GIF 动图的开发者，来找工具和库。"
+ },
+ "https://github.com/ciconia/awesome-music#readme": {
+  "name_zh": "Music 精选资源",
+  "desc_zh": "音乐相关开源项目与资源的精选清单。",
+  "usage_zh": "音乐开发者和爱好者查找音频工具、库和开源项目时使用。"
+ },
+ "https://github.com/44bits/awesome-opensource-documents#readme": {
+  "name_zh": "Open Source Documents 精选资源",
+  "desc_zh": "开源或开源授权的文档、指南和书籍精选清单。",
+  "usage_zh": "想免费阅读高质量技术书籍和指南的学习者，来这里查找。"
+ },
+ "https://github.com/willianjusten/awesome-audio-visualization#readme": {
+  "name_zh": "Audio Visualization 精选资源",
+  "desc_zh": "音频可视化相关的项目、库和资源精选清单。",
+  "usage_zh": "做音频可视化效果的创意开发者，来找参考案例和实现库。"
+ },
+ "https://github.com/ebu/awesome-broadcasting#readme": {
+  "name_zh": "Broadcasting 精选资源",
+  "desc_zh": "广播技术相关的开源资源精选清单。",
+  "usage_zh": "从事音视频广播和流媒体开发的工程师，来找开源工具方案。"
+ },
+ "https://github.com/Siilwyn/awesome-pixel-art#readme": {
+  "name_zh": "像素画精选资源",
+  "desc_zh": "收录像素画相关的教程、工具、素材与社区资源。",
+  "usage_zh": "适合像素画学习者与创作者，找绘制工具和参考素材。"
+ },
+ "https://github.com/transitive-bullshit/awesome-ffmpeg#readme": {
+  "name_zh": "FFmpeg 精选资源",
+  "desc_zh": "收录 FFmpeg 音视频录制、转换、推流相关的工具与封装库。",
+  "usage_zh": "适合音视频开发者，查找 FFmpeg 命令示例和各语言封装库。"
+ },
+ "https://github.com/notlmn/awesome-icons#readme": {
+  "name_zh": "图标精选资源",
+  "desc_zh": "收录可下载的 SVG、PNG、字体格式图标项目。",
+  "usage_zh": "适合设计师与前端开发者，为项目找现成可用的图标。"
+ },
+ "https://github.com/stingalleman/awesome-audiovisual#readme": {
+  "name_zh": "专业视听精选资源",
+  "desc_zh": "收录专业环境下的灯光、音频、视频设备与技术资源。",
+  "usage_zh": "适合演出、会议等现场的视听技术人员，查设备方案。"
+ },
+ "https://github.com/mfkl/awesome-vlc#readme": {
+  "name_zh": "VLC 精选资源",
+  "desc_zh": "收录 VLC 跨平台媒体播放器与流媒体服务器相关资源。",
+  "usage_zh": "适合使用或集成 VLC 的开发者，找插件、库和使用技巧。"
+ },
+ "https://github.com/Mo-way/awesome-aoip#readme": {
+  "name_zh": "Audio Over IP 精选资源",
+  "desc_zh": "收录通过 IP 网络可靠传输低延迟无压缩音频的技术资源。",
+  "usage_zh": "适合音频工程与网络技术人员，了解 AoIP 方案与协议。"
+ },
+ "https://github.com/therebelrobot/awesome-workshopper#readme": {
+  "name_zh": "命令行教程精选资源",
+  "desc_zh": "收录各类命令行交互式 workshopper/adventure 教程。",
+  "usage_zh": "适合想在终端里动手学技术的开发者，边练边学新技能。"
+ },
+ "https://github.com/karlhorky/learn-to-program#readme": {
+  "name_zh": "编程入门精选资源",
+  "desc_zh": "收录学习编程的教育资源，侧重 Web 开发基础。",
+  "usage_zh": "适合编程零基础新手，按资源路线系统学习编程入门。"
+ },
+ "https://github.com/matteofigus/awesome-speaking#readme": {
+  "name_zh": "公众演讲精选资源",
+  "desc_zh": "收录关于公开演讲技巧与经验的学习资源。",
+  "usage_zh": "适合准备技术分享或演讲的人，提升演讲与表达能力。"
+ },
+ "https://github.com/lucasviola/awesome-tech-videos#readme": {
+  "name_zh": "技术视频精选资源",
+  "desc_zh": "收录 YouTube、Vimeo 等平台上的技术大会演讲视频。",
+  "usage_zh": "适合开发者与技术爱好者，观看大会演讲获取技术灵感。"
+ },
+ "https://github.com/watson/awesome-computer-history#readme": {
+  "name_zh": "计算机史精选资源",
+  "desc_zh": "收录计算机历史相关的视频、纪录片与轶事资料。",
+  "usage_zh": "适合对计算机发展史感兴趣的人，找纪录片和历史资料。"
+ },
+ "https://github.com/HollyAdele/awesome-programming-for-kids#readme": {
+  "name_zh": "少儿编程精选资源",
+  "desc_zh": "收录教孩子学编程的课程、游戏与工具资源。",
+  "usage_zh": "适合家长和老师，为孩子挑选合适的编程启蒙资源。"
+ },
+ "https://github.com/RahulBirCodes/awesome-steam#readme": {
+  "name_zh": "STEAM 教育精选资源",
+  "desc_zh": "收录覆盖各学段的科学、技术、工程、艺术、数学课程补充资源。",
+  "usage_zh": "适合老师与学生，按学段和课程找 STEAM 教学补充材料。"
+ },
+ "https://github.com/yrgo/awesome-educational-games#readme": {
+  "name_zh": "教育游戏精选资源",
+  "desc_zh": "收录边玩边学的教育类游戏资源。",
+  "usage_zh": "适合家长与教育者，用游戏方式帮孩子学习各科知识。"
+ },
+ "https://github.com/micromata/awesome-javascript-learning#readme": {
+  "name_zh": "JavaScript 学习精选资源",
+  "desc_zh": "收录精选的 JavaScript 学习资源，小而精的入门清单。",
+  "usage_zh": "适合 JavaScript 初学者，按清单精选资料系统学习。"
+ },
+ "https://github.com/micromata/awesome-css-learning#readme": {
+  "name_zh": "CSS 学习精选资源",
+  "desc_zh": "收录 CSS 语言及其模块相关的学习资源。",
+  "usage_zh": "适合想深入掌握 CSS 的前端学习者，找语言与模块教程。"
+ },
+ "https://github.com/dend/awesome-product-management#readme": {
+  "name_zh": "产品管理精选资源",
+  "desc_zh": "收录帮助提升产品管理能力的学习与实践资源。",
+  "usage_zh": "适合产品经理，系统学习产品方法论并提升工作技能。"
+ },
+ "https://github.com/liuchong/awesome-roadmaps#readme": {
+  "name_zh": "技术路线图精选资源",
+  "desc_zh": "收录指引知识与技能提升路径的各类技术路线图。",
+  "usage_zh": "适合开发者与学生，规划职业方向的学习成长路线。"
+ },
+ "https://github.com/JoseDeFreitas/awesome-youtubers#readme": {
+  "name_zh": "技术 YouTuber 精选资源",
+  "desc_zh": "收录在 YouTube 上教授技术知识的视频创作者。",
+  "usage_zh": "适合想看视频学技术的人，按主题找优质技术频道。"
+ },
+ "https://github.com/dribdat/awesome-hackathon#readme": {
+  "name_zh": "黑客松精选资源",
+  "desc_zh": "收录组织有趣且高效的黑客马拉松相关工具与资源。",
+  "usage_zh": "适合黑客松组织者与参赛者，筹备活动或找参赛指南。"
+ },
+ "https://github.com/PanXProject/awesome-certificates#readme": {
+  "name_zh": "免费认证证书精选资源",
+  "desc_zh": "收录免费的计算机科学类认证课程与证书资源。",
+  "usage_zh": "适合学习者与求职者，考免费证书展示专业技能。"
+ },
+ "https://github.com/paragonie/awesome-appsec#readme": {
+  "name_zh": "应用安全精选资源",
+  "desc_zh": "收录学习应用安全相关的资料、工具与实践资源。",
+  "usage_zh": "适合开发者与安全工程师，学习应用安全防护知识。"
+ },
+ "https://github.com/sbilly/awesome-security#readme": {
+  "name_zh": "安全精选资源",
+  "desc_zh": "收录安全领域的软件、库、文档、书籍与各类资源。",
+  "usage_zh": "适合安全从业者，按类别查找安全工具与学习资料。"
+ },
+ "https://github.com/apsdehal/awesome-ctf#readme": {
+  "name_zh": "CTF 精选资源",
+  "desc_zh": "收录 CTF 夺旗赛相关的工具、平台与学习资源。",
+  "usage_zh": "适合 CTF 选手与安全学习者，备赛刷题找工具。"
+ },
+ "https://github.com/brootware/awesome-cyber-security-university#readme": {
+  "name_zh": "网络安全大学精选资源",
+  "desc_zh": "收录注重动手实践的免费网络安全教育资源。",
+  "usage_zh": "适合自学网络安全的人，按免费课程动手练习。"
+ },
+ "https://github.com/rshipp/awesome-malware-analysis#readme": {
+  "name_zh": "恶意软件分析精选资源",
+  "desc_zh": "收录恶意软件分析相关的工具与学习资料。",
+  "usage_zh": "适合恶意软件分析师，查找静态动态分析工具。"
+ },
+ "https://github.com/ashishb/android-security-awesome#readme": {
+  "name_zh": "Android 安全精选资源",
+  "desc_zh": "收录 Android 安全相关的工具、资料与研究资源。",
+  "usage_zh": "适合 Android 安全研究者，找逆向、漏洞分析工具。"
+ },
+ "https://github.com/carpedm20/awesome-hacking#readme": {
+  "name_zh": "Hacking 精选资源",
+  "desc_zh": "收录黑客技术的教程、工具与学习资源。",
+  "usage_zh": "适合渗透测试学习者，系统查找黑客技术学习资料。"
+ },
+ "https://github.com/daviddias/awesome-hacking-locations#readme": {
+  "name_zh": "Hacking Spots 精选资源",
+  "desc_zh": "收录按国家和城市整理的适合写代码的场所，标注电源与 WiFi。",
+  "usage_zh": "适合旅行中的开发者，找有电源 WiFi 的咖啡馆办公。"
+ },
+ "https://github.com/paralax/awesome-honeypots#readme": {
+  "name_zh": "蜜罐精选资源",
+  "desc_zh": "收录各类蜜罐与诱骗防御工具，用于引诱和检测攻击者。",
+  "usage_zh": "适合安全运维人员，部署蜜罐监测与诱捕攻击行为。"
+ },
+ "https://github.com/meirwah/awesome-incident-response#readme": {
+  "name_zh": "应急响应精选资源",
+  "desc_zh": "收录安全事件应急响应相关的工具清单。",
+  "usage_zh": "适合安全应急响应人员，按事件处置阶段找工具。"
+ },
+ "https://github.com/jaredthecoder/awesome-vehicle-security#readme": {
+  "name_zh": "车辆安全精选资源",
+  "desc_zh": "收录学习车辆安全与汽车黑客技术的资源清单。",
+  "usage_zh": "适合车联网安全研究者，学习汽车攻防与测试方法。"
+ },
+ "https://github.com/qazbnm456/awesome-web-security#readme": {
+  "name_zh": "Web 安全精选资源",
+  "desc_zh": "收录 Web 应用与服务安全相关的资料与工具。",
+  "usage_zh": "适合 Web 开发者与安全研究员，学习 Web 攻防知识。"
+ },
+ "https://github.com/fabacab/awesome-lockpicking#readme": {
+  "name_zh": "锁具开解精选资源",
+  "desc_zh": "收录无钥匙通过操作锁具部件开锁的技术与资料。",
+  "usage_zh": "适合锁具爱好者与物理安全研究者，学习开锁原理。"
+ },
+ "https://github.com/fabacab/awesome-cybersecurity-blueteam#readme": {
+  "name_zh": "蓝队安全精选资源",
+  "desc_zh": "收录蓝队防御相关的工具、社区与实践资源。",
+  "usage_zh": "适合防御侧安全工程师，加固系统并建设检测能力。"
+ },
+ "https://github.com/cpuu/awesome-fuzzing#readme": {
+  "name_zh": "模糊测试精选资源",
+  "desc_zh": "收录模糊测试相关的论文、工具与课程资料。",
+  "usage_zh": "适合软件测试与安全研究者，学习自动化模糊测试。"
+ },
+ "https://github.com/fkie-cad/awesome-embedded-and-iot-security#readme": {
+  "name_zh": "嵌入式与 IoT 安全精选资源",
+  "desc_zh": "收录嵌入式与物联网安全相关的工具与资料。",
+  "usage_zh": "适合 IoT 安全研究者，查找固件分析与硬件安全工具。"
+ },
+ "https://github.com/bakke92/awesome-gdpr#readme": {
+  "name_zh": "GDPR 精选资源",
+  "desc_zh": "收录欧盟数据保护法规 GDPR 相关的资料与合规工具。",
+  "usage_zh": "适合合规与隐私负责人，了解 GDPR 要求与落地实践。"
+ },
+ "https://github.com/TaptuIT/awesome-devsecops#readme": {
+  "name_zh": "DevSecOps 精选资源",
+  "desc_zh": "收录将安全实践集成到 DevOps 流程中的工具与方法。",
+  "usage_zh": "适合 DevOps 团队，在 CI/CD 流水线中嵌入安全实践。"
+ },
+ "https://github.com/dhondta/awesome-executable-packing#readme": {
+  "name_zh": "可执行文件加壳精选资源",
+  "desc_zh": "收录可执行文件加壳与脱壳的格式、工具与资料。",
+  "usage_zh": "适合逆向工程师与恶意软件分析师，研究加壳脱壳技术。"
+ },
+ "https://github.com/Karneades/awesome-malware-persistence#readme": {
+  "name_zh": "恶意软件持久化精选资源",
+  "desc_zh": "收录攻击者在系统重启后维持访问权限的技术资料。",
+  "usage_zh": "适合威胁狩猎与检测工程师，识别持久化后门手法。"
+ },
+ "https://github.com/kareniel/awesome-evm-security#readme": {
+  "name_zh": "EVM 安全精选资源",
+  "desc_zh": "收录理解以太坊虚拟机安全生态的资源与资料。",
+  "usage_zh": "适合智能合约开发者与审计员，学习 EVM 安全知识。"
+ },
+ "https://github.com/n0kovo/awesome-password-cracking#readme": {
+  "name_zh": "密码破解精选资源",
+  "desc_zh": "收录密码破解相关的工具、技术与学习资料。",
+  "usage_zh": "适合渗透测试人员与安全审计员，评估口令强度。"
+ },
+ "https://github.com/Karneades/awesome-security-card-games#readme": {
+  "name_zh": "安全卡牌游戏精选资源",
+  "desc_zh": "收录用于安全技能训练与话题讨论的卡牌游戏。",
+  "usage_zh": "适合安全团队培训组织者，用卡牌游戏做团建演练。"
+ },
+ "https://github.com/satta/awesome-suricata#readme": {
+  "name_zh": "Suricata 精选资源",
+  "desc_zh": "收录入侵检测防御系统 Suricata 相关的资源与工具。",
+  "usage_zh": "适合网络监控工程师，学习部署与调优 Suricata。"
+ },
+ "https://github.com/FonduAI/awesome-prompt-injection#readme": {
+  "name_zh": "提示词注入精选资源",
+  "desc_zh": "收录针对机器学习模型的提示词注入漏洞相关资料。",
+  "usage_zh": "适合 LLM 应用开发者，防范与测试提示词注入风险。"
+ },
+ "https://github.com/infosecB/awesome-detection-engineering#readme": {
+  "name_zh": "检测工程精选资源",
+  "desc_zh": "收录设计、构建与运营安全检测控制的相关资源。",
+  "usage_zh": "适合检测工程师，建设日志检测规则与威胁识别能力。"
+ },
+ "https://github.com/jacobdjwilson/awesome-annual-security-reports#readme": {
+  "name_zh": "年度安全报告精选资源",
+  "desc_zh": "收录探索网络安全趋势、洞察与挑战的年度报告。",
+  "usage_zh": "适合安全从业者与管理者，了解行业趋势与威胁情报。"
+ },
+ "https://github.com/TupleType/awesome-cicd-attacks#readme": {
+  "name_zh": "CI/CD 攻击精选资源",
+  "desc_zh": "收录针对代码开发与部署系统的攻击性研究资料。",
+  "usage_zh": "适合安全研究员与平台工程团队，防护 CI/CD 供应链风险。"
+ },
+ "https://github.com/cerberauth/awesome-openid-connect#readme": {
+  "name_zh": "OpenID Connect 精选资源",
+  "desc_zh": "收录基于 OAuth 2.0 的身份认证标准 OpenID Connect 相关资源。",
+  "usage_zh": "适合身份认证开发者，接入 OIDC 并学习协议细节。"
+ },
+ "https://github.com/umbraco-community/awesome-umbraco#readme": {
+  "name_zh": "Umbraco 精选资源",
+  "desc_zh": "收录 Umbraco CMS 的优质包、资源和工具。",
+  "usage_zh": "Umbraco 开发者可查找扩展包和开发资源，加速建站。"
+ },
+ "https://github.com/refinerycms-contrib/awesome-refinerycms#readme": {
+  "name_zh": "Refinery CMS 精选资源",
+  "desc_zh": "收录 Ruby on Rails CMS Refinery 的相关精选资源。",
+  "usage_zh": "Rails 开发者用它找 Refinery 扩展与教程，快速搭建内容站点。"
+ },
+ "https://github.com/springload/awesome-wagtail#readme": {
+  "name_zh": "Wagtail 精选资源",
+  "desc_zh": "收录基于 Django、注重灵活性和用户体验的 Wagtail CMS 资源。",
+  "usage_zh": "Django 开发者用它找 Wagtail 插件与最佳实践，构建内容网站。"
+ },
+ "https://github.com/drmonkeyninja/awesome-textpattern#readme": {
+  "name_zh": "Textpattern 精选资源",
+  "desc_zh": "收录轻量级 PHP CMS Textpattern 的相关精选资源。",
+  "usage_zh": "PHP 开发者用它找 Textpattern 主题、插件和文档资源。"
+ },
+ "https://github.com/nirgn975/awesome-drupal#readme": {
+  "name_zh": "Drupal 精选资源",
+  "desc_zh": "收录可扩展 PHP CMS Drupal 的模块、主题与开发资源。",
+  "usage_zh": "Drupal 站长和开发者用它找模块与教程，扩展站点功能。"
+ },
+ "https://github.com/craftcms/awesome#readme": {
+  "name_zh": "Craft CMS 精选资源",
+  "desc_zh": "收录 Craft CMS 的插件、文章、资源和实用工具。",
+  "usage_zh": "Craft CMS 开发者用它找插件和学习资料，提升建站效率。"
+ },
+ "https://github.com/MartinMiles/Awesome-Sitecore#readme": {
+  "name_zh": "Sitecore 精选资源",
+  "desc_zh": "收录 .NET 数字营销平台 Sitecore 的 CMS 与多站点管理资源。",
+  "usage_zh": "Sitecore 开发者和营销技术团队用它找工具与最佳实践。"
+ },
+ "https://github.com/wernerkrauss/awesome-silverstripe-cms#readme": {
+  "name_zh": "Silverstripe CMS 精选资源",
+  "desc_zh": "收录 PHP MVC 框架 Silverstripe 的经典或无头 CMS 用法资源。",
+  "usage_zh": "PHP 开发者用它找 Silverstripe 模块与文档，构建内容管理系统。"
+ },
+ "https://github.com/directus-community/awesome-directus#readme": {
+  "name_zh": "Directus 精选资源",
+  "desc_zh": "收录 Directus 的扩展与资源，它提供管理 SQL 数据库内容的实时 API 和应用面板。",
+  "usage_zh": "开发者用它找 Directus 扩展和教程，搭建数据库内容管理后台。"
+ },
+ "https://github.com/collective/awesome-plone#readme": {
+  "name_zh": "Plone 精选资源",
+  "desc_zh": "收录开源 Python CMS Plone 的插件、文档与开发资源。",
+  "usage_zh": "Plone 开发者用它找附加组件和学习资料，建设企业级站点。"
+ },
+ "https://github.com/DanailMinchev/awesome-payload#readme": {
+  "name_zh": "Payload 精选资源",
+  "desc_zh": "收录 Next.js 原生开源无头 CMS Payload 的插件与资源。",
+  "usage_zh": "Next.js 开发者用它找 Payload 插件与示例，快速搭建无头 CMS。"
+ },
+ "https://github.com/Kiloreux/awesome-robotics#readme": {
+  "name_zh": "机器人学精选资源",
+  "desc_zh": "收录机器人学领域的优质学习资源，覆盖算法、教程与研究资料。",
+  "usage_zh": "机器人方向的学生和研究者用它系统查找学习资料与研究工具。"
+ },
+ "https://github.com/HQarroum/awesome-iot#readme": {
+  "name_zh": "物联网精选资源",
+  "desc_zh": "收录物联网领域的优质项目与资源，涵盖协议、平台和工具。",
+  "usage_zh": "IoT 开发者用它选型协议与平台，查找项目参考和学习资料。"
+ },
+ "https://github.com/kitspace/awesome-electronics#readme": {
+  "name_zh": "电子工程精选资源",
+  "desc_zh": "面向电子工程师和爱好者的资源合集，涵盖工具、教程与元器件资料。",
+  "usage_zh": "电子工程师和爱好者用它找设计工具、教程与元器件采购渠道。"
+ },
+ "https://github.com/rabschi/awesome-beacon#readme": {
+  "name_zh": "蓝牙信标精选资源",
+  "desc_zh": "收录蓝牙信标（Beacon）相关的软件与工具资源。",
+  "usage_zh": "开发者用它找 Beacon 开发工具与 SDK，实现室内定位和近场应用。"
+ },
+ "https://github.com/gitfrage/guitarspecs#readme": {
+  "name_zh": "电吉他规格精选资源",
+  "desc_zh": "收录自制电吉他所需的规格清单与配件选型资料。",
+  "usage_zh": "想自己组装电吉他的制作者用它核对配件规格，按清单选购和组装。"
+ },
+ "https://github.com/beardicus/awesome-plotters#readme": {
+  "name_zh": "绘图机精选资源",
+  "desc_zh": "收录计算机控制绘图机及其他视觉艺术机器人相关的软硬件资源。",
+  "usage_zh": "生成艺术爱好者和创客用它找绘图机硬件、软件与创作灵感。"
+ },
+ "https://github.com/protontypes/awesome-robotic-tooling#readme": {
+  "name_zh": "机器人开发工具精选资源",
+  "desc_zh": "收录专业机器人开发所需的免费开源工具链资源。",
+  "usage_zh": "机器人工程师用它选型开源工具，搭建专业开发环境。"
+ },
+ "https://github.com/szenergy/awesome-lidar#readme": {
+  "name_zh": "激光雷达精选资源",
+  "desc_zh": "收录激光雷达（LIDAR）传感器的开源项目、数据集与相关工具。",
+  "usage_zh": "自动驾驶和测绘开发者用它找 LIDAR 驱动、数据集与处理工具。"
+ },
+ "https://github.com/delftopenhardware/awesome-open-hardware#readme": {
+  "name_zh": "开源硬件精选资源",
+  "desc_zh": "收录各类开源硬件项目的资源清单。",
+  "usage_zh": "硬件爱好者用它发现开源硬件项目，寻找可复用的设计与资料。"
+ },
+ "https://github.com/rickstaa/awesome-adsb#readme": {
+  "name_zh": "ADS-B 精选资源",
+  "desc_zh": "收录 ADS-B 广播技术相关资源，用于接收飞机身份、位置等数据。",
+  "usage_zh": "航空爱好者用它找 ADS-B 接收方案与解码工具，搭建飞机追踪站。"
+ },
+ "https://github.com/Matthias84/awesome-flying-fpv#readme": {
+  "name_zh": "FPV 飞行精选资源",
+  "desc_zh": "收录无人机（UAV）与 FPV 飞行相关的开源软硬件资源。",
+  "usage_zh": "无人机玩家和开发者用它找飞控硬件、软件与 FPV 飞行资料。"
+ },
+ "https://github.com/opencompany/awesome-open-company#readme": {
+  "name_zh": "开放公司精选资源",
+  "desc_zh": "收录开放公司相关的实践案例、指南与工具资源。",
+  "usage_zh": "想践行透明化经营的创业者用它参考开放公司模式与运营经验。"
+ },
+ "https://github.com/mmccaff/PlacesToPostYourStartup#readme": {
+  "name_zh": "初创项目推广渠道精选资源",
+  "desc_zh": "整理自 Hacker News 讨论，汇总适合发布初创项目获取早期用户的渠道。",
+  "usage_zh": "初创创始人用它挑选发布渠道，向各平台提交产品获取早期用户。"
+ },
+ "https://github.com/domenicosolazzo/awesome-okr#readme": {
+  "name_zh": "OKR 方法论精选资源",
+  "desc_zh": "收录 OKR 目标设定与沟通的最佳实践资源。",
+  "usage_zh": "管理者用它学习 OKR 制定与落地方法，改进团队目标管理。"
+ },
+ "https://github.com/mezod/awesome-indie#readme": {
+  "name_zh": "独立开发者精选资源",
+  "desc_zh": "收录独立开发者经营业务相关的资源，涵盖产品、营销与变现。",
+  "usage_zh": "独立开发者用它找盈利产品案例和营销方法，经营自己的小生意。"
+ },
+ "https://github.com/cjbarber/ToolsOfTheTrade#readme": {
+  "name_zh": "创业工具精选资源",
+  "desc_zh": "收录 Hacker News 上各公司实际使用的工具，覆盖建站、协作、法务等。",
+  "usage_zh": "创业者和团队用它按场景选型 SaaS 工具，快速配齐工作所需软件。"
+ },
+ "https://github.com/nglgzz/awesome-clean-tech#readme": {
+  "name_zh": "清洁科技精选资源",
+  "desc_zh": "收录用技术应对气候变化的清洁科技公司、项目与资源。",
+  "usage_zh": "关注气候技术的创业者和投资人用它发现清洁科技公司与项目。"
+ },
+ "https://github.com/wardley-maps-community/awesome-wardley-maps#readme": {
+  "name_zh": "Wardley 地图精选资源",
+  "desc_zh": "收录 Wardley Maps 相关资源，用于提升态势感知、辅助战略规划与决策。",
+  "usage_zh": "技术管理者用它学习 Wardley 地图画法，改进战略规划与决策。"
+ },
+ "https://github.com/RayBB/awesome-social-enterprise#readme": {
+  "name_zh": "社会企业精选资源",
+  "desc_zh": "收录建设以社会影响力为主、部分自给自足组织的相关资源。",
+  "usage_zh": "想创办社会企业的人用它学习运营模式，寻找案例与资助渠道。"
+ },
+ "https://github.com/kdeldycke/awesome-engineering-team-management#readme": {
+  "name_zh": "工程团队管理精选资源",
+  "desc_zh": "收录从软件开发转型工程管理的经验、方法论与团队管理资源。",
+  "usage_zh": "晋升管理岗的工程师用它学习团队管理方法，完成角色转型。"
+ },
+ "https://github.com/agamm/awesome-developer-first#readme": {
+  "name_zh": "开发者优先产品精选资源",
+  "desc_zh": "收录以开发者为用户的产品，涵盖 API、工具与各类开发者服务。",
+  "usage_zh": "开发者用它按类别发现优质 API 与工具；创业者用它调研市场。"
+ },
+ "https://github.com/kdeldycke/awesome-billing#readme": {
+  "name_zh": "计费系统精选资源",
+  "desc_zh": "收录支付、发票、定价、会计、 marketplace、反欺诈与商业智能相关资源。",
+  "usage_zh": "做计费系统的工程师用它查设计方案，覆盖定价、支付与风控。"
+ },
+ "https://github.com/aleixmorgadas/awesome-engineering-strategy#readme": {
+  "name_zh": "工程战略精选资源",
+  "desc_zh": "收录为技术领导者设计和执行工程战略的方法与案例资源。",
+  "usage_zh": "CTO 和技术负责人用它学习工程战略的制定与落地方法。"
+ },
+ "https://github.com/matiassingers/awesome-slack#readme": {
+  "name_zh": "Slack 精选资源",
+  "desc_zh": "收录 Slack 团队协作工具相关的机器人、集成与主题等资源。",
+  "usage_zh": "Slack 用户和开发者用它找机器人与集成方案，增强团队协作。"
+ },
+ "https://github.com/filipelinhares/awesome-slack#readme": {
+  "name_zh": "Slack 社区精选资源",
+  "desc_zh": "收录基于 Slack 运营的各类技术社区与兴趣社区清单。",
+  "usage_zh": "开发者和从业者用它找到感兴趣的 Slack 社区，加入交流获取行业信息。"
+ },
+ "https://github.com/lukasz-madon/awesome-remote-job#readme": {
+  "name_zh": "远程工作精选资源",
+  "desc_zh": "收录远程工作职位与相关资源，涵盖招聘板、工具与经验文章。",
+  "usage_zh": "想远程办公的求职者用它找远程职位与面试技巧，规划远程职业。"
+ },
+ "https://github.com/jyguyomarch/awesome-productivity#readme": {
+  "name_zh": "效率方法精选资源",
+  "desc_zh": "收录效率提升相关的优质资源，涵盖方法、工具与书籍文章。",
+  "usage_zh": "想改善工作方式的职场人用它挑选效率工具与方法论，优化个人工作流。"
+ },
+ "https://github.com/tramcar/awesome-job-boards#readme": {
+  "name_zh": "垂直招聘板精选资源",
+  "desc_zh": "收录各细分领域的招聘网站清单，覆盖不同技术栈与行业方向。",
+  "usage_zh": "求职者按自己的专业方向挑对应招聘板投递；招聘方选渠道发布职位。"
+ },
+ "https://github.com/joho/awesome-code-review#readme": {
+  "name_zh": "代码评审精选资源",
+  "desc_zh": "收录代码评审相关的文章、论文与工具等资源。",
+  "usage_zh": "工程团队用它学习评审最佳实践、挑选评审工具，改进代码质量流程。"
+ },
+ "https://github.com/j0hnm4r5/awesome-creative-technology#readme": {
+  "name_zh": "创意科技精选资源",
+  "desc_zh": "收录融合计算、设计、艺术与用户体验的工作室与团体资源。",
+  "usage_zh": "创意技术从业者和学生用它发现工作室、案例与合作机会。"
+ },
+ "https://github.com/caesar0301/awesome-pcaptools#readme": {
+  "name_zh": "网络抓包分析工具精选资源",
+  "desc_zh": "收录计算机科学领域研究人员开发的网络流量 traces 处理工具合集。",
+  "usage_zh": "网络研究人员和工程师用它按需选择抓包分析工具，处理流量数据。"
+ },
+ "https://github.com/rtckit/awesome-rtc#readme": {
+  "name_zh": "实时通信精选资源",
+  "desc_zh": "收录近实时交换媒体与数据的网络协议相关资源，如 WebRTC、SIP。",
+  "usage_zh": "音视频开发者用它学习 RTC 协议与开源项目，搭建实时通信服务。"
+ },
+ "https://github.com/eozer/awesome-snmp#readme": {
+  "name_zh": "SNMP 精选资源",
+  "desc_zh": "收录 SNMP 协议相关资源，用于采集和管理 IP 网络中的受管设备信息。",
+  "usage_zh": "网管工程师用它找 SNMP 工具与库，实现设备监控和网络管理。"
+ },
+ "https://github.com/secdev/awesome-scapy#readme": {
+  "name_zh": "Scapy 精选资源",
+  "desc_zh": "收录基于 Python 的交互式数据包操作工具 Scapy 的扩展与教程资源。",
+  "usage_zh": "安全研究者和网络工程师用它学 Scapy 用法，编写嗅探与发包脚本。"
+ },
+ "https://github.com/seifrajhi/awesome-cilium#readme": {
+  "name_zh": "Cilium 精选资源",
+  "desc_zh": "收录 Cilium 相关资源，它为容器、微服务和虚拟机提供网络与安全能力。",
+  "usage_zh": "Kubernetes 运维用它学 Cilium 部署与网络策略，加固集群安全。"
+ },
+ "https://github.com/igorbarinov/awesome-bitcoin#readme": {
+  "name_zh": "Bitcoin 精选资源",
+  "desc_zh": "收录面向 Bitcoin 软件开发者的服务与工具资源。",
+  "usage_zh": "区块链开发者用它找 Bitcoin 节点工具与 API 服务，搭建相关应用。"
+ },
+ "https://github.com/vhpoet/awesome-ripple#readme": {
+  "name_zh": "Ripple 精选资源",
+  "desc_zh": "收录开源分布式结算网络 Ripple（XRP）相关的项目与资源。",
+  "usage_zh": "区块链开发者用它了解 Ripple 网络的开发工具与学习资料。"
+ },
+ "https://github.com/machinomy/awesome-non-financial-blockchain#readme": {
+  "name_zh": "非金融区块链精选资源",
+  "desc_zh": "收录区块链在金融领域之外的应用案例与项目资源。",
+  "usage_zh": "开发者用它探索区块链在存证、供应链等非金融场景的应用思路。"
+ },
+ "https://github.com/hyperupcall/awesome-mastodon#readme": {
+  "name_zh": "Mastodon 精选资源",
+  "desc_zh": "收录开源去中心化微博网络 Mastodon 的应用、实例与开发资源。",
+  "usage_zh": "用户用它挑实例和客户端；开发者用它找 Mastodon API 与开发资料。"
+ },
+ "https://github.com/ttumiel/Awesome-Ethereum#readme": {
+  "name_zh": "Ethereum 精选资源",
+  "desc_zh": "以太坊智能合约开发相关的工具、教程与学习资料精选。",
+  "usage_zh": "适合区块链开发者查找以太坊开发框架、文档和实践指南。"
+ },
+ "https://github.com/steven2358/awesome-blockchain-ai#readme": {
+  "name_zh": "Blockchain AI 精选资源",
+  "desc_zh": "区块链与人工智能交叉领域的项目、论文和机器学习资源精选。",
+  "usage_zh": "适合研究区块链与 AI 结合的开发者寻找项目灵感和学习材料。"
+ },
+ "https://github.com/DanailMinchev/awesome-eosio#readme": {
+  "name_zh": "EOSIO 精选资源",
+  "desc_zh": "EOSIO 区块链开发工具、文档、钱包与节点资源精选。",
+  "usage_zh": "适合 EOSIO 开发者查找开发环境搭建和智能合约编写资料。"
+ },
+ "https://github.com/chainstack/awesome-corda#readme": {
+  "name_zh": "Corda 精选资源",
+  "desc_zh": "企业级区块链平台 Corda 的开发工具、教程与生态资源精选。",
+  "usage_zh": "适合企业区块链开发者查找 Corda 学习资料和项目工具。"
+ },
+ "https://github.com/msmolyakov/awesome-waves#readme": {
+  "name_zh": "Waves 精选资源",
+  "desc_zh": "Waves 区块链与 Web 3.0 去中心化应用开发资源精选。",
+  "usage_zh": "适合在 Waves 平台上开发去中心化应用的开发者查找资料。"
+ },
+ "https://github.com/substrate-developer-hub/awesome-substrate#readme": {
+  "name_zh": "Substrate 精选资源",
+  "desc_zh": "用 Rust 构建可升级区块链的 Substrate 框架学习与开发资源精选。",
+  "usage_zh": "适合区块链开发者学习 Substrate 并构建自定义区块链。"
+ },
+ "https://github.com/golemfactory/awesome-golem#readme": {
+  "name_zh": "Golem 精选资源",
+  "desc_zh": "Golem 算力租用市场的开发文档、教程与生态项目精选。",
+  "usage_zh": "适合想在 Golem 网络上开发或出租算力的用户查找资料。"
+ },
+ "https://github.com/friedger/awesome-stacks-chain#readme": {
+  "name_zh": "Stacks 精选资源",
+  "desc_zh": "由比特币保障安全的 Stacks 智能合约平台开发资源精选。",
+  "usage_zh": "适合在 Stacks 链上开发智能合约与应用的开发者查找资料。"
+ },
+ "https://github.com/aorumbayev/awesome-algorand#readme": {
+  "name_zh": "Algorand 精选资源",
+  "desc_zh": "权益证明区块链 Algorand 的开发工具、文档与生态项目精选。",
+  "usage_zh": "适合 Algorand 开发者查找 SDK、教程和智能合约资源。"
+ },
+ "https://github.com/zolagonano/awesome-zeronet#readme": {
+  "name_zh": "ZeroNet 精选资源",
+  "desc_zh": "ZeroNet 去中心化 P2P 网络的站点、工具与开发资料精选。",
+  "usage_zh": "适合想搭建或开发 ZeroNet 去中心化网站的用户查找资料。"
+ },
+ "https://github.com/cosmos/awesome-cosmos#readme": {
+  "name_zh": "Cosmos SDK 精选资源",
+  "desc_zh": "用 Go 构建应用专属区块链的 Cosmos SDK 生态资源精选。",
+  "usage_zh": "适合用 Cosmos SDK 开发自有区块链的开发者查找资料。"
+ },
+ "https://github.com/polycarbohydrate/awesome-tor#readme": {
+  "name_zh": "Tor 精选资源",
+  "desc_zh": "匿名通信网络 Tor 的工具、服务与隐私研究资料精选。",
+  "usage_zh": "适合关注匿名通信与隐私保护的用户查找 Tor 相关资源。"
+ },
+ "https://github.com/atblueprints/awesome-atproto#readme": {
+  "name_zh": "ATProto 精选资源",
+  "desc_zh": "去中心化社交应用协议 ATProto 的工具、文档与项目精选。",
+  "usage_zh": "适合在 ATProto 上构建去中心化社交应用的开发者查找资料。"
+ },
+ "https://github.com/caufieldjh/awesome-bioie#readme": {
+  "name_zh": "生物医学信息抽取精选资源",
+  "desc_zh": "从非结构化生物医学文本和数据中抽取信息的方法与工具精选。",
+  "usage_zh": "适合生物医学信息学研究者学习文本挖掘和数据抽取技术。"
+ },
+ "https://github.com/eselkin/awesome-computational-neuroscience#readme": {
+  "name_zh": "计算神经科学精选资源",
+  "desc_zh": "用计算方法研究神经系统的课程、教材与工具资源精选。",
+  "usage_zh": "适合计算神经科学学生和研究者查找学习资料和研究工具。"
+ },
+ "https://github.com/folkswhocode/awesome-diversity#readme": {
+  "name_zh": "Diversity 精选资源",
+  "desc_zh": "建设更包容多元的科技社区的倡议、组织与文章精选。",
+  "usage_zh": "适合想推动科技行业多元包容的从业者和组织者查找资源。"
+ },
+ "https://github.com/maehr/awesome-digital-history#readme": {
+  "name_zh": "数字历史精选资源",
+  "desc_zh": "计算机辅助历史研究的工具、数据库与教学方法精选。",
+  "usage_zh": "适合历史学者和学生查找数字化研究工具与史料数据库。"
+ },
+ "https://github.com/KimberlyMunoz/empathy-in-engineering#readme": {
+  "name_zh": "Empathy in Engineering 精选资源",
+  "desc_zh": "构建更富同理心工程文化的文章、实践与案例精选。",
+  "usage_zh": "适合工程管理者和团队成员改善团队文化与沟通方式。"
+ },
+ "https://github.com/kakoni/awesome-healthcare#readme": {
+  "name_zh": "Healthcare 精选资源",
+  "desc_zh": "面向医疗机构、开发者与研究者的开源医疗健康软件精选。",
+  "usage_zh": "适合医疗软件开发者查找开源 HIS、标准库和研究工具。"
+ },
+ "https://github.com/dreamingechoes/awesome-mental-health#readme": {
+  "name_zh": "Mental Health 精选资源",
+  "desc_zh": "软件行业的心理健康意识、自我关怀与支持资源精选。",
+  "usage_zh": "适合科技从业者和团队关注心理健康、寻找支持资源。"
+ },
+ "https://github.com/analyticalmonk/awesome-neuroscience#readme": {
+  "name_zh": "Neuroscience 精选资源",
+  "desc_zh": "神经系统与大脑研究相关的课程、书籍与实验室资源精选。",
+  "usage_zh": "适合神经科学学生和爱好者查找学习资料与研究方向。"
+ },
+ "https://github.com/dh-tech/awesome-digital-humanities#readme": {
+  "name_zh": "数字人文精选资源",
+  "desc_zh": "面向人文定量与计算研究方法的软件和工具精选。",
+  "usage_zh": "适合人文研究者查找文本分析、可视化等数字化研究工具。"
+ },
+ "https://github.com/IAmCoder/awesome-lucid-dreams#readme": {
+  "name_zh": "Lucid Dreams 精选资源",
+  "desc_zh": "清醒梦相关的科学介绍、训练技巧与研究资料精选。",
+  "usage_zh": "适合对清醒梦感兴趣的读者学习原理并练习做梦掌控。"
+ },
+ "https://github.com/NPACore/awesome-neuroimaging#readme": {
+  "name_zh": "Neuroimaging 精选资源",
+  "desc_zh": "分析活体脑部数据的神经影像处理软件与教程精选。",
+  "usage_zh": "适合神经影像研究者查找 fMRI、EEG 等数据分析工具。"
+ },
+ "https://github.com/cvyl/awesome-transgender#readme": {
+  "name_zh": "Transgender 精选资源",
+  "desc_zh": "跨性别群体的支持组织、健康指南与相关资料精选。",
+  "usage_zh": "适合跨性别者及其盟友查找支持资源与科普信息。"
+ },
+ "https://github.com/danvoyce/awesome-creative-tech-events#readme": {
+  "name_zh": "Creative Tech Events 精选资源",
+  "desc_zh": "全球创意编程、科技、设计、音乐与艺术类活动精选。",
+  "usage_zh": "适合创意技术从业者按地区查找值得参加的线下活动。"
+ },
+ "https://github.com/ildoc/awesome-italy-events#readme": {
+  "name_zh": "Events in Italy 精选资源",
+  "desc_zh": "意大利境内科技会议、聚会与开发者活动精选。",
+  "usage_zh": "适合在意大利的科技从业者查找当地会议与社区活动。"
+ },
+ "https://github.com/awkward/awesome-netherlands-events#readme": {
+  "name_zh": "Events in the Netherlands 精选资源",
+  "desc_zh": "荷兰境内科技会议、开发者聚会与设计活动精选。",
+  "usage_zh": "适合在荷兰的科技从业者查找当地会议与社区活动。"
+ },
+ "https://github.com/TheJambo/awesome-testing#readme": {
+  "name_zh": "Testing 精选资源",
+  "desc_zh": "软件测试相关的工具、文章、书籍与实践资源精选。",
+  "usage_zh": "适合测试工程师按主题查找测试方法与工具学习资料。"
+ },
+ "https://github.com/mojoaxel/awesome-regression-testing#readme": {
+  "name_zh": "Visual Regression Testing 精选资源",
+  "desc_zh": "视觉回归测试工具与服务，防止改动破坏功能或样式。",
+  "usage_zh": "适合前端开发者选择工具做 UI 截图对比和样式回归检查。"
+ },
+ "https://github.com/christian-bromann/awesome-selenium#readme": {
+  "name_zh": "Selenium 精选资源",
+  "desc_zh": "Selenium 浏览器自动化框架的文档、工具与生态资源精选。",
+  "usage_zh": "适合自动化测试工程师查找 Selenium 用法与扩展生态。"
+ },
+ "https://github.com/SrinivasanTarget/awesome-appium#readme": {
+  "name_zh": "Appium 精选资源",
+  "desc_zh": "Appium 移动应用自动化测试的教程、工具与框架精选。",
+  "usage_zh": "适合移动测试工程师查找 Appium 脚本编写与调试资料。"
+ },
+ "https://github.com/sindresorhus/awesome-tap#readme": {
+  "name_zh": "TAP 精选资源",
+  "desc_zh": "测试任意协议 TAP 的工具、解释器与规范资源精选。",
+  "usage_zh": "适合测试开发者了解 TAP 规范并集成相关测试工具。"
+ },
+ "https://github.com/aliesbelik/awesome-jmeter#readme": {
+  "name_zh": "JMeter 精选资源",
+  "desc_zh": "JMeter 压力测试与性能测量相关的教程、插件与指南精选。",
+  "usage_zh": "适合性能测试工程师查找 JMeter 配置技巧与最佳实践。"
+ },
+ "https://github.com/grafana/awesome-k6#readme": {
+  "name_zh": "k6 精选资源",
+  "desc_zh": "开源负载测试工具 k6 的脚本、集成与性能监控资源精选。",
+  "usage_zh": "适合开发者用 k6 做接口压测时查找脚本示例与集成方案。"
+ },
+ "https://github.com/mxschmitt/awesome-playwright#readme": {
+  "name_zh": "Playwright 精选资源",
+  "desc_zh": "Playwright 浏览器自动化库的工具、视频与实战资源精选。",
+  "usage_zh": "适合端到端测试开发者查找 Playwright 用法与周边工具。"
+ },
+ "https://github.com/fityanos/awesome-quality-assurance-roadmap#readme": {
+  "name_zh": "Quality Assurance Roadmap 精选资源",
+  "desc_zh": "软件测试职业入门与发展路线图，含技能与学习路径。",
+  "usage_zh": "适合想入行或晋升 QA 工程师的人按路线图规划学习。"
+ },
+ "https://github.com/aliesbelik/awesome-gatling#readme": {
+  "name_zh": "Gatling 精选资源",
+  "desc_zh": "基于 Scala 的开源压测框架 Gatling 的资料与工具精选。",
+  "usage_zh": "适合性能测试工程师查找 Gatling 脚本与调优实践。"
+ },
+ "https://github.com/coderabbitai/awesome-coderabbit#readme": {
+  "name_zh": "CodeRabbit 精选资源",
+  "desc_zh": "AI 代码审查平台 CodeRabbit 的配置、集成与教程资源精选。",
+  "usage_zh": "适合开发团队了解 CodeRabbit 并集成到代码评审流程。"
+ },
+ "https://github.com/writing-resources/awesome-scientific-writing#readme": {
+  "name_zh": "Scientific Writing 精选资源",
+  "desc_zh": "用 Markdown、reStructuredText 与 Jupyter 无干扰写作科研论文的工具与指南精选。",
+  "usage_zh": "适合科研人员查找写作工具链与排版格式解决方案。"
+ },
+ "https://github.com/burningtree/awesome-json#readme": {
+  "name_zh": "JSON 精选资源",
+  "desc_zh": "JSON 数据格式的库、工具、规范与教程资源精选。",
+  "usage_zh": "适合开发者查找 JSON 解析库、校验工具和在线服务。"
+ },
+ "https://github.com/tmcw/awesome-geojson#readme": {
+  "name_zh": "GeoJSON 精选资源",
+  "desc_zh": "让处理地理数据更省心的 GeoJSON 工具与库精选。",
+  "usage_zh": "适合处理地理数据的开发者查找转换、编辑与可视化工具。"
+ },
+ "https://github.com/secretGeek/awesomeCSV#readme": {
+  "name_zh": "CSV 精选资源",
+  "desc_zh": "CSV 表格数据格式的工具、库、教程与数据集资源精选。",
+  "usage_zh": "适合处理表格数据的开发者查找 CSV 解析与转换工具。"
+ },
+ "https://github.com/AchoArnold/discount-for-student-dev#readme": {
+  "name_zh": "Discounts for Student Developers 精选资源",
+  "desc_zh": "面向学生开发者的软件与服务折扣汇总，涵盖 SaaS、PaaS、IaaS。",
+  "usage_zh": "适合学生开发者领取免费额度与教育优惠节省开支。"
+ },
+ "https://github.com/kyleterry/awesome-radio#readme": {
+  "name_zh": "Radio 精选资源",
+  "desc_zh": "无线电技术相关的工具、软件与学习资料精选。",
+  "usage_zh": "适合无线电爱好者查找软件定义收音机等实用资源。"
+ },
+ "https://github.com/sindresorhus/awesome#readme": {
+  "name_zh": "Awesome 精选资源",
+  "desc_zh": "涵盖各类有趣主题的 Awesome 清单总目录。",
+  "usage_zh": "适合想找任何主题精选清单的用户从此处按主题索引。"
+ },
+ "https://github.com/0xnr/awesome-analytics#readme": {
+  "name_zh": "Analytics 精选资源",
+  "desc_zh": "数据分析框架、软件与工具的精选清单。",
+  "usage_zh": "适合搭建数据统计与业务分析能力时按类别选型工具。"
+ },
+ "https://github.com/marmelab/awesome-rest#readme": {
+  "name_zh": "REST 精选资源",
+  "desc_zh": "RESTful API 架构、开发、测试与性能相关资源精选。",
+  "usage_zh": "适合后端开发者查找 REST API 设计规范与测试工具。"
+ },
+ "https://github.com/cicdops/awesome-ciandcd#readme": {
+  "name_zh": "Continuous Integration and Continuous Delivery 精选资源",
+  "desc_zh": "持续集成与持续交付的工具、平台与实践资源精选。",
+  "usage_zh": "适合工程团队搭建 CI/CD 流水线时选型工具和参考实践。"
+ },
+ "https://github.com/mmcgrana/services-engineering#readme": {
+  "name_zh": "Services Engineering 精选资源",
+  "desc_zh": "服务工程阅读清单，侧重云基础设施服务相关主题。",
+  "usage_zh": "适合后端与运维工程师系统阅读云服务架构相关文章。"
+ },
+ "https://github.com/ripienaar/free-for-dev#readme": {
+  "name_zh": "Free for Developers 精选资源",
+  "desc_zh": "收录提供免费套餐的 SaaS、PaaS、IaaS 服务，面向开发运维与基础设施开发者。",
+  "usage_zh": "开发者搭建项目时查找可免费用云服务，节省成本。"
+ },
+ "https://github.com/melvin0008/awesome-projects-boilerplates#readme": {
+  "name_zh": "项目脚手架精选资源",
+  "desc_zh": "收录移动端和 Web 应用的项目脚手架模板，方便快速启动新项目。",
+  "usage_zh": "开新项目时挑选合适的脚手架，省去从零搭建的时间。"
+ },
+ "https://github.com/matiassingers/awesome-readme#readme": {
+  "name_zh": "README 精选资源",
+  "desc_zh": "收录优秀的 README 示例与写作工具、模板，帮助写好项目文档。",
+  "usage_zh": "写开源项目 README 时参考优秀范例和可用工具。"
+ },
+ "https://github.com/MyHoneyBadger/awesome-github-wiki#readme": {
+  "name_zh": "GitHub Wiki 精选资源",
+  "desc_zh": "收录 GitHub Wiki 相关资源，介绍如何用 Wiki 写超出 README 的完整项目文档。",
+  "usage_zh": "想用 GitHub Wiki 组织项目文档的人查阅示例与工具。"
+ },
+ "https://github.com/NARKOZ/guides#readme": {
+  "name_zh": "设计与开发指南精选资源",
+  "desc_zh": "收录设计与开发相关的指南文档，涵盖设计规范和开发实践。",
+  "usage_zh": "开发者与设计师查官方风格指南和团队协作规范。"
+ },
+ "https://github.com/kilimchoi/engineering-blogs#readme": {
+  "name_zh": "工程博客精选资源",
+  "desc_zh": "收录各公司工程师和技术团队的工程博客，按公司分类整理。",
+  "usage_zh": "工程师订阅优质技术博客，学习业界工程实践。"
+ },
+ "https://github.com/awesome-selfhosted/awesome-selfhosted#readme": {
+  "name_zh": "自托管服务精选资源",
+  "desc_zh": "收录可部署在自己服务器上的自由软件网络服务和 Web 应用。",
+  "usage_zh": "想自建网盘、笔记等服务的人按类别挑选可部署软件。"
+ },
+ "https://github.com/DataDaoDe/awesome-foss-apps#readme": {
+  "name_zh": "FOSS 生产级应用精选资源",
+  "desc_zh": "收录生产级可用的自由开源软件应用，按类别组织。",
+  "usage_zh": "为生产环境寻找成熟开源应用替代商业软件时查阅。"
+ },
+ "https://github.com/alferov/awesome-gulp#readme": {
+  "name_zh": "Gulp 精选资源",
+  "desc_zh": "收录 Gulp 资源、插件和脚手架，用于改进开发流程自动化。",
+  "usage_zh": "前端开发者查找 Gulp 插件，自动化构建与工作流。"
+ },
+ "https://github.com/sindresorhus/amas#readme": {
+  "name_zh": "AMA 精选资源",
+  "desc_zh": "收录 GitHub 上知名开发者的 AMA（问我任何事）页面合集。",
+  "usage_zh": "想向知名开发者提问或阅读其经验分享时查阅。"
+ },
+ "https://github.com/stoeffel/awesome-ama-answers#readme": {
+  "name_zh": "AMA 回答精选资源",
+  "desc_zh": "收录优质的 AMA（问我任何事）精彩回答合集。",
+  "usage_zh": "阅读优秀开发者对各类问题的回答，汲取经验。"
+ },
+ "https://github.com/ibaaj/awesome-OpenSourcePhotography#readme": {
+  "name_zh": "开源摄影精选资源",
+  "desc_zh": "收录摄影相关的免费开源软件与库，也包含视频处理工具。",
+  "usage_zh": "摄影爱好者寻找开源修图、管理和视频编辑工具。"
+ },
+ "https://github.com/eug/awesome-opengl#readme": {
+  "name_zh": "OpenGL 精选资源",
+  "desc_zh": "收录 OpenGL 相关资源，OpenGL 是跨平台的 2D/3D 图形渲染 API。",
+  "usage_zh": "图形开发者学习 OpenGL，查找库、教程与示例项目。"
+ },
+ "https://github.com/chentsulin/awesome-graphql#readme": {
+  "name_zh": "GraphQL 精选资源",
+  "desc_zh": "收录 GraphQL 相关的库、工具、教程和示例等资源。",
+  "usage_zh": "开发者按语言查找 GraphQL 客户端、服务端库与学习资料。"
+ },
+ "https://github.com/APA-Technology-Division/urban-and-regional-planning-resources#readme": {
+  "name_zh": "城市与区域规划精选资源",
+  "desc_zh": "收录城市与区域规划相关资源，关注建成环境与社区议题。",
+  "usage_zh": "规划从业者和研究者查找规划数据、工具与技术资料。"
+ },
+ "https://github.com/MobilityData/awesome-transit#readme": {
+  "name_zh": "公共交通精选资源",
+  "desc_zh": "收录公共交通开源技术相关的数据标准、API、应用、工具、数据集与研究。",
+  "usage_zh": "公交数据开发者按标准查找 GTFS 工具与数据集。"
+ },
+ "https://github.com/emptymalei/awesome-research#readme": {
+  "name_zh": "科研工具精选资源",
+  "desc_zh": "收录帮助科研与日常生活的工具，如文献管理、写作、笔记等。",
+  "usage_zh": "研究人员按科研环节挑选文献、写作和效率工具。"
+ },
+ "https://github.com/javierluraschi/awesome-dataviz#readme": {
+  "name_zh": "数据可视化精选资源",
+  "desc_zh": "收录数据可视化相关的库和资源，覆盖各类工具与学习材料。",
+  "usage_zh": "做图表和可视化时按语言查找合适的库与教程。"
+ },
+ "https://github.com/mfornos/awesome-microservices#readme": {
+  "name_zh": "微服务精选资源",
+  "desc_zh": "收录微服务架构相关的原则与技术，如框架、服务发现、监控等。",
+  "usage_zh": "搭建微服务时按环节挑选框架和基础设施工具。"
+ },
+ "https://github.com/jagracey/Awesome-Unicode#readme": {
+  "name_zh": "Unicode 精选资源",
+  "desc_zh": "收录 Unicode 标准特性、字符冷知识、相关包与资源。",
+  "usage_zh": "处理文本编码问题时查阅 Unicode 规则与陷阱资料。"
+ },
+ "https://github.com/Codepoints/awesome-codepoints#readme": {
+  "name_zh": "码点精选资源",
+  "desc_zh": "收录有趣的 Unicode 码点及相关资源。",
+  "usage_zh": "查阅特殊 Unicode 字符码点，用于文本处理与研究。"
+ },
+ "https://github.com/MunGell/awesome-for-beginners#readme": {
+  "name_zh": "新手友好项目精选资源",
+  "desc_zh": "收录对新手友好的开源项目，这些项目标记了适合入门的贡献任务。",
+  "usage_zh": "新手按语言挑选开源项目，找到第一个贡献机会。"
+ },
+ "https://github.com/gamontal/awesome-katas#readme": {
+  "name_zh": "代码 Kata 精选资源",
+  "desc_zh": "收录代码 Kata（编程练习题）列表，用于刻意练习编程技能。",
+  "usage_zh": "想练手的人挑编程题反复练习，提升编码能力。"
+ },
+ "https://github.com/drewrwilson/toolsforactivism#readme": {
+  "name_zh": "行动主义工具精选资源",
+  "desc_zh": "收录用于社会行动的数字工具，列表持续增长中。",
+  "usage_zh": "活动组织者查找动员、协作与安全通信类数字工具。"
+ },
+ "https://github.com/dylanrees/citizen-science#readme": {
+  "name_zh": "公民科学精选资源",
+  "desc_zh": "收录面向社区和非机构科学家的公民科学资源与工具。",
+  "usage_zh": "独立研究者查找社区科学项目、工具与知识来源。"
+ },
+ "https://github.com/hobbyquaker/awesome-mqtt#readme": {
+  "name_zh": "MQTT 精选资源",
+  "desc_zh": "收录物联网通信协议 MQTT 相关的客户端、服务端工具与资源。",
+  "usage_zh": "做物联网或智能家居项目时查找 MQTT 软件与教程。"
+ },
+ "https://github.com/cristianoliveira/awesome4girls#readme": {
+  "name_zh": "科技女性项目精选资源",
+  "desc_zh": "收录面向科技领域女性的包容性活动、项目与倡议。",
+  "usage_zh": "查找支持女性参与技术社群的活动与组织资源。"
+ },
+ "https://github.com/vorpaljs/awesome-vorpal#readme": {
+  "name_zh": "Vorpal 精选资源",
+  "desc_zh": "收录 Node.js 命令行框架 Vorpal 相关的模块与资源。",
+  "usage_zh": "用 Vorpal 开发交互式 CLI 应用的开发者查扩展模块。"
+ },
+ "https://github.com/vinjn/awesome-vulkan#readme": {
+  "name_zh": "Vulkan 精选资源",
+  "desc_zh": "收录 Vulkan 相关资源，它是低开销、跨平台的 3D 图形与计算 API。",
+  "usage_zh": "图形与游戏开发者查找 Vulkan 库、教程与示例。"
+ },
+ "https://github.com/egeerardyn/awesome-LaTeX#readme": {
+  "name_zh": "LaTeX 精选资源",
+  "desc_zh": "收录 LaTeX 排版语言的工具、编辑器、宏包与学习资源。",
+  "usage_zh": "写论文排版的人查找 LaTeX 工具、模板与学习资料。"
+ },
+ "https://github.com/antontarasenko/awesome-economics#readme": {
+  "name_zh": "经济学精选资源",
+  "desc_zh": "收录经济学入门资料、数据、书籍与工具，作为经济学家入门包。",
+  "usage_zh": "经济学学生和研究者查找数据源、教材与研究工具。"
+ },
+ "https://github.com/sublimino/awesome-funny-markov#readme": {
+  "name_zh": "趣味马尔可夫链精选资源",
+  "desc_zh": "收录有趣的马尔可夫链生成输出示例与相关项目。",
+  "usage_zh": "找乐子或做文本生成项目时参考这些趣味示例。"
+ },
+ "https://github.com/danielecook/Awesome-Bioinformatics#readme": {
+  "name_zh": "生物信息学精选资源",
+  "desc_zh": "收录生物信息学相关的库和软件，按用途分类整理。",
+  "usage_zh": "生信分析者查找测序数据处理、比对等领域的软件。"
+ },
+ "https://github.com/hsiaoyi0504/awesome-cheminformatics#readme": {
+  "name_zh": "化学信息学精选资源",
+  "desc_zh": "收录化学信息学资源，即应用于化学问题的信息学技术与工具。",
+  "usage_zh": "化学信息学研究者查找分子处理库与数据工具。"
+ },
+ "https://github.com/Siddharth11/Colorful#readme": {
+  "name_zh": "配色精选资源",
+  "desc_zh": "收录配色方案与调色工具，帮你挑选下一套色彩搭配。",
+  "usage_zh": "设计师和前端选配色方案、找调色板生成工具。"
+ },
+ "https://github.com/scholtzm/awesome-steam#readme": {
+  "name_zh": "Steam 精选资源",
+  "desc_zh": "收录 Steam 数字发行平台相关的库、工具与 API 资源。",
+  "usage_zh": "开发 Steam 相关工具或机器人的开发者查找库和接口。"
+ },
+ "https://github.com/hackerkid/bots#readme": {
+  "name_zh": "机器人开发精选资源",
+  "desc_zh": "收录构建聊天机器人所需的平台、框架与工具。",
+  "usage_zh": "做 Telegram、Slack 等聊天机器人时按平台找开发资源。"
+ },
+ "https://github.com/dastergon/awesome-sre#readme": {
+  "name_zh": "SRE 精选资源",
+  "desc_zh": "收录站点可靠性与生产工程（SRE）相关的文章、书籍与实践资源。",
+  "usage_zh": "运维和 SRE 学习可靠性工程，查文章、演讲与书籍。"
+ },
+ "https://github.com/xen0l/awesome-dtrace#readme": {
+  "name_zh": "DTrace 精选资源",
+  "desc_zh": "收录动态跟踪框架 DTrace 相关的资源、脚本与文档。",
+  "usage_zh": "系统性能排查者查找 DTrace 脚本与使用指南。"
+ },
+ "https://github.com/bvolpato/awesome-userscripts#readme": {
+  "name_zh": "用户脚本精选资源",
+  "desc_zh": "收录浏览器用户脚本，用于增强网页浏览体验。",
+  "usage_zh": "给网站加装自定义功能时查找现成脚本与管理工具。"
+ },
+ "https://github.com/tobiasbueschel/awesome-pokemon#readme": {
+  "name_zh": "Pokémon 精选资源",
+  "desc_zh": "收录宝可梦（Pokémon）与 Pokémon GO 相关的 API、数据与工具。",
+  "usage_zh": "宝可梦爱好者和开发者查找游戏数据、API 与应用。"
+ },
+ "https://github.com/exAspArk/awesome-chatops#readme": {
+  "name_zh": "ChatOps 精选资源",
+  "desc_zh": "收录通过聊天管理技术与业务运营的工具与实践资源。",
+  "usage_zh": "团队在聊天工具里集成机器人，自动化运维与协作。"
+ },
+ "https://github.com/kdeldycke/awesome-falsehood#readme": {
+  "name_zh": "程序员的错误认知精选资源",
+  "desc_zh": "收录程序员常信以为真的错误假设合集，如电话号码、时间、姓名等。",
+  "usage_zh": "设计数据模型和校验前阅读，避免想当然的坑。"
+ },
+ "https://github.com/heynickc/awesome-ddd#readme": {
+  "name_zh": "领域驱动设计精选资源",
+  "desc_zh": "收录领域驱动设计（DDD）相关的书籍、视频、示例项目与社区资源。",
+  "usage_zh": "想实践 DDD 的开发者查学习资料与参考实现项目。"
+ },
+ "https://github.com/woop/awesome-quantified-self#readme": {
+  "name_zh": "量化自我精选资源",
+  "desc_zh": "收录通过技术进行自我追踪的工具，如健康、睡眠、习惯记录。",
+  "usage_zh": "想记录分析健康与生活数据的人挑选追踪工具。"
+ },
+ "https://github.com/nicolesaidy/awesome-web-design#readme": {
+  "name_zh": "网页设计精选资源",
+  "desc_zh": "收录面向数字设计师的网页设计资源，如灵感、字体、配色与工具。",
+  "usage_zh": "网页设计师按环节查找灵感、规范与设计工具。"
+ },
+ "https://github.com/terkelg/awesome-creative-coding#readme": {
+  "name_zh": "创意编程精选资源",
+  "desc_zh": "收录创意编程资源，用代码做表达性而非功能性的事物。",
+  "usage_zh": "想做生成艺术、可视化实验的创作者查库与灵感。"
+ },
+ "https://github.com/aviaryan/awesome-no-login-web-apps#readme": {
+  "name_zh": "免登录网页应用精选资源",
+  "desc_zh": "收录无需注册登录即可使用的网页应用。",
+  "usage_zh": "临时需要文件转换、记事等工具时即开即用。"
+ },
+ "https://github.com/johnjago/awesome-free-software#readme": {
+  "name_zh": "自由软件精选资源",
+  "desc_zh": "收录尊重用户自由的自由软件，按用途分类整理。",
+  "usage_zh": "注重软件自由的用户按需求挑选自由软件替代品。"
+ },
+ "https://github.com/podo/awesome-framer#readme": {
+  "name_zh": "Framer 精选资源",
+  "desc_zh": "收录 Framer 相关资源，用于制作交互式 UI 设计原型。",
+  "usage_zh": "设计师用 Framer 做交互原型时查教程与示例。"
+ },
+ "https://github.com/BubuAnabelas/awesome-markdown#readme": {
+  "name_zh": "Markdown 精选资源",
+  "desc_zh": "收录 Markdown 相关的精选资源，包括工具、教程和编辑器。",
+  "usage_zh": "适合写作者和开发者，用来查找 Markdown 编辑器与格式转换工具。"
+ },
+ "https://github.com/mislavcimpersak/awesome-dev-fun#readme": {
+  "name_zh": "Dev Fun 精选资源",
+  "desc_zh": "收录有趣的开发者项目，涵盖搞笑玩具、彩蛋类程序等。",
+  "usage_zh": "适合想找乐子或寻找灵感练手的开发者，用来发现趣味项目。"
+ },
+ "https://github.com/DavidLambauer/awesome-magento2#readme": {
+  "name_zh": "Magento 2 精选资源",
+  "desc_zh": "收录 Magento 2 电商平台的精选资源，包括模块、主题和开发工具。",
+  "usage_zh": "适合 Magento 2 开发者与店主，用来查找建站和扩展的实用资源。"
+ },
+ "https://github.com/xiaohanyu/awesome-tikz#readme": {
+  "name_zh": "TikZ 精选资源",
+  "desc_zh": "收录 TeX/LaTeX/ConTeXt 下的 TikZ 绘图资源，含示例、教程与工具。",
+  "usage_zh": "适合 LaTeX 用户，用来学习 TikZ 画图并查找现成图形示例。"
+ },
+ "https://github.com/johnjago/awesome-ad-free#readme": {
+  "name_zh": "Ad-Free 精选资源",
+  "desc_zh": "收录无广告的应用和服务替代品，覆盖各类常用软件品类。",
+  "usage_zh": "适合反感广告的用户，用来寻找某款应用的无广告替代品。"
+ },
+ "https://github.com/roaldnefs/awesome-prometheus#readme": {
+  "name_zh": "Prometheus 精选资源",
+  "desc_zh": "收录 Prometheus 监控系统的精选资源，包括导出器、文档与工具。",
+  "usage_zh": "适合运维和 SRE，用来搭建和优化 Prometheus 监控体系。"
+ },
+ "https://github.com/homematic-community/awesome-homematic#readme": {
+  "name_zh": "Homematic 精选资源",
+  "desc_zh": "收录 Homematic 智能家居设备的精选资源，涵盖工具、软件与配件。",
+  "usage_zh": "适合 Homematic 智能家居用户，用来查找设备管理与集成工具。"
+ },
+ "https://github.com/sfischer13/awesome-ledger#readme": {
+  "name_zh": "Ledger 精选资源",
+  "desc_zh": "收录命令行复式记账工具 Ledger 的精选资源，含教程、工具与相关项目。",
+  "usage_zh": "适合想用命令行记账的人，用来学习 Ledger 并查找配套工具。"
+ },
+ "https://github.com/thomasbnt/awesome-web-monetization#readme": {
+  "name_zh": "Web Monetization 精选资源",
+  "desc_zh": "收录 Web Monetization 开放网络标准的精选资源，含工具、文档与案例。",
+  "usage_zh": "适合网站作者与开发者，用来在浏览器内实现内容付费与打赏。"
+ },
+ "https://github.com/johnjago/awesome-uncopyright#readme": {
+  "name_zh": "Uncopyright 精选资源",
+  "desc_zh": "收录公有领域作品的精选清单，涵盖各类放弃版权的内容。",
+  "usage_zh": "适合想使用或发布公有领域作品的人，用来查找自由传播的资源。"
+ },
+ "https://github.com/Zheaoli/awesome-coins#readme": {
+  "name_zh": "Cryptocurrency Tools & Algorithms 精选资源",
+  "desc_zh": "收录加密货币相关的工具与算法资源，涵盖加密原理和货币实现。",
+  "usage_zh": "适合想理解加密货币原理的开发者，用来查找学习资料与实现项目。"
+ },
+ "https://github.com/zachflower/awesome-open-source-supporters#readme": {
+  "name_zh": "Open Source Supporters 精选资源",
+  "desc_zh": "收录向开源项目免费提供工具与服务的公司名单。",
+  "usage_zh": "适合开源维护者，用来申请免费的工具账号和服务额度。"
+ },
+ "https://github.com/robinstickel/awesome-design-principles#readme": {
+  "name_zh": "Design Principles 精选资源",
+  "desc_zh": "收录设计原则相关的精选资源，帮助打造更好、更一致的产品体验。",
+  "usage_zh": "适合设计师与产品经理，用来借鉴优秀产品的设计原则。"
+ },
+ "https://github.com/johnjago/awesome-theravada#readme": {
+  "name_zh": "Theravada 精选资源",
+  "desc_zh": "收录上座部佛教传统的教义资源，涵盖经典、开示与学习材料。",
+  "usage_zh": "适合上座部佛教学习者，用来查找经典文本与修行指导。"
+ },
+ "https://github.com/inspectit-labs/awesome-inspectit#readme": {
+  "name_zh": "inspectIT 精选资源",
+  "desc_zh": "收录开源 Java 应用性能管理工具 inspectIT 的精选资源。",
+  "usage_zh": "适合 Java 开发与运维人员，用来查找 inspectIT 的扩展与文档。"
+ },
+ "https://github.com/nayafia/awesome-maintainers#readme": {
+  "name_zh": "Open Source Maintainers 精选资源",
+  "desc_zh": "收录开源维护者撰写与分享的经验文章，展现维护开源项目的心路。",
+  "usage_zh": "适合开源维护者和贡献者，用来了解维护项目的方法与心态。"
+ },
+ "https://github.com/xxczaki/awesome-calculators#readme": {
+  "name_zh": "Calculators 精选资源",
+  "desc_zh": "收录各平台的计算器工具精选清单，覆盖多种计算场景。",
+  "usage_zh": "适合需要各种计算工具的用户，用来按平台挑选合适的计算器。"
+ },
+ "https://github.com/ZYSzys/awesome-captcha#readme": {
+  "name_zh": "Captcha 精选资源",
+  "desc_zh": "收录验证码相关的精选资源，涵盖生成、识别与破解技术资料。",
+  "usage_zh": "适合研究者与开发者，用来了解验证码技术及识别相关资料。"
+ },
+ "https://github.com/markusschanta/awesome-jupyter#readme": {
+  "name_zh": "Jupyter 精选资源",
+  "desc_zh": "收录 Jupyter 的精选资源，用于创建与分享含代码、公式和可视化的文档。",
+  "usage_zh": "适合数据科学与教学场景用户，用来查找 Jupyter 扩展与工具。"
+ },
+ "https://github.com/andrewda/awesome-frc#readme": {
+  "name_zh": "FIRST Robotics Competition 精选资源",
+  "desc_zh": "收录国际高中生机器人赛事 FIRST Robotics Competition 的精选资源。",
+  "usage_zh": "适合 FRC 参赛队伍与指导者，用来查找备赛资料和工具。"
+ },
+ "https://github.com/karlhorky/awesome-speakers#readme": {
+  "name_zh": "Speakers 精选资源",
+  "desc_zh": "收录编程与设计社区的会议、聚会演讲者名录。",
+  "usage_zh": "适合活动组织者，用来寻找技术或设计会议的候选人选。"
+ },
+ "https://github.com/edm00se/awesome-board-games#readme": {
+  "name_zh": "Board Games 精选资源",
+  "desc_zh": "收录桌面游戏相关的精选资源，涵盖桌游推荐与相关内容。",
+  "usage_zh": "适合桌游爱好者，用来发现值得尝试的桌面游戏。"
+ },
+ "https://github.com/uraimo/awesome-software-patreons#readme": {
+  "name_zh": "Software Patreons 精选资源",
+  "desc_zh": "收录个人程序员与开源项目的 Patreon 赞助页，方便按月资助。",
+  "usage_zh": "适合想资助开源开发的用户，用来找到并赞助喜爱的开发者。"
+ },
+ "https://github.com/ecohealthalliance/awesome-parasite#readme": {
+  "name_zh": "Parasite 精选资源",
+  "desc_zh": "收录寄生虫与宿主-病原体相互作用的精选研究资源。",
+  "usage_zh": "适合寄生虫学研究者，用来查找数据库与文献工具。"
+ },
+ "https://github.com/jzarca01/awesome-food#readme": {
+  "name_zh": "Food 精选资源",
+  "desc_zh": "收录 GitHub 上与食物相关的开源项目，涵盖菜谱、点餐等应用。",
+  "usage_zh": "适合开发者与美食应用创业者，用来查找食物类开源项目。"
+ },
+ "https://github.com/alexk111/awesome-bitcoin-payment-processors#readme": {
+  "name_zh": "Bitcoin Payment Processors 精选资源",
+  "desc_zh": "收录比特币支付处理服务的精选清单，帮助网站接受比特币付款。",
+  "usage_zh": "适合想在网站收取比特币的商家，用来对比挑选支付处理商。"
+ },
+ "https://github.com/nschloe/awesome-scientific-computing#readme": {
+  "name_zh": "Scientific Computing 精选资源",
+  "desc_zh": "收录科学计算领域的精选资源，涵盖数值方法、库与工具。",
+  "usage_zh": "适合科研人员与工程师，用来挑选科学计算的库和工具。"
+ },
+ "https://github.com/ScaleLeap/awesome-amazon-seller#readme": {
+  "name_zh": "Amazon Sellers 精选资源",
+  "desc_zh": "收录面向亚马逊卖家的工具与资源精选清单。",
+  "usage_zh": "适合亚马逊卖家，用来选品、分析销量并优化店铺运营。"
+ },
+ "https://github.com/brycejohnston/awesome-agriculture#readme": {
+  "name_zh": "Agriculture 精选资源",
+  "desc_zh": "收录农业与园艺领域的开源技术精选资源，含软件、硬件与数据。",
+  "usage_zh": "适合农业开发者与农场主，用来查找 farming 相关开源方案。"
+ },
+ "https://github.com/ttt30ga/awesome-product-design#readme": {
+  "name_zh": "Product Design 精选资源",
+  "desc_zh": "收录产品设计的精选资源，覆盖从最初概念到量产的全流程。",
+  "usage_zh": "适合产品设计师，用来按阶段查找设计方法与工具。"
+ },
+ "https://github.com/catalinmiron/awesome-prisma#readme": {
+  "name_zh": "Prisma 精选资源",
+  "desc_zh": "收录 Prisma 的精选资源，帮助你把数据库变成 GraphQL API。",
+  "usage_zh": "适合用 GraphQL 开发后端的人，用来查找 Prisma 学习与集成资源。"
+ },
+ "https://github.com/simskij/awesome-software-architecture#readme": {
+  "name_zh": "Software Architecture 精选资源",
+  "desc_zh": "收录软件架构领域的精选资源，涵盖设计、构建软件的方法与资料。",
+  "usage_zh": "适合架构师与资深开发者，用来学习架构设计与选型。"
+ },
+ "https://github.com/stevesong/awesome-connectivity-info#readme": {
+  "name_zh": "Connectivity Data and Reports 精选资源",
+  "desc_zh": "收录电信与互联网基础设施接入情况的数据与报告精选资源。",
+  "usage_zh": "适合研究数字鸿沟的人，用来查找各地区的网络接入数据。"
+ },
+ "https://github.com/stackshareio/awesome-stacks#readme": {
+  "name_zh": "Stacks 精选资源",
+  "desc_zh": "收录构建不同应用与功能的技术栈精选资源，附工具推荐与理由。",
+  "usage_zh": "适合技术选型者，用来参考构建各类应用的成熟技术栈。"
+ },
+ "https://github.com/cytodata/awesome-cytodata#readme": {
+  "name_zh": "Cytodata 精选资源",
+  "desc_zh": "收录基于图像的生物表型分析资源，面向计算生物学研究者。",
+  "usage_zh": "适合计算生物学家，用来查找细胞图像分析的数据与工具。"
+ },
+ "https://github.com/davisonio/awesome-irc#readme": {
+  "name_zh": "IRC 精选资源",
+  "desc_zh": "收录开源消息协议 IRC 的精选资源，含客户端、服务器与机器人。",
+  "usage_zh": "适合 IRC 用户与开发者，用来挑选客户端并搭建聊天服务。"
+ },
+ "https://github.com/cenoura/awesome-ads#readme": {
+  "name_zh": "Advertising 精选资源",
+  "desc_zh": "收录网站程序化广告与广告技术的精选资源。",
+  "usage_zh": "适合站长与广告技术从业者，用来查找投放与变现工具。"
+ },
+ "https://github.com/philsturgeon/awesome-earth#readme": {
+  "name_zh": "Earth 精选资源",
+  "desc_zh": "收录应对气候危机的方法与资源精选清单，涵盖个人与组织行动。",
+  "usage_zh": "适合关注气候变化的人，用来找到可行的环保行动方式。"
+ },
+ "https://github.com/gruhn/awesome-naming#readme": {
+  "name_zh": "Naming 精选资源",
+  "desc_zh": "收录计算机科学中命名事物的指南与资源精选清单。",
+  "usage_zh": "适合开发者，用来给变量、函数和项目起更好的名字。"
+ },
+ "https://github.com/iipc/awesome-web-archiving#readme": {
+  "name_zh": "Web Archiving 精选资源",
+  "desc_zh": "收录网络存档领域的精选资源，为后代保存网页内容的相关工具与项目。",
+  "usage_zh": "适合档案工作者与研究者，用来查找网页抓取与存档工具。"
+ },
+ "https://github.com/schlessera/awesome-wp-cli#readme": {
+  "name_zh": "WP-CLI 精选资源",
+  "desc_zh": "收录 WordPress 命令行工具 WP-CLI 的精选资源，含命令、教程与扩展。",
+  "usage_zh": "适合 WordPress 开发者与站长，用来用命令行高效管理站点。"
+ },
+ "https://github.com/mourarthur/awesome-credit-modeling#readme": {
+  "name_zh": "Credit Modeling 精选资源",
+  "desc_zh": "收录信用评分卡建模的精选资源，涵盖将申请人划分风险类别的方法。",
+  "usage_zh": "适合风控与数据分析师，用来学习信用评分模型方法。"
+ },
+ "https://github.com/ansible-community/awesome-ansible#readme": {
+  "name_zh": "Ansible 精选资源",
+  "desc_zh": "收录基于 Python 的开源 IT 配置管理与自动化平台 Ansible 的精选资源。",
+  "usage_zh": "适合运维工程师，用来查找 Ansible 角色、教程与自动化实践。"
+ },
+ "https://github.com/keller-mark/awesome-biological-visualizations#readme": {
+  "name_zh": "Biological Visualizations 精选资源",
+  "desc_zh": "收录在网页上交互式可视化生物数据的精选资源。",
+  "usage_zh": "适合生物数据可视化开发者，用来查找图表库与范例。"
+ },
+ "https://github.com/make-github-pseudonymous-again/awesome-qr-code#readme": {
+  "name_zh": "QR Code 精选资源",
+  "desc_zh": "收录二维码相关的精选资源，涵盖生成、解析与存储信息的库和工具。",
+  "usage_zh": "适合开发者，用来挑选生成与识别二维码的库。"
+ },
+ "https://github.com/sdassow/awesome-veganism#readme": {
+  "name_zh": "Veganism 精选资源",
+  "desc_zh": "收录让植物性生活方式更简单易行的精选资源。",
+  "usage_zh": "适合素食主义者，用来查找食谱、产品与生活指南。"
+ },
+ "https://github.com/mbiesiad/awesome-translations#readme": {
+  "name_zh": "Translations 精选资源",
+  "desc_zh": "收录翻译领域的精选资源，涵盖文本含义在语言间转换的工具与资料。",
+  "usage_zh": "适合译者与本地化工程师，用来查找翻译工具与学习资料。"
+ },
+ "https://github.com/dersvenhesse/awesome-scriptable#readme": {
+  "name_zh": "Scriptable 精选资源",
+  "desc_zh": "收录 iOS 自动化应用 Scriptable 的精选资源，含 JavaScript 脚本与教程。",
+  "usage_zh": "适合 iPhone 用户与脚本爱好者，用来编写小组件和自动化脚本。"
+ },
+ "https://github.com/msub2/awesome-webxr#readme": {
+  "name_zh": "WebXR 精选资源",
+  "desc_zh": "收录 WebXR 的精选资源，用于在网页上呈现沉浸式 VR 与 AR 内容。",
+  "usage_zh": "适合 Web 开发者，用来学习并构建浏览器里的 VR/AR 应用。"
+ },
+ "https://github.com/atkirtland/awesome-computational-geometry#readme": {
+  "name_zh": "Computational Geometry 精选资源",
+  "desc_zh": "收录计算几何领域的精选资源，涵盖几何问题的计算方法与算法。",
+  "usage_zh": "适合算法工程师与研究者，用来查找几何算法库与文献。"
+ },
+ "https://github.com/osmlab/awesome-openstreetmap#readme": {
+  "name_zh": "OpenStreetMap 精选资源",
+  "desc_zh": "收录 OpenStreetMap 开放地图数据项目相关的工具、应用与设备资源。",
+  "usage_zh": "适合地图应用开发者与地理数据爱好者，查找 OSM 相关工具和资料。"
+ },
+ "https://github.com/inoue0426/awesome-computational-biology#readme": {
+  "name_zh": "计算生物学精选资源",
+  "desc_zh": "收录用计算方法研究生物学问题的工具、论文与数据资源。",
+  "usage_zh": "适合生物信息学研究者与生信工程师，查找分析方法与相关工具。"
+ },
+ "https://github.com/readthedocs-examples/awesome-read-the-docs#readme": {
+  "name_zh": "Read the Docs 精选资源",
+  "desc_zh": "收录 Read the Docs 上的示例文档项目，供新建文档项目参考借鉴。",
+  "usage_zh": "适合要搭建项目文档的开发者，参考示例快速启动自己的文档。"
+ },
+ "https://github.com/mcanouil/awesome-quarto#readme": {
+  "name_zh": "Quarto 精选资源",
+  "desc_zh": "收录基于 Pandoc 的开源科技出版系统 Quarto 的扩展、模板与教程。",
+  "usage_zh": "适合写科技文档与论文的作者，查找 Quarto 模板、扩展和使用技巧。"
+ },
+ "https://github.com/hallvaaw/awesome-biological-image-analysis#readme": {
+  "name_zh": "生物图像分析精选资源",
+  "desc_zh": "收录通过图像解读生物现象的分析工具、库与教程资源。",
+  "usage_zh": "适合生物影像研究人员，查找图像处理与分析的软件和方法。"
+ },
+ "https://github.com/sindresorhus/awesome-chatgpt#readme": {
+  "name_zh": "ChatGPT 精选资源",
+  "desc_zh": "收录 OpenAI 开发的 AI 聊天机器人 ChatGPT 相关工具、文章与项目。",
+  "usage_zh": "适合想用好 ChatGPT 的用户与开发者，查找提示词、工具和集成方案。"
+ },
+ "https://github.com/sindresorhus/awesome-whisper#readme": {
+  "name_zh": "Whisper 精选资源",
+  "desc_zh": "收录 OpenAI 开源语音识别系统 Whisper 的应用、封装与相关工具。",
+  "usage_zh": "适合做语音转文字的开发者，查找 Whisper 客户端、接口与部署方案。"
+ },
+ "https://github.com/shi-rudo/awesome-stock-trading#readme": {
+  "name_zh": "股票交易精选资源",
+  "desc_zh": "收录上市公司股票买卖交易相关的库、数据源与学习资源。",
+  "usage_zh": "适合量化交易开发者与投资者，查找行情接口、回测框架等工具。"
+ },
+ "https://github.com/airscripts/awesome-steam-deck#readme": {
+  "name_zh": "Steam Deck 精选资源",
+  "desc_zh": "收录 Valve 掌上游戏电脑 Steam Deck 的工具、指南与游戏资源。",
+  "usage_zh": "适合 Steam Deck 玩家，查找优化设置、兼容工具和游戏推荐。"
+ },
+ "https://github.com/lunohodov/awesome-astrophotography#readme": {
+  "name_zh": "天文摄影精选资源",
+  "desc_zh": "收录拍摄天体、天象和夜空的天文摄影器材、软件与教程资源。",
+  "usage_zh": "适合天文摄影爱好者，查找拍摄教程、后期软件和器材建议。"
+ },
+ "https://github.com/dstdev/awesome-hpc#readme": {
+  "name_zh": "HPC 精选资源",
+  "desc_zh": "收录高性能计算（HPC）领域的系统、工具、库与学习资源。",
+  "usage_zh": "适合做科学计算与并行计算的研发人员，查找 HPC 工具与资料。"
+ },
+ "https://github.com/FoxFil/awesome-geocaching#readme": {
+  "name_zh": "Geocaching 精选资源",
+  "desc_zh": "收录利用 GPS 设备进行的户外寻宝活动 Geocaching 的工具与社区资源。",
+  "usage_zh": "适合地理寻宝爱好者，查找相关 App、地图工具和活动指南。"
+ },
+ "https://github.com/slevithan/awesome-regex#readme": {
+  "name_zh": "Regex 精选资源",
+  "desc_zh": "收录正则表达式这一文本模式匹配专用语言的工具、教程与参考资源。",
+  "usage_zh": "适合经常处理文本匹配的开发者，查找正则测试工具和学习资料。"
+ },
+ "https://github.com/lutzh/awesome-event-driven-architecture#readme": {
+  "name_zh": "事件驱动架构精选资源",
+  "desc_zh": "收录服务通过发布与订阅事件协作的软件架构方法相关资料与工具。",
+  "usage_zh": "适合做分布式系统设计的架构师，查找 EDA 模式、框架与实践案例。"
+ },
+ "https://github.com/idematos/awesome-permacomputing#readme": {
+  "name_zh": "Permacomputing 精选资源",
+  "desc_zh": "收录受永续农业启发的韧性、可再生计算实践的项目、文章与社区资源。",
+  "usage_zh": "适合关注可持续计算的开发者与研究者，查找环保计算实践资料。"
+ },
+ "https://github.com/donBarbos/awesome-standards#readme": {
+  "name_zh": "Standards 精选资源",
+  "desc_zh": "收录定义和改进软件、编程语言及相关技术的提案与标准规范资源。",
+  "usage_zh": "适合开发者与标准研究者，查找各技术领域的官方规范与提案。"
+ },
+ "https://github.com/hesreallyhim/awesome-claude-code#readme": {
+  "name_zh": "Claude Code 精选资源",
+  "desc_zh": "收录 Anthropic 终端 AI 编程助手 Claude Code 的工具、命令与使用技巧。",
+  "usage_zh": "适合用 Claude Code 写代码的开发者，查找配置、扩展与最佳实践。"
+ },
+ "https://github.com/Piebald-AI/awesome-gemini-cli#readme": {
+  "name_zh": "Gemini CLI 精选资源",
+  "desc_zh": "收录 Google 终端 AI 编程助手 Gemini CLI 的扩展、教程与相关工具。",
+  "usage_zh": "适合用 Gemini CLI 的开发者，查找插件、配置技巧和使用案例。"
+ },
+ "https://github.com/eminyagiz42/awesome-sap-commerce#readme": {
+  "name_zh": "SAP Commerce 精选资源",
+  "desc_zh": "收录基于 Java、Spring MVC 和 Angular 构建的电商平台 SAP Commerce 的资源。",
+  "usage_zh": "适合 SAP Commerce 开发者与实施顾问，查找文档、工具与学习资料。"
+ },
+ "https://github.com/sampart/awesome-tech-ethics#readme": {
+  "name_zh": "Tech Ethics 精选资源",
+  "desc_zh": "收录关于减轻和避免技术对社会潜在负面影响的文章、组织与研究资源。",
+  "usage_zh": "适合关注科技伦理的从业者和研究者，查找案例、框架与学习材料。"
+ },
+ "https://github.com/Code-and-Sorts/awesome-copilot-agents#readme": {
+  "name_zh": "Copilot Agents 精选资源",
+  "desc_zh": "收录 GitHub AI 结对编程助手 Copilot 的智能体、扩展与使用资源。",
+  "usage_zh": "适合用 Copilot 辅助编程的开发者，查找智能体配置与提效技巧。"
+ }
+}
