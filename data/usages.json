@@ -638,5 +638,33 @@
   "zortos293/Lichii": {
     "usage_zh": "适合硬核模拟器玩家尝鲜，体验 Switch 2 模拟的最前沿尝试。",
     "inspiration_zh": "研究其实现思路，做主机模拟进展的评测内容。"
+  },
+  "Codelab781/windows-clipboard-sync-manager": {
+    "usage_zh": "适用于需要跨设备同步剪贴板的办公人士",
+    "inspiration_zh": "可以开发一个自动化备份工具，将剪贴板内容定时备份到云端"
+  },
+  "flint63-code/gitdesk-windows": {
+    "usage_zh": "适用于 Windows 的开发者进行 Git 操作和项目管理。",
+    "inspiration_zh": "可以基于此开发自动化代码审查工具。"
+  },
+  "gary23w/f-ck_data_brokers": {
+    "usage_zh": "适用于 CCPA 和 GDPR 用户，帮助管理数据隐私。",
+    "inspiration_zh": "可以开发一个图形界面工具，让用户更直观地管理数据删除请求。"
+  },
+  "hollow-445/windows-keyboard-manager": {
+    "usage_zh": "用于自定义键盘布局，提高编程效率。",
+    "inspiration_zh": "制作个性化的游戏按键映射，提升游戏体验。"
+  },
+  "huami1314/GestaltX": {
+    "usage_zh": "适用于 iOS 27.x 设备的开发者和高级用户进行系统定制。",
+    "inspiration_zh": "可以开发一个自动化备份工具，帮助用户管理设备备份。"
+  },
+  "langchain-ai/design-agent": {
+    "usage_zh": "用于设计团队快速生成品牌相关的设计元素，节省设计时间。",
+    "inspiration_zh": "开发一个自动化的设计工具，帮助小型工作室快速产出创意作品。"
+  },
+  "mist-8659/windows-mouse-keyboard-sharing-kvm": {
+    "usage_zh": "适用于远程办公，简化多台电脑操作流程。",
+    "inspiration_zh": "可以开发一个自动化脚本，自动切换不同电脑的焦点。"
   }
 }
