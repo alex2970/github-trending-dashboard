@@ -23,6 +23,12 @@
   header input { width: 220px; }
   header select:focus, header input:focus { border-color: var(--accent); }
   .updated { color: #8b949e; font-size: 13px; }
+  .view-switch { display: flex; gap: 8px; margin-top: 16px; flex-wrap: wrap; }
+  .view-switch button {
+    background: none; border: 1px solid #57606a; color: #c9d1d9;
+    border-radius: 20px; padding: 6px 14px; font-size: 14px; cursor: pointer; }
+  .view-switch button:hover { color: #fff; border-color: #8b949e; }
+  .view-switch button.active { background: #fff; color: #24292f; border-color: #fff; font-weight: 600; }
   nav { background: #fff; border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 10; }
   nav .wrap { max-width: 1100px; margin: 0 auto; display: flex; gap: 4px; overflow-x: auto; padding: 0 12px; }
   nav button { border: none; background: none; padding: 12px 12px; font-size: 15px; cursor: pointer;
@@ -52,6 +58,17 @@
   .topics { display: flex; gap: 6px; flex-wrap: wrap; }
   .topics span { background: var(--chip); color: #0969da; font-size: 12px;
     padding: 2px 8px; border-radius: 20px; }
+  .badges { display: flex; gap: 6px; flex-wrap: wrap; }
+  .badge { display: inline-block; font-size: 12px; padding: 2px 8px; border-radius: 20px; }
+  .badge.free { background: #dafbe1; color: #1a7f37; }
+  .badge.key { background: #fff8c5; color: #9a6700; }
+  .badge.oauth { background: #ddf4ff; color: #0969da; }
+  .badge.ok { background: #dafbe1; color: #1a7f37; }
+  .badge.bad { background: #ffebe9; color: #cf222e; }
+  .badge.mut { background: #f6f8fa; color: #656d76; border: 1px solid var(--border); }
+  .more-link { display: block; margin: 12px 0 4px; font-size: 14px; color: var(--accent);
+    background: none; border: none; cursor: pointer; padding: 0; text-align: left; }
+  .more-link:hover { text-decoration: underline; }
   .empty { color: var(--muted); text-align: center; padding: 60px 0; }
   footer { max-width: 1100px; margin: 0 auto; padding: 8px 20px 32px; color: var(--muted); font-size: 13px; }
   footer a { color: var(--accent); }
@@ -62,24 +79,43 @@
 <header>
   <div class="wrap">
     <h1>🔥 GitHub 热门项目日报</h1>
-    <p>每天自动抓取 GitHub 上各分类的热门新项目，每类 10 个；下方另有本类 Star 最多的 10 个，点卡片标题直达仓库。每张卡片另有中文用途与灵感提议。</p>
-    <div class="meta">
+    <p>每天自动抓取 GitHub 上各分类的热门新项目，每类 10 个；下方另有本类 Star 最多的 10 个，点卡片标题直达仓库。每张卡片另有中文用途与灵感提议。另附 Awesome 清单与免费 API 两个栏目，每天随源清单同步更新。</p>
+    <div class="view-switch" id="viewSwitch">
+      <button data-view="trending" class="active">🔥 热门日报</button>
+      <button data-view="awesome">📚 Awesome 清单</button>
+      <button data-view="apis">🔌 免费 API</button>
+    </div>
+    <div class="meta" id="trendingControls">
       <label>日期 <select id="dateSelect"></select></label>
       <input id="search" type="search" placeholder="搜索项目名 / 简介 / 用途 / 语言…">
       <span class="updated" id="updated"></span>
     </div>
+    <div class="meta" id="listControls" style="display:none">
+      <label>分类 <select id="listCatSelect"></select></label>
+      <input id="listSearch" type="search" placeholder="搜索名字 / 简介 / 分类…">
+      <span class="updated" id="listUpdated"></span>
+    </div>
   </div>
 </header>
-<nav><div class="wrap" id="tabs"></div></nav>
+<nav id="mainNav"><div class="wrap" id="tabs"></div></nav>
 <main>
-  <div class="cat-head"><h2 id="catTitle"></h2><p id="catDesc"></p></div>
-  <div class="grid" id="grid"></div>
-  <div class="sec-head" id="starHead" style="display:none"><h2>⭐ Star 榜</h2><p id="starDesc"></p></div>
-  <div class="grid" id="starGrid"></div>
-  <div class="empty" id="empty" style="display:none">没有匹配的项目，换个关键词试试。</div>
+  <div id="trendingView">
+    <div class="cat-head"><h2 id="catTitle"></h2><p id="catDesc"></p></div>
+    <div class="grid" id="grid"></div>
+    <div class="sec-head" id="starHead" style="display:none"><h2>⭐ Star 榜</h2><p id="starDesc"></p></div>
+    <div class="grid" id="starGrid"></div>
+    <div class="empty" id="empty" style="display:none">没有匹配的项目，换个关键词试试。</div>
+  </div>
+  <div id="listView" style="display:none">
+    <div class="cat-head"><h2 id="listTitle"></h2><p id="listDesc"></p></div>
+    <div id="listGroups"></div>
+    <div class="empty" id="listEmpty" style="display:none">没有匹配的条目，换个关键词或分类试试。</div>
+  </div>
 </main>
 <footer>
   数据来源：GitHub Search API · 每日 10:00（北京时间）自动更新 · 历史数据按日期保存，可在上方切换查看 ·
+  Awesome 清单来源：<a href="https://github.com/sindresorhus/awesome" target="_blank" rel="noopener">sindresorhus/awesome</a> ·
+  免费 API 来源：<a href="https://github.com/public-apis/public-apis" target="_blank" rel="noopener">public-apis/public-apis</a> ·
   项目主页：<a href="https://github.com/alex2970/github-trending-dashboard" target="_blank" rel="noopener">alex2970/github-trending-dashboard</a>
 </footer>
 <script src="assets/app.js"></script>
