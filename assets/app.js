@@ -35,7 +35,7 @@
 
   function matchQ(r, q) {
     if (!q) return true;
-    return (r.full_name + ' ' + (r.description || '') + ' ' + (r.description_zh || '') + ' ' + (r.language || '')).toLowerCase().indexOf(q) !== -1;
+    return (r.full_name + ' ' + (r.description || '') + ' ' + (r.description_zh || '') + ' ' + (r.usage_zh || '') + ' ' + (r.inspiration_zh || '') + ' ' + (r.language || '')).toLowerCase().indexOf(q) !== -1;
   }
 
   function cardEl(r, rank) {
@@ -46,10 +46,14 @@
     var en = r.description || '';
     var descHtml = '<div class="desc">' + esc(zh || en || '（暂无简介）') + '</div>' +
       ((zh && en && zh !== en) ? '<div style="font-size:12px;color:var(--muted);margin-top:2px">' + esc(en) + '</div>' : '');
+    // 用途与灵感：老日期数据没有这两个字段时整行不显示，不留空行
+    var extraHtml = (r.usage_zh ? '<div class="usage">用途：' + esc(r.usage_zh) + '</div>' : '') +
+      (r.inspiration_zh ? '<div class="usage">灵感：' + esc(r.inspiration_zh) + '</div>' : '');
     card.innerHTML =
       '<div class="rank">#' + rank + ' · 创建于 ' + esc(r.created_at) + '</div>' +
       '<h3><a href="' + esc(r.html_url) + '" target="_blank" rel="noopener">' + esc(r.full_name) + '</a></h3>' +
       descHtml +
+      extraHtml +
       '<div class="topics">' + topics + '</div>' +
       '<div class="meta">' +
         '<span class="star">★ ' + fmt(r.stars) + '</span>' +
