@@ -31,6 +31,9 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/fetch_trending.py
+
+      - name: 抓取 Awesome 清单与免费 API
+        run: python3 scripts/fetch_lists.py
       - name: 提交数据
         run: |
           git config user.name "github-actions[bot]"
