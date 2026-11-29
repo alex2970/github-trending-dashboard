@@ -24,6 +24,14 @@
 
 - 简介翻译：英文 description 翻成中文存 description_zh，翻译结果缓存在
   data/translations.json（按原文去重，缺的才新翻），失败时留空、下次再试。
+
+- 用途与灵感：每个项目再写两句中文 usage_zh（可以用在哪里、适合谁用）
+  和 inspiration_zh（拿它能想到的灵感、可以做的事），缓存在
+  data/usages.json（按 full_name 去重，缺的才新生成）。
+  生成走 OpenAI 兼容接口（环境变量 LLM_API_BASE / LLM_API_KEY /
+  LLM_MODEL，配了才调，没配或失败就留空、下次再试；日常回填走便宜
+  模型离线跑完随 data/ 一起提交）。前端卡片在中文简介下显示
+  “用途：…”和“灵感：…”，老数据没有这两个字段时整行不显示。
 """
 
 import json
@@ -206,6 +214,68 @@ def translate_one(text):
     return ""
 
 
+def llm_generate_usage(repo, cat_name):
+    """给一个项目生成 usage_zh + inspiration_zh，各一句中文短句。
+
+    走 OpenAI 兼容接口（LLM_API_BASE / LLM_API_KEY / LLM_MODEL 三个环境
+    变量都配了才调；没配、调失败或返回不合规都返回 None，调用方留空、
+    下次运行再试——和 translate_one 失败留空的规矩一样。
+    提示词要求模型只按简介、分类、语言和 topics 写，不编造没有的功能。
+    """
+    base = os.environ.get("LLM_API_BASE", "").rstrip("/")
+    key = os.environ.get("LLM_API_KEY", "")
+    model = os.environ.get("LLM_MODEL", "")
+    if not (base and key and model):
+        return None
+    prompt = (
+        "给下面这个 GitHub 开源项目写两句中文短句，只输出 JSON，不要别的文字。\n"
+        f"项目：{repo.get('full_name')}\n"
+        f"分类：{cat_name}\n"
+        f"语言：{repo.get('language') or '未知'}\n"
+        f"英文简介：{repo.get('description') or ''}\n"
+        f"中文简介：{repo.get('description_zh') or ''}\n"
+        f"标签：{', '.join(repo.get('topics') or [])}\n"
+        "usage_zh：一句话，15-35 字，写这个项目可以用在哪里、适合谁用，"
+        "要具体、不空泛，只按简介和分类写，不编造没有的功能。\n"
+        "inspiration_zh：一句话，15-35 字，写拿这个项目能想到的灵感、"
+        "可以做的事（比如能做个什么小工具、什么点子、能往赚钱方向想什么），"
+        "要具体、可操作，不写“可以学习”“可以参考”这类空话。\n"
+        '格式：{"usage_zh": "...", "inspiration_zh": "..."}'
+    )
+    body = json.dumps({
+        "model": model,
+        "messages": [{"role": "user", "content": prompt}],
+        "temperature": 0.3,
+    }).encode("utf-8")
+    req = urllib.request.Request(
+        base + "/chat/completions", data=body,
+        headers={"Content-Type": "application/json",
+                 "Authorization": f"Bearer {key}"},
+        method="POST")
+    for attempt in range(2):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+            text = data["choices"][0]["message"]["content"].strip()
+            if text.startswith("```"):
+                text = text.strip("`").strip()
+                if text.lower().startswith("json"):
+                    text = text[4:].strip()
+            gen = json.loads(text)
+            usage = (gen.get("usage_zh") or "").strip()
+            insp = (gen.get("inspiration_zh") or "").strip()
+            if usage and insp:
+                return {"usage_zh": usage, "inspiration_zh": insp}
+            print(f"  [warn] llm empty field for {repo.get('full_name')}",
+                  file=sys.stderr)
+            return None
+        except Exception as e:
+            print(f"  [warn] llm generate failed ({attempt + 1}/2) "
+                  f"{repo.get('full_name')}: {e}", file=sys.stderr)
+            time.sleep(5 * (attempt + 1))
+    return None
+
+
 def pick(cat, seen, now):
     """给一个分类取前 10 个不重复项目。"""
     d60 = (now - timedelta(days=60)).strftime("%Y-%m-%d")
@@ -308,6 +378,37 @@ def main():
     for c in cats:
         for r in list(c["repos"]) + list(c.get("star_top") or []):
             r["description_zh"] = cache.get(r.get("description") or "", "")
+
+    # 用途与灵感：缓存 data/usages.json 按 full_name；缺的才新生成，
+    # 生成失败留空、下次再试（和翻译失败的规矩一样）
+    usage_path = os.path.join(data_dir, "usages.json")
+    usage_cache = {}
+    if os.path.exists(usage_path):
+        try:
+            usage_cache = json.load(open(usage_path, encoding="utf-8"))
+        except Exception:
+            usage_cache = {}
+    todo_u = []
+    for c in cats:
+        for r in list(c["repos"]) + list(c.get("star_top") or []):
+            fn = r.get("full_name")
+            if fn and fn not in usage_cache and fn not in [t[0] for t in todo_u]:
+                todo_u.append((fn, r, c["name"]))
+    for fn, r, cat_name in todo_u:
+        gen = llm_generate_usage(r, cat_name)
+        if gen:
+            usage_cache[fn] = gen
+        time.sleep(1)
+    if todo_u:
+        with open(usage_path, "w", encoding="utf-8") as f:
+            json.dump(usage_cache, f, ensure_ascii=False, indent=2)
+        done_u = sum(1 for fn, _, _ in todo_u if fn in usage_cache)
+        print(f"generated usage/inspiration {done_u} / {len(todo_u)} new repos")
+    for c in cats:
+        for r in list(c["repos"]) + list(c.get("star_top") or []):
+            u = usage_cache.get(r.get("full_name") or "", {}) or {}
+            r["usage_zh"] = u.get("usage_zh", "")
+            r["inspiration_zh"] = u.get("inspiration_zh", "")
 
     payload = {
         "date": date_str,
