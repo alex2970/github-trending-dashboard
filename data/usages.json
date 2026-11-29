@@ -1,0 +1,642 @@
+{
+  "0xProbabillity/house-control": {
+    "usage_zh": "适合有智能设备的家庭在菜单栏和手机上 3D 直观控灯控空调。",
+    "inspiration_zh": "做装修公司送的全屋可视化控制件。"
+  },
+  "2dust/v2rayNG": {
+    "usage_zh": "适合安卓用户配置多协议代理客户端，管理订阅和分流规则。",
+    "inspiration_zh": "做路由器端客户端或配置分发面板。"
+  },
+  "ARahim3/DigUp": {
+    "usage_zh": "适合本地搜照片 PDF 录音内容的人，纯设备端语义搜索不传云端。",
+    "inspiration_zh": "做律师记者本地资料库的隐私检索。"
+  },
+  "AienTech/dossier": {
+    "usage_zh": "适合求职者自托管管理投递，按岗位自动生成定制简历求职信。",
+    "inspiration_zh": "做面向留学生或蓝领的求职服务站。"
+  },
+  "Anduin2017/HowToCook": {
+    "usage_zh": "适合独居程序员照着学做饭，菜谱写清步骤和采买清单。",
+    "inspiration_zh": "做一人食周菜谱加购物清单小程序。"
+  },
+  "BaaRai/ARTEX": {
+    "usage_zh": "适合授权安全团队自托管 AI 渗透系统，自动出有证据的报告。",
+    "inspiration_zh": "给中小公司做低成本定期安全体检。"
+  },
+  "Chalarangelo/30-seconds-of-code": {
+    "usage_zh": "适合前端开发者按短文速查 JS CSS 常用片段和小技巧。",
+    "inspiration_zh": "做编程技巧短视频号或片段速查小程序。"
+  },
+  "Developer-Y/cs-video-courses": {
+    "usage_zh": "适合自学者按主题找名校公开课视频，从算法到体系结构都有。",
+    "inspiration_zh": "做课程索引加笔记导读的学习导航。"
+  },
+  "DietrichGebert/ponytail": {
+    "usage_zh": "适合 AI 编码用户装上这个技能，让代理少写代码多复用更精简。",
+    "inspiration_zh": "做代码瘦身审查或极简编码方法论。"
+  },
+  "DigitalPlatDev/FreeDomain": {
+    "usage_zh": "适合想领免费域名练手建站的人注册并顺带学 DNS 解析。",
+    "inspiration_zh": "做建站入门教程或域名查询工具站。"
+  },
+  "DozenTwelve/Papermorph": {
+    "usage_zh": "适合创作者把书转成动画配音交互网页，AI 技能一键生成。",
+    "inspiration_zh": "做经典书籍互动化改编的付费内容站。"
+  },
+  "EL4CTEO/fast-anything": {
+    "usage_zh": "适合性能瓶颈项目只重写最慢的 5% 热点，用代理移植并验证。",
+    "inspiration_zh": "做老系统性能优化的小而美外包生意。"
+  },
+  "EbookFoundation/free-programming-books": {
+    "usage_zh": "适合学生和自学者按语言主题免费找编程电子书资源。",
+    "inspiration_zh": "做中文编程书单导航站或精选推荐号。"
+  },
+  "FFmpeg/FFmpeg": {
+    "usage_zh": "适合音视频工程师做转码推流剪辑提取，业界事实标准。",
+    "inspiration_zh": "做直播录制和媒体资产自动化处理。"
+  },
+  "Fazmin/cve-intel": {
+    "usage_zh": "适合企业安全团队本地汇总 CVE 情报出修复计划，支持代理调用。",
+    "inspiration_zh": "做面向中小企业的漏洞周报订阅服务。"
+  },
+  "Folkbench/folkbench": {
+    "usage_zh": "适合找 AI API 中转的人对比各家价格与稳定性。",
+    "inspiration_zh": "做中转站比价订阅或聚合计费平台。"
+  },
+  "FrigadeHQ/yogurt": {
+    "usage_zh": "适合不想录音上云的人本地生成 AI 会议纪要，全平台免费开源。",
+    "inspiration_zh": "做律所医疗等保密行业会议记录方案。"
+  },
+  "Gathin23/cleanyourtv": {
+    "usage_zh": "适合想给电视去广告去预装的人 Wi-Fi 精简系统换清爽桌面。",
+    "inspiration_zh": "做电视瘦身上门服务或优化固件生意。"
+  },
+  "Generated-Computers/Locals": {
+    "usage_zh": "适合 Mac 用户并行跑多个编码代理提速三倍，榨干苹果芯片。",
+    "inspiration_zh": "做多代理并发调度的效率工具或课。"
+  },
+  "Graphify-Labs/graphify": {
+    "usage_zh": "适合大项目维护者把代码文档 SQL 变成可查询图谱供代理检索。",
+    "inspiration_zh": "做遗留系统交接审计的图谱化服务。"
+  },
+  "Hack-with-Github/Awesome-Hacking": {
+    "usage_zh": "适合安全从业者和 CTF 选手按主题找渗透与漏洞挖掘清单。",
+    "inspiration_zh": "做安全学习路径导航站或付费训练营。"
+  },
+  "HolyArrs/HolyArrs": {
+    "usage_zh": "适合家庭影音党自托管统一管理剧集电影音乐，一站搞定。",
+    "inspiration_zh": "做家庭 NAS 影音套装的一键部署包。"
+  },
+  "InukaAsith/TwinDesk": {
+    "usage_zh": "适合多设备党跨 Mac、Windows 和手机共享键鼠剪贴板。",
+    "inspiration_zh": "做办公场景多屏协同的企业内网方案。"
+  },
+  "KKKKhazix/agent-autoloop": {
+    "usage_zh": "适合命令行代理用户挂后台自动接活跟进，拿不准才来找你拍板。",
+    "inspiration_zh": "搭一人公司的多任务自动干活流水线。"
+  },
+  "Lee-xeo/Claude-Cage": {
+    "usage_zh": "适合重度 Claude 用户在隔离虚拟机里跑代理，防泄露支持多账号。",
+    "inspiration_zh": "给公司设计一套 AI 编码工具的安全接入方案。"
+  },
+  "LingCore/WinShun": {
+    "usage_zh": "适合中文 Windows 用户双击 Ctrl 拼音秒搜文件和文档全文。",
+    "inspiration_zh": "做企业内部文档秒搜的私有部署收费版。"
+  },
+  "Marvisak/VIctory": {
+    "usage_zh": "适合游戏逆向爱好者围观主机游戏移植 PC 的技术路线尝试。",
+    "inspiration_zh": "借鉴思路给老主机游戏做 PC 移植或社区移植工具。"
+  },
+  "Minireel/HGhub": {
+    "usage_zh": "适合安卓用户装插件聚合追剧看片，一个应用替代零散影视源。",
+    "inspiration_zh": "给家里老人做一个一键看剧的极简影视盒子。"
+  },
+  "Moh4696/cinematic-skill": {
+    "usage_zh": "适合做纪录片讲解片的创作者让代理全代码生成旁白电影。",
+    "inspiration_zh": "做历史科普频道的自动化内容工厂。"
+  },
+  "Moh4696/inkworks-skill": {
+    "usage_zh": "适合写技术文档的人用代理生成工程图纸风 3D 交互原理页。",
+    "inspiration_zh": "做产品说明书或科普原理图的服务。"
+  },
+  "Nebula4207/av1-video-encoder-gui": {
+    "usage_zh": "适合压片爱好者用 AV1 多编码器并行压缩，画质体积双优。",
+    "inspiration_zh": "做影视库和网盘的自动压片流水线。"
+  },
+  "NousResearch/hermes-agent": {
+    "usage_zh": "适合想养长期记忆个人助理的开发者，用 Python 自定义成长代理。",
+    "inspiration_zh": "做一个越用越懂你的个人知识管家。"
+  },
+  "QingYunA/answer-me-with-html": {
+    "usage_zh": "适合让 Claude 等代理用一页可读 HTML 图解回答难题。",
+    "inspiration_zh": "做课程讲义和科普文章的自动图解器。"
+  },
+  "Quill400/windows-image-viewer": {
+    "usage_zh": "适合想换掉默认看图工具的 Windows 用户，浏览管理加编辑。",
+    "inspiration_zh": "做摄影师工作流筛图专用的看图器。"
+  },
+  "RMvdesi/obsidian-prism": {
+    "usage_zh": "适合 Antigravity 用户装光学风主题和像素挂件。",
+    "inspiration_zh": "做编辑器主题商店或付费定制主题。"
+  },
+  "Red2076-arch/waifu2x-image-upscaler-windows": {
+    "usage_zh": "适合 Windows 用户免费放大老照片插画并降噪，显卡要求不高。",
+    "inspiration_zh": "接老照片修复和漫画高清化的单子。"
+  },
+  "Renly1994/xiaotang-daozai": {
+    "usage_zh": "适合 Windows 用户在桌面挂天气歌词验证码待办等信息岛小部件。",
+    "inspiration_zh": "给它写付费插件，比如行情或快递追踪小岛。"
+  },
+  "Stirling-Tools/Stirling-PDF": {
+    "usage_zh": "适合处理 PDF 的个人企业自托管网页工具，合并拆分 OCR 全能。",
+    "inspiration_zh": "做律所教培的文档自动化处理套件。"
+  },
+  "TauricResearch/TradingAgents": {
+    "usage_zh": "适合量化研究者和极客体验多代理协作做交易研究分析。",
+    "inspiration_zh": "做个人投研日报自动生成的订阅服务。"
+  },
+  "TeamNewPipe/NewPipe": {
+    "usage_zh": "适合安卓用户无广告看 YouTube，后台播放还能下载很轻量。",
+    "inspiration_zh": "做儿童安全观看或无广告客厅版本。"
+  },
+  "Tejashmakwana/motionmaxxing": {
+    "usage_zh": "适合创作者营销团队把 AI 视频升级成专业动效设计质感。",
+    "inspiration_zh": "做 AI 广告片精修优化的工作室服务。"
+  },
+  "TheAlgorithms/Python": {
+    "usage_zh": "适合学算法的学生对照 Python 实现理解排序图论等经典算法。",
+    "inspiration_zh": "做算法可视化讲解内容或刷题工具。"
+  },
+  "Umbra9179/clipboard-history-manager-windows": {
+    "usage_zh": "适合 Windows 用户管理可搜索剪贴板历史，图片预览加标签备份。",
+    "inspiration_zh": "加跨设备同步和 AI 整理做成进阶产品。"
+  },
+  "Verlintas/NOIR": {
+    "usage_zh": "适合关注隐私的人扫出手机应用权限上报端点，给出可回滚处置。",
+    "inspiration_zh": "做付费手机隐私体检出报告的服务。"
+  },
+  "affaan-m/ECC": {
+    "usage_zh": "适合 Claude Code 重度用户优化代理的技能记忆与安全。",
+    "inspiration_zh": "把调优经验做成代理效率提升咨询服务。"
+  },
+  "agentes-chat/agentes-chat": {
+    "usage_zh": "适合想在团队聊天里直接使唤代理的人，机器人有工具记忆例程。",
+    "inspiration_zh": "做行业专属的代理客服协作一体系统。"
+  },
+  "agharsallah/esp-labs-web": {
+    "usage_zh": "适合嵌入式初学者跟交互课程学 ESP32-S3，带引脚图和仿真器。",
+    "inspiration_zh": "做硬件开发板教学套件配套课程平台。"
+  },
+  "alchaincyf/huashu-art-motion": {
+    "usage_zh": "适合插画创作者用 35 种艺术风格让画动起来做讲解动画。",
+    "inspiration_zh": "做诗人画家作品动态化的收费服务。"
+  },
+  "alchaincyf/huashu-motion": {
+    "usage_zh": "适合产品团队用编码代理直出配乐宣传片，还能指着画面改。",
+    "inspiration_zh": "帮新品发布做低价快反宣传片服务。"
+  },
+  "alejandrobujan/tendedero": {
+    "usage_zh": "适合 Mac 用户把截图和复制内容挂屏幕顶栏随取随用，还能搜。",
+    "inspiration_zh": "做一个 Windows 版晾衣绳式截图剪贴工具。"
+  },
+  "assafkip/claudemy": {
+    "usage_zh": "适合想快速学新主题的人让 Claude 搜网生成两分钟音频课。",
+    "inspiration_zh": "做通勤路上能听的知识音频订阅号。"
+  },
+  "awesome-selfhosted/awesome-selfhosted": {
+    "usage_zh": "适合想摆脱订阅服务的人按类挑自托管软件，网盘笔记全有。",
+    "inspiration_zh": "做自托管方案咨询或付费部署服务。"
+  },
+  "bitcoin/bitcoin": {
+    "usage_zh": "适合想自建全节点验证交易的开发者极客，运行最权威实现。",
+    "inspiration_zh": "做链上数据分析或钱包周边的小工具。"
+  },
+  "caddyserver/caddy": {
+    "usage_zh": "适合个人小团队部署网站反代，自动证书零配置上 HTTPS。",
+    "inspiration_zh": "做一键建站面板或自托管服务套装。"
+  },
+  "ccch1mneyyy/dsh-Go": {
+    "usage_zh": "适合想在手机上跑 DeepSeek 代理的人，本机运行还能遥控电脑。",
+    "inspiration_zh": "做移动端随时派活监督代理的场景。"
+  },
+  "chadyi/StudyOnTV": {
+    "usage_zh": "适合家长给孩子电视装答题解锁看片时间的应用，局域网管理。",
+    "inspiration_zh": "做题库内容授权或电视盒预装合作。"
+  },
+  "clash-verge-rev/clash-verge-rev": {
+    "usage_zh": "适合多协议代理用户在桌面端管理订阅节点和分流规则。",
+    "inspiration_zh": "做企业出口代理统一管理面板或规则市场。"
+  },
+  "codecrafters-io/build-your-own-x": {
+    "usage_zh": "适合想靠重造轮子学编程的人，按目录挑数据库 Git 等从零实现。",
+    "inspiration_zh": "挑里面项目做成付费训练营或系列教程内容。"
+  },
+  "deepseek-ai/dsh-superagent-prototype": {
+    "usage_zh": "适合构建自主代理的 AI 开发者，参考多代理编排与自主执行的原型。",
+    "inspiration_zh": "基于它做一个自动处理邮件和工单的自主小助手。"
+  },
+  "didilili/mianstack": {
+    "usage_zh": "适合备战 Java Python 大模型岗面试的人按公司岗位刷题面经。",
+    "inspiration_zh": "做定向岗位的付费陪跑或押题服务。"
+  },
+  "docling-project/docling": {
+    "usage_zh": "适合搭 RAG 的人把 PDF 合同类文档高质量解析成模型可读文本。",
+    "inspiration_zh": "做法律财务文档自动抽取审阅工具。"
+  },
+  "donnemartin/system-design-primer": {
+    "usage_zh": "适合准备后端面试的工程师刷系统设计题，配 Anki 卡片高效记。",
+    "inspiration_zh": "做中文模拟面试或系统设计陪练服务。"
+  },
+  "drawthingsai/local-code-community": {
+    "usage_zh": "适合苹果设备用户参考在设备本地跑 DeepSeek 代理的实现。",
+    "inspiration_zh": "做 iOS 端离线代理应用的定制开发。"
+  },
+  "emanuele-em/kanzo": {
+    "usage_zh": "适合个人和小团队自托管看板，单文件超轻量，代理也能读写任务。",
+    "inspiration_zh": "给自由职业者做任务托管服务收订阅费。"
+  },
+  "erkamyaman/rust-anything": {
+    "usage_zh": "适合把 Python 等旧项目渐进迁到 Rust，逐块重写并校验。",
+    "inspiration_zh": "接老项目 Rust 化改造的提效外包或内部优化活。"
+  },
+  "ersinkoc/phonebox": {
+    "usage_zh": "适合把闲置安卓手机变成电脑副屏控制板，百来个部件显示状态。",
+    "inspiration_zh": "做极客桌面面板主题包出售或教程。"
+  },
+  "excalidraw/excalidraw": {
+    "usage_zh": "适合产品技术团队画手绘风架构图流程图，支持多人协作。",
+    "inspiration_zh": "做课堂互动白板或营销图自动生成器。"
+  },
+  "expo/exact": {
+    "usage_zh": "适合用代理生成跨六端应用的团队，Rust 高性能 AI 原生工作流。",
+    "inspiration_zh": "用代理一个月上线自己的多端小产品。"
+  },
+  "fastapi/fastapi": {
+    "usage_zh": "适合 Python 开发者快速写高性能 API，自动文档上生产。",
+    "inspiration_zh": "做内部工具和 SaaS 后端交付模板。"
+  },
+  "firecrawl/firecrawl": {
+    "usage_zh": "适合 AI 应用开发者给代理接网页抓取搜索能力，一个 API 通吃。",
+    "inspiration_zh": "做垂直行业数据采集清洗的付费服务。"
+  },
+  "freeCodeCamp/freeCodeCamp": {
+    "usage_zh": "适合零基础自学编程和数学的人，按认证课程体系免费系统学。",
+    "inspiration_zh": "搭本土化的免费编程学习站或辅导服务。"
+  },
+  "getify/You-Dont-Know-JS": {
+    "usage_zh": "适合进阶前端深挖闭包异步原型链等 JS 语言机制啃原版书。",
+    "inspiration_zh": "做中文精读专栏或 JS 面试考点拆解。"
+  },
+  "github/gitignore": {
+    "usage_zh": "适合新项目初始化时按语言挑现成模板，避免误提交构建产物。",
+    "inspiration_zh": "做按技术栈一键生成工程脚手架的工具。"
+  },
+  "haydenschmitty/floorplan": {
+    "usage_zh": "适合接手陌生项目的工程师，让 AI 画交互式代码库地图上手。",
+    "inspiration_zh": "做新员工入职引导工具卖给技术团队。"
+  },
+  "home-assistant/core": {
+    "usage_zh": "适合智能家居深度玩家本地控制全屋设备，接数百品牌保隐私。",
+    "inspiration_zh": "做智能家居安装调试的本地服务商。"
+  },
+  "humblemuzzu/dumbtv": {
+    "usage_zh": "适合 Fire TV 用户去广告去跟踪，每步可撤销还送开源桌面。",
+    "inspiration_zh": "做海外电视盒净化服务或教程内容。"
+  },
+  "iamajmeena/neonclipping": {
+    "usage_zh": "适合主播播客粘链接两分钟出带字幕竖屏切片，全程本地免费。",
+    "inspiration_zh": "做切片代剪或短视频矩阵账号运营。"
+  },
+  "iamlukethedev/Herald-OS": {
+    "usage_zh": "适合极客在 Linux 桌面把代理当主界面，体验代理原生系统。",
+    "inspiration_zh": "做面向开发者的一体化 AI 工作站发行版。"
+  },
+  "iina/iina": {
+    "usage_zh": "适合 Mac 用户播放各格式视频，现代界面 mpv 内核功能全。",
+    "inspiration_zh": "做课程倍速笔记联动的学习播放器。"
+  },
+  "immich-app/immich": {
+    "usage_zh": "适合想迁出谷歌相册的人自托管相册，备份人脸识别全有。",
+    "inspiration_zh": "做家庭相册托管加老照片修复增值。"
+  },
+  "imputnet/cobalt": {
+    "usage_zh": "适合从社媒保存视频音频的人粘贴链接即取，无广告无追踪。",
+    "inspiration_zh": "做剪辑师的素材快速收藏浏览器插件。"
+  },
+  "janestreet/agent_skills": {
+    "usage_zh": "适合代理工具用户引入 Jane Street 专业技能包。",
+    "inspiration_zh": "模仿其写法沉淀一套自己团队的内部技能库。"
+  },
+  "jiwoochris/artex-global": {
+    "usage_zh": "适合国际化安全团队用多语言 AI 渗透框架做授权测试检测。",
+    "inspiration_zh": "做出海企业的多语言安全评估服务。"
+  },
+  "jlevy/the-art-of-command-line": {
+    "usage_zh": "适合终端新手一页速成命令行核心技巧，随手备查。",
+    "inspiration_zh": "做交互式命令行闯关练习网站或小册。"
+  },
+  "jwasham/coding-interview-university": {
+    "usage_zh": "适合备战大厂面试的人照清单逐项补计算机基础，自学成工程师。",
+    "inspiration_zh": "做中文打卡社区或付费面试陪跑服务。"
+  },
+  "kai415-debug/ffmpeg-video-audio-converter": {
+    "usage_zh": "适合不想敲命令行的 Windows 用户批量转换视频音频格式。",
+    "inspiration_zh": "做面向摄影工作室的定制转码工具。"
+  },
+  "krahets/hello-algo": {
+    "usage_zh": "适合刷算法的学生看动画图解数据结构，一键运行多语言代码。",
+    "inspiration_zh": "做配套练习和可视化教具的商业版。"
+  },
+  "l0ng-ai/openidea": {
+    "usage_zh": "适合 JetBrains 用户想要更快的 IDE，键位无缝迁移。",
+    "inspiration_zh": "做针对单一语言的轻量定制发行版。"
+  },
+  "libracoder/kiri": {
+    "usage_zh": "适合本地开发者跨平台跑轻量容器，还能免费内网穿透替代 Docker。",
+    "inspiration_zh": "给小团队搭一套零成本的本地开发加对外演示环境。"
+  },
+  "linjiejim/ohmwork": {
+    "usage_zh": "适合电子入门者动手拨仿真元件学电路，比课本直观得多。",
+    "inspiration_zh": "做中学物理电路课的互动教具课件。"
+  },
+  "louislam/uptime-kuma": {
+    "usage_zh": "适合站长运维自托管监控网站接口存活，掉线即推送通知。",
+    "inspiration_zh": "帮小商家做店铺和 API 的监控托管服务。"
+  },
+  "man15h/tellyscope": {
+    "usage_zh": "适合不想开电脑折腾电视的人用手机精简安装应用传文件免 root。",
+    "inspiration_zh": "做家庭电视管家 App 收增值功能费。"
+  },
+  "marclou/mailcheap": {
+    "usage_zh": "适合 Newsletter 创作者按实发邮件计费省钱，可自托管发报。",
+    "inspiration_zh": "帮本地商家做会员邮件营销代运营。"
+  },
+  "mdiri-ai/SoduWork": {
+    "usage_zh": "适合团队自托管统一调度多个编码代理和成员协作的引擎。",
+    "inspiration_zh": "做代理项目管理 SaaS 或团队审计工具。"
+  },
+  "microsoft/ML-For-Beginners": {
+    "usage_zh": "适合想入门机器学习的学生跟 26 课 52 测验边学边练。",
+    "inspiration_zh": "做数据分析转 AI 岗的培训课程内容。"
+  },
+  "microsoft/TokenEconomizer": {
+    "usage_zh": "适合重度用 AI 编码的团队自动控制 token 开销，按经验管成本。",
+    "inspiration_zh": "给中小团队做 AI 用量账单优化咨询。"
+  },
+  "microsoft/Web-Dev-For-Beginners": {
+    "usage_zh": "适合零基础转行 Web 开发的人跟微软 12 周课程系统练手。",
+    "inspiration_zh": "做中文本地化的陪学社群或答疑服务。"
+  },
+  "microsoft/markitdown": {
+    "usage_zh": "适合把文档表格批量转 Markdown，供知识库和 AI 用。",
+    "inspiration_zh": "做企业文档转 RAG 知识库的自动化流水线。"
+  },
+  "mifi/lossless-cut": {
+    "usage_zh": "适合快速剪切视频不想重编码的人秒级裁剪合并，画质无损。",
+    "inspiration_zh": "做行车记录仪监控的自动切片归档。"
+  },
+  "miuuyy/Octopus-SI-OS": {
+    "usage_zh": "适合研究代理架构的开发者参考 OS 原理构建自我进化系统。",
+    "inspiration_zh": "按其思路做个人代理的常驻调度中枢。"
+  },
+  "modelflare-ai/AnyModelBot": {
+    "usage_zh": "适合想在微信飞书里养 AI 机器人的人，多模型切换还能干活。",
+    "inspiration_zh": "做面向小微商家的微信 AI 员工订阅。"
+  },
+  "molly554/whiteboard-ai-tutor": {
+    "usage_zh": "适合做 AI 教育产品的人参考白板动画讲课方案，有对比数据。",
+    "inspiration_zh": "做知识点讲解短视频的自动生产线。"
+  },
+  "morluto/awesome-reverse-engineering": {
+    "usage_zh": "适合逆向入门者按二进制 App 固件协议找工具和学习路线。",
+    "inspiration_zh": "做逆向教学课程或自动化分析工具。"
+  },
+  "morluto/rea": {
+    "usage_zh": "适合安全研究员用代理逆向分析应用到二进制，做协议与漏洞研究。",
+    "inspiration_zh": "给 App 做授权范围内的兼容分析与逆向报告服务。"
+  },
+  "mw00/project-maya": {
+    "usage_zh": "适合有显卡的人本地跑 GLM DeepSeek，8GB 显存起步。",
+    "inspiration_zh": "做家庭算力共享或小规模推理出租。"
+  },
+  "n8n-io/n8n": {
+    "usage_zh": "适合运营数据人员自托管搭自动化流程，四百多集成还带 AI。",
+    "inspiration_zh": "帮小店搭客服订单自动化收实施费。"
+  },
+  "net-merge/net-merge": {
+    "usage_zh": "适合网络不稳的人聚合 Wi-Fi 有线流量，下载推流更稳更快。",
+    "inspiration_zh": "做户外直播多链路聚合的方案或硬件。"
+  },
+  "nichochar/ari": {
+    "usage_zh": "适合喜欢手写笔记的学习者，配合 AI 出题讲解学习更扎实。",
+    "inspiration_zh": "做手写识别配 AI 讲解的智能学习本。"
+  },
+  "nilbuild/developer-roadmap": {
+    "usage_zh": "适合转行和新手开发者按路线图规划技能树，查各方向学什么。",
+    "inspiration_zh": "基于它做带打卡答疑的付费学习社群运营。"
+  },
+  "nocta1554/windows-video-downloader-gui": {
+    "usage_zh": "适合不想用命令行的 Windows 用户图形界面下载千站视频。",
+    "inspiration_zh": "做聚合下载站桌面版或下载教程号。"
+  },
+  "nodejs/node": {
+    "usage_zh": "适合 JS 后端和工具链开发者，做 Web 服务 CLI 和构建脚本。",
+    "inspiration_zh": "基于它做实时协作或边缘函数产品。"
+  },
+  "obra/superpowers": {
+    "usage_zh": "适合 Claude Code 用户装技能框架，把开发流程标准化复用。",
+    "inspiration_zh": "沉淀行业专属技能包出售或开源引流。"
+  },
+  "ohmyzsh/ohmyzsh": {
+    "usage_zh": "适合 Mac 和 Linux 开发者管理 zsh 配置，插件开箱即用。",
+    "inspiration_zh": "整理中文效率插件配置包做开发者内容。"
+  },
+  "oinkvm/oink": {
+    "usage_zh": "适合双机办公的人跨 Mac 和 PC 共享键鼠、剪贴板和拖拽文件。",
+    "inspiration_zh": "做模拟器手游与 PC 联动的键鼠共享方案。"
+  },
+  "ollama/ollama": {
+    "usage_zh": "适合想本地跑 GLM DeepSeek 等模型的人，一行命令起服务。",
+    "inspiration_zh": "做开发者本地模型体验站或教程引流。"
+  },
+  "onehumanbeing/esp32-iphone-agent": {
+    "usage_zh": "适合手机自动化研究者用 ESP32 让模型操控真机免越狱。",
+    "inspiration_zh": "做手机端回归测试的硬件自动化服务。"
+  },
+  "open-webui/open-webui": {
+    "usage_zh": "适合给本地模型配多用户聊天界面的家庭小团队，支持各家 API。",
+    "inspiration_zh": "做垂直行业内部问答门户交付方案。"
+  },
+  "openclaw/openclaw": {
+    "usage_zh": "适合想让 AI 跨系统真正执行任务的个人，当全平台数字助理用。",
+    "inspiration_zh": "接入自己的日程文件做全自动私人管家。"
+  },
+  "openqodex/openqodex": {
+    "usage_zh": "适合用编码代理的团队推送前让独立审稿人检查 AI 的每处改动。",
+    "inspiration_zh": "做代理产出代码的合规与质量审计。"
+  },
+  "opensetlabs/openset-llm": {
+    "usage_zh": "适合没独显的老电脑跑本地大模型，8GB 内存即可起兼容服务。",
+    "inspiration_zh": "做车载工地等离线场景的问答终端。"
+  },
+  "patch-gg/pixelfx": {
+    "usage_zh": "适合独立游戏开发者给作品加像素特效，也能用 AI 定制新效果。",
+    "inspiration_zh": "把特效做成素材包出售或接游戏美术外包。"
+  },
+  "pathwaycom/pathway": {
+    "usage_zh": "适合需要实时数据管道的工程师做流处理、实时分析和 RAG。",
+    "inspiration_zh": "做舆情实时监测和报警看板的服务。"
+  },
+  "peak85-sketch/stardew-valley-mod-manager": {
+    "usage_zh": "适合星露谷玩家一键管理 SMAPI 模组的安装更新与配置切换。",
+    "inspiration_zh": "扩成通用独立游戏模组管理器接打赏。"
+  },
+  "practical-tutorials/project-based-learning": {
+    "usage_zh": "适合想边做项目边学编程的人按语言找实战教程练手。",
+    "inspiration_zh": "做项目制付费训练营或实战系列课。"
+  },
+  "public-apis/public-apis": {
+    "usage_zh": "适合开发者找天气翻译等免费 API 搭原型和自动化脚本。",
+    "inspiration_zh": "挑几个免费 API 组合做小工具网站赚流量。"
+  },
+  "remotion-dev/remotion": {
+    "usage_zh": "适合前端开发者用 React 写视频，做数据驱动片头和批量模板。",
+    "inspiration_zh": "做体育战报和财报视频的自动生成。"
+  },
+  "rtk-ai/rtk": {
+    "usage_zh": "适合 AI 编码工具用户挂代理层，常见命令省六九成 token。",
+    "inspiration_zh": "给重度代理用户做用量审计和省钱方案。"
+  },
+  "rustdesk/rustdesk": {
+    "usage_zh": "适合想自托管远程桌面的团队替代 TeamViewer，支持内网机器。",
+    "inspiration_zh": "做中小 IT 服务商的远程运维平台。"
+  },
+  "ruvnet/RuView": {
+    "usage_zh": "适合智能家居玩家用 WiFi 信号做无摄像头的人员感知监测。",
+    "inspiration_zh": "做老人居家看护的无摄像头监测方案。"
+  },
+  "shaongitbd/doory": {
+    "usage_zh": "适合预算有限的小团队自媒体自托管做图海报，替代 Canva。",
+    "inspiration_zh": "做电商详情页和社媒封面的模板生意。"
+  },
+  "sherlock-project/sherlock": {
+    "usage_zh": "适合调查和安全人员按用户名在数百社交平台排查同名账号。",
+    "inspiration_zh": "做品牌用户名占用的监控扫描工具。"
+  },
+  "shinyobjectz/raea": {
+    "usage_zh": "适合让 AI 用 React 写视频动效和 3D，本地 GPU 渲染。",
+    "inspiration_zh": "做电商短视频批量生产的渲染管线。"
+  },
+  "shirudo-dev/shirudo": {
+    "usage_zh": "适合云原生团队用 eBPF 做内核级安全监控和运行时防护。",
+    "inspiration_zh": "做容器和云主机的托管安全检测服务。"
+  },
+  "simplexai-labs/PolyStrata": {
+    "usage_zh": "适合 Windows 用户一键在自己电脑跑 GLM 等大模型。",
+    "inspiration_zh": "做面向小工作室的私有 AI 工作站方案。"
+  },
+  "sindresorhus/awesome": {
+    "usage_zh": "适合所有开发者和创作者按主题速查各领域精选资源清单。",
+    "inspiration_zh": "选个细分领域整理自己的清单，做号引流或变现。"
+  },
+  "sitor-ai/frametell": {
+    "usage_zh": "适合知识博主把素材变成讲解视频，本地可选任意模型导演。",
+    "inspiration_zh": "做课程和口播视频的批量生成服务。"
+  },
+  "stablyai/orca": {
+    "usage_zh": "适合有编码订阅的人同时跑一群机器人，桌面手机远程都能管。",
+    "inspiration_zh": "做多账号多任务的代理托管面板服务。"
+  },
+  "storytold/craft-anything": {
+    "usage_zh": "适合想搞懂软件原理的开发者，拆解常见软件并动手做自己的版本。",
+    "inspiration_zh": "挑一个常用软件照着做个简化版，练手或攒作品集。"
+  },
+  "storytold/filmcraft": {
+    "usage_zh": "适合追求性能的开源剪辑用户和想研究编辑器实现的 Rust 粉。",
+    "inspiration_zh": "做录屏教学等垂直场景的一键剪辑。"
+  },
+  "swisskyrepo/PayloadsAllTheThings": {
+    "usage_zh": "适合渗透测试和 CTF 选手查各类注入绕过载荷的备忘手册。",
+    "inspiration_zh": "做授权测试的自动化载荷注入工具。"
+  },
+  "team-spotube/spotube": {
+    "usage_zh": "适合想听歌省流量的用户用开源客户端聚合多平台音乐。",
+    "inspiration_zh": "做独立音乐人自主发行的分发工具。"
+  },
+  "tensorflow/tensorflow": {
+    "usage_zh": "适合训练部署机器学习模型的工程师，端侧到集群全覆盖。",
+    "inspiration_zh": "接垂直领域轻量模型微调的定制活。"
+  },
+  "thtbee/nectarlink": {
+    "usage_zh": "适合重隐私的人让安卓手机和 PC 本地协同，端到端加密免账户。",
+    "inspiration_zh": "做内网离线环境的办公设备协同方案。"
+  },
+  "toeverything/AFFiNE": {
+    "usage_zh": "适合重隐私团队自托管知识库，白板文档表格一体替代 Notion。",
+    "inspiration_zh": "给小工作室做私有化部署和迁移服务。"
+  },
+  "trimstray/the-book-of-secret-knowledge": {
+    "usage_zh": "适合运维和安全工程师查命令备忘单、一行命令和实用工具清单。",
+    "inspiration_zh": "做带搜索和场景推荐的命令速查应用。"
+  },
+  "unclecode/crawl4ai": {
+    "usage_zh": "适合自托管 AI 爬虫给代理喂网页数据，官方云每月送免费额度。",
+    "inspiration_zh": "做竞品价格资讯自动监控的私人助理。"
+  },
+  "usememos/memos": {
+    "usage_zh": "适合要隐私轻笔记的人自托管，时间轴记录碎片想法和日常。",
+    "inspiration_zh": "做家庭共享灵感墙或每日复盘小工具。"
+  },
+  "usestrix/strix": {
+    "usage_zh": "适合开发者和安全团队用 AI 代理自动找自身漏洞给修复建议。",
+    "inspiration_zh": "做上线前自动安全扫描的 SaaS 服务。"
+  },
+  "vAPI-Network/vapi-network": {
+    "usage_zh": "适合给代理接按次付费 API，用 USDC 在 Base 上结算。",
+    "inspiration_zh": "做聚合多家按量 API 的网关赚差价。"
+  },
+  "valentderah/totk-pc-recomp": {
+    "usage_zh": "适合研究静态重编译的玩家在 PC 原生跑王国之泪。",
+    "inspiration_zh": "探索老游戏原生移植的重建工具链。"
+  },
+  "videojs/video.js": {
+    "usage_zh": "适合网站开发者嵌入自定义播放器，支持 HLS 广告皮肤定制。",
+    "inspiration_zh": "做在线教育防拖拽防盗录播放方案。"
+  },
+  "wangzan101/Mika": {
+    "usage_zh": "适合安卓用户让本机 AI 代操作应用网页，自动填表查单跑腿。",
+    "inspiration_zh": "做老人手机上的语音代办生活助手。"
+  },
+  "xevrion/hatchzip": {
+    "usage_zh": "适合常解大压缩包的人就地解压 ZIP 7z RAR，只需解压后空间。",
+    "inspiration_zh": "做网盘压缩包一键在线预览解压服务。"
+  },
+  "xiaoyang111222/cn-math-taxonomy": {
+    "usage_zh": "适合教育产品团队用中小学知识图谱做组卷和学习路径推荐。",
+    "inspiration_zh": "做按薄弱点自适应推题的练习应用。"
+  },
+  "ybblab/Jiumi": {
+    "usage_zh": "适合关心隐私的安卓用户查看各应用权限使用和网络活动免 root。",
+    "inspiration_zh": "做家长端孩子手机应用的管控功能。"
+  },
+  "yjid/kensaku": {
+    "usage_zh": "适合本地秒搜文档代码截图的人，OCR 加语义还能接代理。",
+    "inspiration_zh": "做设计素材库以图搜图的检索工具。"
+  },
+  "yt-dlp/yt-dlp": {
+    "usage_zh": "适合批量下载视频音频的人命令行搞定千站，字幕列表也能下。",
+    "inspiration_zh": "做播客课程离线归档的私人资料库。"
+  },
+  "zephyr4123/snug": {
+    "usage_zh": "适合用手机平板远程操控 Mac 的人，画面铺满带原生触控手势。",
+    "inspiration_zh": "做远程办公党配置优化教程或方案评测。"
+  },
+  "zgsfsec/Full-Chain-Sentinel-System": {
+    "usage_zh": "适合安全服务团队做 Web 和 App 渗透、打点应急的自动化辅助。",
+    "inspiration_zh": "做安全巡检报告自动化的交付产品。"
+  },
+  "zortos293/Lichii": {
+    "usage_zh": "适合硬核模拟器玩家尝鲜，体验 Switch 2 模拟的最前沿尝试。",
+    "inspiration_zh": "研究其实现思路，做主机模拟进展的评测内容。"
+  }
+}
