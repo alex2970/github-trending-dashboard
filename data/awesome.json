@@ -1,0 +1,5507 @@
+{
+  "fetched_at": "2026-11-29 13:06 CST",
+  "source": "https://raw.githubusercontent.com/sindresorhus/awesome/main/readme.md",
+  "count": 671,
+  "categories": [
+    {
+      "name": "Platforms",
+      "name_zh": "平台",
+      "count": 55
+    },
+    {
+      "name": "Programming Languages",
+      "name_zh": "编程语言",
+      "count": 77
+    },
+    {
+      "name": "Front-End Development",
+      "name_zh": "前端开发",
+      "count": 85
+    },
+    {
+      "name": "Back-End Development",
+      "name_zh": "后端开发",
+      "count": 32
+    },
+    {
+      "name": "Computer Science",
+      "name_zh": "计算机科学",
+      "count": 38
+    },
+    {
+      "name": "Big Data",
+      "name_zh": "大数据",
+      "count": 9
+    },
+    {
+      "name": "Theory",
+      "name_zh": "理论",
+      "count": 14
+    },
+    {
+      "name": "Books",
+      "name_zh": "书籍",
+      "count": 6
+    },
+    {
+      "name": "Editors",
+      "name_zh": "编辑器",
+      "count": 5
+    },
+    {
+      "name": "Gaming",
+      "name_zh": "游戏",
+      "count": 28
+    },
+    {
+      "name": "Development Environment",
+      "name_zh": "开发环境",
+      "count": 21
+    },
+    {
+      "name": "Entertainment",
+      "name_zh": "娱乐",
+      "count": 5
+    },
+    {
+      "name": "Databases",
+      "name_zh": "数据库",
+      "count": 17
+    },
+    {
+      "name": "Media",
+      "name_zh": "媒体",
+      "count": 14
+    },
+    {
+      "name": "Learn",
+      "name_zh": "学习",
+      "count": 15
+    },
+    {
+      "name": "Security",
+      "name_zh": "安全",
+      "count": 29
+    },
+    {
+      "name": "Content Management Systems",
+      "name_zh": "内容管理系统",
+      "count": 11
+    },
+    {
+      "name": "Hardware",
+      "name_zh": "硬件",
+      "count": 11
+    },
+    {
+      "name": "Business",
+      "name_zh": "商业",
+      "count": 12
+    },
+    {
+      "name": "Work",
+      "name_zh": "工作",
+      "count": 7
+    },
+    {
+      "name": "Networking",
+      "name_zh": "网络",
+      "count": 5
+    },
+    {
+      "name": "Decentralized Systems",
+      "name_zh": "去中心化系统",
+      "count": 17
+    },
+    {
+      "name": "Health and Social Science",
+      "name_zh": "健康与社会科学",
+      "count": 12
+    },
+    {
+      "name": "Events",
+      "name_zh": "活动",
+      "count": 3
+    },
+    {
+      "name": "Testing",
+      "name_zh": "测试",
+      "count": 11
+    },
+    {
+      "name": "Miscellaneous",
+      "name_zh": "杂项",
+      "count": 132
+    }
+  ],
+  "items": [
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "",
+      "name": "Node.js",
+      "url": "https://github.com/sindresorhus/awesome-nodejs#readme",
+      "description": "Async non-blocking event-driven JavaScript runtime built on Chrome's V8 JavaScript engine."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "",
+      "name": "Cross-Platform",
+      "url": "https://github.com/bcoe/awesome-cross-platform-nodejs#readme",
+      "description": "Writing cross-platform code on Node.js."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "",
+      "name": "Frontend Development",
+      "url": "https://github.com/dypsilon/frontend-dev-bookmarks#readme",
+      "description": ""
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "",
+      "name": "iOS",
+      "url": "https://github.com/vsouza/awesome-ios#readme",
+      "description": "Mobile operating system for Apple phones and tablets."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "",
+      "name": "Android",
+      "url": "https://github.com/JStumpp/awesome-android#readme",
+      "description": "Mobile operating system developed by Google."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "",
+      "name": "IoT & Hybrid Apps",
+      "url": "https://github.com/weblancaster/awesome-IoT-hybrid#readme",
+      "description": ""
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "",
+      "name": "Electron",
+      "url": "https://github.com/sindresorhus/awesome-electron#readme",
+      "description": "Cross-platform native desktop apps using JavaScript/HTML/CSS."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "",
+      "name": "Cordova",
+      "url": "https://github.com/busterc/awesome-cordova#readme",
+      "description": "JavaScript API for hybrid apps."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "",
+      "name": "React Native",
+      "url": "https://github.com/jondot/awesome-react-native#readme",
+      "description": "JavaScript framework for writing natively rendering mobile apps for iOS and Android."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "Linux",
+      "name": "Containers",
+      "url": "https://github.com/Friz-zy/awesome-linux-containers#readme",
+      "description": ""
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "Linux",
+      "name": "eBPF",
+      "url": "https://github.com/zoidbergwill/awesome-ebpf#readme",
+      "description": "Virtual machine that allows you to write more efficient and powerful tracing and monitoring for Linux systems."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "Linux",
+      "name": "Arch-based Projects",
+      "url": "https://github.com/PandaFoss/Awesome-Arch#readme",
+      "description": "Linux distributions and projects based on Arch Linux."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "Linux",
+      "name": "AppImage",
+      "url": "https://github.com/AppImageCommunity/awesome-appimage#readme",
+      "description": "Package apps in a single file that works on various mainstream Linux distributions."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "Linux",
+      "name": "Omarchy",
+      "url": "https://github.com/aorumbayev/awesome-omarchy#readme",
+      "description": "Opinionated Arch Linux and Hyprland desktop environment from the creator of Ruby on Rails."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "Screensavers",
+      "url": "https://github.com/agarrharr/awesome-macos-screensavers#readme",
+      "description": ""
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "Apps",
+      "url": "https://github.com/jaywcjlove/awesome-mac#readme",
+      "description": ""
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "Open Source Apps",
+      "url": "https://github.com/serhii-londar/open-source-mac-os-apps#readme",
+      "description": ""
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "watchOS",
+      "url": "https://github.com/yenchenlin/awesome-watchos#readme",
+      "description": "Operating system for the Apple Watch."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "JVM",
+      "url": "https://github.com/deephacks/awesome-jvm#readme",
+      "description": ""
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "Salesforce",
+      "url": "https://github.com/mailtoharshit/awesome-salesforce#readme",
+      "description": ""
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "Amazon Web Services",
+      "url": "https://github.com/donnemartin/awesome-aws#readme",
+      "description": ""
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "Windows",
+      "url": "https://github.com/0pandadev/awesome-windows#readme",
+      "description": "Consumer desktop operating system."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "PowerToys Run Plugins",
+      "url": "https://github.com/hlaueriksson/awesome-powertoys-run-plugins#readme",
+      "description": "Community plugins for the Windows quick launcher."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "IPFS",
+      "url": "https://github.com/ipfs/awesome-ipfs#readme",
+      "description": "P2P hypermedia protocol."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "Fuse",
+      "url": "https://github.com/fuse-compound/awesome-fuse#readme",
+      "description": "Mobile development tools."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "Heroku",
+      "url": "https://github.com/ianstormtaylor/awesome-heroku#readme",
+      "description": "Cloud platform as a service."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "Raspberry Pi",
+      "url": "https://github.com/thibmaek/awesome-raspberry-pi#readme",
+      "description": "Credit card-sized computer aimed at teaching kids programming, but capable of a lot more."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "WebExtensions",
+      "url": "https://github.com/fregante/Awesome-WebExtensions#readme",
+      "description": "Cross-browser extension system."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "Smart TV",
+      "url": "https://github.com/vitalets/awesome-smart-tv#readme",
+      "description": "Create apps for different TV platforms."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "GNOME",
+      "url": "https://github.com/Kazhnuz/awesome-gnome#readme",
+      "description": "Simple and distraction-free desktop environment for Linux."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "KDE",
+      "url": "https://github.com/francoism90/awesome-kde#readme",
+      "description": "A free software community dedicated to creating an open and user-friendly computing experience."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": ".NET",
+      "url": "https://github.com/quozd/awesome-dotnet#readme",
+      "description": ""
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "Core",
+      "url": "https://github.com/thangchung/awesome-dotnet-core#readme",
+      "description": ""
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "Roslyn",
+      "url": "https://github.com/ironcev/awesome-roslyn#readme",
+      "description": "Open-source compilers and code analysis APIs for C# and VB.NET languages."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "DigitalOcean",
+      "url": "https://github.com/jonleibowitz/awesome-digitalocean#readme",
+      "description": "Cloud computing platform designed for developers."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "Flutter",
+      "url": "https://github.com/Solido/awesome-flutter#readme",
+      "description": "Google's mobile SDK for building native iOS and Android apps from a single codebase written in Dart."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "Home Assistant",
+      "url": "https://github.com/frenck/awesome-home-assistant#readme",
+      "description": "Open source home automation that puts local control and privacy first."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "IBM Cloud",
+      "url": "https://github.com/victorshinya/awesome-ibmcloud#readme",
+      "description": "Cloud platform for developers and companies."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "Firebase",
+      "url": "https://github.com/jthegedus/awesome-firebase#readme",
+      "description": "App development platform built on Google Cloud."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "Adafruit IO",
+      "url": "https://github.com/adafruit/awesome-adafruitio#readme",
+      "description": "Visualize and store data from any device."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "Cloudflare",
+      "url": "https://github.com/irazasyed/awesome-cloudflare#readme",
+      "description": "CDN, DNS, DDoS protection, and security for your site."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "Actions on Google",
+      "url": "https://github.com/ravirupareliya/awesome-actions-on-google#readme",
+      "description": "Developer platform for Google Assistant."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "ESP",
+      "url": "https://github.com/agucova/awesome-esp#readme",
+      "description": "Low-cost microcontrollers with WiFi and broad IoT applications."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "Deno",
+      "url": "https://github.com/denolib/awesome-deno#readme",
+      "description": "A secure runtime for JavaScript and TypeScript that uses V8 and is built in Rust."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "DOS",
+      "url": "https://github.com/balintkissdev/awesome-dos#readme",
+      "description": "Operating system for x86-based personal computers that was popular during the 1980s and early 1990s."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "Nix",
+      "url": "https://github.com/nix-community/awesome-nix#readme",
+      "description": "Package manager for Linux and other Unix systems that makes package management reliable and reproducible."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "Integration",
+      "url": "https://github.com/stn1slv/awesome-integration#readme",
+      "description": "Linking together different IT systems (components) to functionally cooperate as a whole."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "Node-RED",
+      "url": "https://github.com/naimo84/awesome-nodered#readme",
+      "description": "A programming tool for wiring together hardware devices, APIs, and online services."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "Low Code",
+      "url": "https://github.com/zenitysec/awesome-low-code#readme",
+      "description": "Allowing business professionals to address their needs on their own with little to no coding skills."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "Capacitor",
+      "url": "https://github.com/riderx/awesome-capacitor#readme",
+      "description": "Cross-platform open source runtime for building Web Native apps."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "ArcGIS Developer",
+      "url": "https://github.com/Esri/awesome-arcgis-developer#readme",
+      "description": "Mapping and location analysis platform for developers."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "Bluetooth Low Energy",
+      "url": "https://github.com/dotintent/awesome-ble#readme",
+      "description": "Low-power wireless communication protocol ideal for IoT, wearables, and other battery-powered applications."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "Uno Platform",
+      "url": "https://github.com/MartinZikmund/awesome-uno-platform#readme",
+      "description": "Open-source .NET UI platform for building cross-platform apps."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "Firebase Genkit",
+      "url": "https://github.com/xavidop/awesome-firebase-genkit#readme",
+      "description": "An open-source framework for building AI-powered apps and features."
+    },
+    {
+      "category": "Platforms",
+      "category_zh": "平台",
+      "subcategory": "macOS - Operating system for Apple's Mac computers.",
+      "name": "Backstage",
+      "url": "https://github.com/shano/awesome-backstage#readme",
+      "description": "Open-source platform for building Internal Developer Portals that unify tools and workflows."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "JavaScript",
+      "url": "https://github.com/sorrycc/awesome-javascript#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Promises",
+      "url": "https://github.com/wbinnssmith/awesome-promises#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Standard Style",
+      "url": "https://github.com/standard/awesome-standard#readme",
+      "description": "Style guide and linter."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Must Watch Talks",
+      "url": "https://github.com/bolshchikov/js-must-watch#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Tips",
+      "url": "https://github.com/loverajoel/jstips#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Network Layer",
+      "url": "https://github.com/Kikobeats/awesome-network-js#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Micro npm Packages",
+      "url": "https://github.com/parro-it/awesome-micro-npm-packages#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Mad Science npm Packages",
+      "url": "https://github.com/feross/awesome-mad-science#readme",
+      "description": "Impossible sounding projects that exist."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Maintenance Modules",
+      "url": "https://github.com/maxogden/maintenance-modules#readme",
+      "description": "For npm packages."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "npm",
+      "url": "https://github.com/sindresorhus/awesome-npm#readme",
+      "description": "Package manager."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "AVA",
+      "url": "https://github.com/avajs/awesome-ava#readme",
+      "description": "Test runner."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "ESLint",
+      "url": "https://github.com/dustinspecker/awesome-eslint#readme",
+      "description": "Linter."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Functional Programming",
+      "url": "https://github.com/stoeffel/awesome-fp-js#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Observables",
+      "url": "https://github.com/sindresorhus/awesome-observables#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "npm scripts",
+      "url": "https://github.com/RyanZim/awesome-npm-scripts#readme",
+      "description": "Task runner."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "30 Seconds of Code",
+      "url": "https://github.com/30-seconds/30-seconds-of-code#readme",
+      "description": "Code snippets you can understand in 30 seconds."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Ponyfills",
+      "url": "https://github.com/Richienb/awesome-ponyfills#readme",
+      "description": "Like polyfills but without overriding native APIs."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Swift",
+      "url": "https://github.com/matteocrippa/awesome-swift#readme",
+      "description": "Apple's compiled programming language that is secure, modern, programmer-friendly, and fast."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Education",
+      "url": "https://github.com/hsavit1/Awesome-Swift-Education#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Playgrounds",
+      "url": "https://github.com/uraimo/Awesome-Swift-Playgrounds#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Python",
+      "url": "https://github.com/vinta/awesome-python#readme",
+      "description": "General-purpose programming language designed for readability."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Asyncio",
+      "url": "https://github.com/timofurrer/awesome-asyncio#readme",
+      "description": "Asynchronous I/O in Python 3."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Scientific Audio",
+      "url": "https://github.com/faroit/awesome-python-scientific-audio#readme",
+      "description": "Scientific research in audio/music."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "CircuitPython",
+      "url": "https://github.com/adafruit/awesome-circuitpython#readme",
+      "description": "A version of Python for microcontrollers."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Data Science",
+      "url": "https://github.com/krzjoa/awesome-python-data-science#readme",
+      "description": "Data analysis and machine learning."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Typing",
+      "url": "https://github.com/typeddjango/awesome-python-typing#readme",
+      "description": "Optional static typing for Python."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "MicroPython",
+      "url": "https://github.com/mcauser/awesome-micropython#readme",
+      "description": "A lean and efficient implementation of Python 3 for microcontrollers."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Rust",
+      "url": "https://github.com/rust-unofficial/awesome-rust#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Pest",
+      "url": "https://github.com/pest-parser/awesome-pest#readme",
+      "description": "Parser generator."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Haskell",
+      "url": "https://github.com/krispo/awesome-haskell#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "PureScript",
+      "url": "https://github.com/passy/awesome-purescript#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Go",
+      "url": "https://github.com/avelino/awesome-go#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Scala",
+      "url": "https://github.com/lauris/awesome-scala#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Scala Native",
+      "url": "https://github.com/tindzk/awesome-scala-native#readme",
+      "description": "Optimizing ahead-of-time compiler for Scala based on LLVM."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Ruby",
+      "url": "https://github.com/markets/awesome-ruby#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Clojure",
+      "url": "https://github.com/razum2um/awesome-clojure#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "ClojureScript",
+      "url": "https://github.com/hantuzun/awesome-clojurescript#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Elixir",
+      "url": "https://github.com/h4cc/awesome-elixir#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Elm",
+      "url": "https://github.com/sporto/awesome-elm#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Erlang",
+      "url": "https://github.com/drobakowski/awesome-erlang#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Julia",
+      "url": "https://github.com/svaksha/Julia.jl#readme",
+      "description": "High-level dynamic programming language designed to address the needs of high-performance numerical analysis and computational science."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Lua",
+      "url": "https://github.com/LewisJEllis/awesome-lua#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "C/C++",
+      "url": "https://github.com/fffaraz/awesome-cpp#readme",
+      "description": "General-purpose language with a bias toward system programming and embedded, resource-constrained software."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "R",
+      "url": "https://github.com/qinwf/awesome-R#readme",
+      "description": "Functional programming language and environment for statistical computing and graphics."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Learning",
+      "url": "https://github.com/iamericfletcher/awesome-r-learning-resources#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "D",
+      "url": "https://github.com/dlang-community/awesome-d#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Common Lisp",
+      "url": "https://github.com/CodyReichert/awesome-cl#readme",
+      "description": "Powerful dynamic multiparadigm language that facilitates iterative and interactive development."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Learning",
+      "url": "https://github.com/GustavBertram/awesome-common-lisp-learning#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Perl",
+      "url": "https://github.com/hachiojipm/awesome-perl#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Groovy",
+      "url": "https://github.com/kdabir/awesome-groovy#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Dart",
+      "url": "https://github.com/yissachar/awesome-dart#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Java",
+      "url": "https://github.com/akullpp/awesome-java#readme",
+      "description": "Popular secure object-oriented language designed for flexibility to \"write once, run anywhere\"."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "RxJava",
+      "url": "https://github.com/eleventigers/awesome-rxjava#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "J2ME",
+      "url": "https://github.com/hstsethi/awesome-j2me#readme",
+      "description": "Java specification designed for old keypad phones and PDAs.."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Kotlin",
+      "url": "https://github.com/KotlinBy/awesome-kotlin#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "OCaml",
+      "url": "https://github.com/ocaml-community/awesome-ocaml#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "ColdFusion",
+      "url": "https://github.com/seancoyne/awesome-coldfusion#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Fortran",
+      "url": "https://github.com/rabbiabram/awesome-fortran#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "PHP",
+      "url": "https://github.com/ziadoz/awesome-php#readme",
+      "description": "Server-side scripting language."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Composer",
+      "url": "https://github.com/jakoch/awesome-composer#readme",
+      "description": "Package manager."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Pascal",
+      "url": "https://github.com/Fr0sT-Brutal/awesome-pascal#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "AutoHotkey",
+      "url": "https://github.com/ahkscript/awesome-AutoHotkey#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "AutoIt",
+      "url": "https://github.com/J2TeaM/awesome-AutoIt#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Crystal",
+      "url": "https://github.com/veelenga/awesome-crystal#readme",
+      "description": ""
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "CMake",
+      "url": "https://github.com/onqtam/awesome-cmake#readme",
+      "description": "Build, test, and package software."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "ActionScript 3",
+      "url": "https://github.com/robinrodricks/awesome-actionscript3#readme",
+      "description": "Object-oriented language targeting Adobe AIR."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Idris",
+      "url": "https://github.com/joaomilho/awesome-idris#readme",
+      "description": "General purpose pure functional programming language with dependent types influenced by Haskell and ML."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Ada/SPARK",
+      "url": "https://github.com/ohenley/awesome-ada#readme",
+      "description": "Modern programming language designed for large, long-lived apps where reliability and efficiency are essential."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Q#",
+      "url": "https://github.com/ebraminio/awesome-qsharp#readme",
+      "description": "Domain-specific programming language used for expressing quantum algorithms."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Imba",
+      "url": "https://github.com/koolamusic/awesome-imba#readme",
+      "description": "Programming language inspired by Ruby and Python and compiles to performant JavaScript."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Vala",
+      "url": "https://github.com/desiderantes/awesome-vala#readme",
+      "description": "Programming language designed to take full advantage of the GLib and GNOME ecosystems, while preserving the speed of C code."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Coq",
+      "url": "https://github.com/coq-community/awesome-coq#readme",
+      "description": "Formal language and environment for programming and specification which facilitates interactive development of machine-checked proofs."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "V",
+      "url": "https://github.com/vlang/awesome-v#readme",
+      "description": "Simple, fast, safe, compiled language for developing maintainable software."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Move",
+      "url": "https://github.com/MystenLabs/awesome-move#readme",
+      "description": "Domain-specific programming language for writing safe smart contracts."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "Esolangs",
+      "url": "https://github.com/angrykoala/awesome-esolangs#readme",
+      "description": "Programming languages designed for experimentation or as jokes rather than actual use."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "VBA",
+      "url": "https://github.com/sancarn/awesome-vba#readme",
+      "description": "An event-driven version of Visual Basic 6.0 built into most Microsoft Office apps for automation and scripting."
+    },
+    {
+      "category": "Programming Languages",
+      "category_zh": "编程语言",
+      "subcategory": "",
+      "name": "F#",
+      "url": "https://github.com/fsprojects/awesome-fsharp#readme",
+      "description": "A .NET-based language with focus on functional programming."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "ES6 Tools",
+      "url": "https://github.com/addyosmani/es6-tools#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Web Performance Optimization",
+      "url": "https://github.com/davidsonfellipe/awesome-wpo#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Web Tools",
+      "url": "https://github.com/lvwzhen/tools#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "CSS",
+      "url": "https://github.com/awesome-css-group/awesome-css#readme",
+      "description": "Style sheet language that specifies how HTML elements are displayed on screen."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Critical-Path Tools",
+      "url": "https://github.com/addyosmani/critical-path-css-tools#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Scalability",
+      "url": "https://github.com/davidtheclark/scalable-css-reading-list#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Must-Watch Talks",
+      "url": "https://github.com/AllThingsSmitty/must-watch-css#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Protips",
+      "url": "https://github.com/AllThingsSmitty/css-protips#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Frameworks",
+      "url": "https://github.com/troxler/awesome-css-frameworks#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "React",
+      "url": "https://github.com/enaqx/awesome-react#readme",
+      "description": "JavaScript library for building user interfaces."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Relay",
+      "url": "https://github.com/expede/awesome-relay#readme",
+      "description": "Framework for building data-driven React apps."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "React Hooks",
+      "url": "https://github.com/glauberfc/awesome-react-hooks#readme",
+      "description": "Lets you use state and other React features without writing a class."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Web Components",
+      "url": "https://github.com/web-padawan/awesome-web-components#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Polymer",
+      "url": "https://github.com/Granze/awesome-polymer#readme",
+      "description": "JavaScript library to develop Web Components."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Angular",
+      "url": "https://github.com/PatrickJS/awesome-angular#readme",
+      "description": "App framework."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Backbone",
+      "url": "https://github.com/sadcitizen/awesome-backbone#readme",
+      "description": "App framework."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "HTML5",
+      "url": "https://github.com/diegocard/awesome-html5#readme",
+      "description": "Markup language used for websites & web apps."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "SVG",
+      "url": "https://github.com/willianjusten/awesome-svg#readme",
+      "description": "XML-based vector image format."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Canvas",
+      "url": "https://github.com/raphamorim/awesome-canvas#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "KnockoutJS",
+      "url": "https://github.com/dnbard/awesome-knockout#readme",
+      "description": "JavaScript library."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Dojo Toolkit",
+      "url": "https://github.com/petk/awesome-dojo#readme",
+      "description": "JavaScript toolkit."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Inspiration",
+      "url": "https://github.com/NoahBuscher/Inspire#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Ember",
+      "url": "https://github.com/ember-community-russia/awesome-ember#readme",
+      "description": "App framework."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Android UI",
+      "url": "https://github.com/wasabeef/awesome-android-ui#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "iOS UI",
+      "url": "https://github.com/cjwirth/awesome-ios-ui#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Meteor",
+      "url": "https://github.com/Urigo/awesome-meteor#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "BEM",
+      "url": "https://github.com/sturobson/BEM-resources#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Flexbox",
+      "url": "https://github.com/afonsopacifer/awesome-flexbox#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Web Typography",
+      "url": "https://github.com/deanhume/typography#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Web Accessibility",
+      "url": "https://github.com/brunopulis/awesome-a11y#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Material Design",
+      "url": "https://github.com/sachin1092/awesome-material#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "D3",
+      "url": "https://github.com/wbkd/awesome-d3#readme",
+      "description": "Library for producing dynamic, interactive data visualizations."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Emails",
+      "url": "https://github.com/jonathandion/awesome-emails#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "jQuery",
+      "url": "https://github.com/petk/awesome-jquery#readme",
+      "description": "Easy to use JavaScript library for DOM manipulation."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Tips",
+      "url": "https://github.com/AllThingsSmitty/jquery-tips-everyone-should-know#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Web Audio",
+      "url": "https://github.com/notthetup/awesome-webaudio#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Offline-First",
+      "url": "https://github.com/pazguille/offline-first#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Static Website Services",
+      "url": "https://github.com/agarrharr/awesome-static-website-services#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Cycle.js",
+      "url": "https://github.com/cyclejs-community/awesome-cyclejs#readme",
+      "description": "Functional and reactive JavaScript framework."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Text Editing",
+      "url": "https://github.com/dok/awesome-text-editing#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Motion UI Design",
+      "url": "https://github.com/fliptheweb/motion-ui-design#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Vue.js",
+      "url": "https://github.com/vuejs/awesome-vue#readme",
+      "description": "App framework."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Marionette.js",
+      "url": "https://github.com/sadcitizen/awesome-marionette#readme",
+      "description": "App framework."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Aurelia",
+      "url": "https://github.com/aurelia-contrib/awesome-aurelia#readme",
+      "description": "App framework."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Charting",
+      "url": "https://github.com/zingchart/awesome-charting#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Ionic Framework",
+      "url": "https://github.com/candelibas/awesome-ionic#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Chrome DevTools",
+      "url": "https://github.com/ChromeDevTools/awesome-chrome-devtools#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "PostCSS",
+      "url": "https://github.com/jdrgomes/awesome-postcss#readme",
+      "description": "CSS tool."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Draft.js",
+      "url": "https://github.com/nikgraf/awesome-draft-js#readme",
+      "description": "Rich text editor framework for React."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Service Workers",
+      "url": "https://github.com/TalAter/awesome-service-workers#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Progressive Web Apps",
+      "url": "https://github.com/TalAter/awesome-progressive-web-apps#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "choo",
+      "url": "https://github.com/choojs/awesome-choo#readme",
+      "description": "App framework."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Redux",
+      "url": "https://github.com/brillout/awesome-redux#readme",
+      "description": "State container for JavaScript apps."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Browserify",
+      "url": "https://github.com/browserify/awesome-browserify#readme",
+      "description": "Module bundler."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Sass",
+      "url": "https://github.com/Famolus/awesome-sass#readme",
+      "description": "CSS preprocessor."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Ant Design",
+      "url": "https://github.com/websemantics/awesome-ant-design#readme",
+      "description": "Enterprise-class UI design language."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Less",
+      "url": "https://github.com/LucasBassetti/awesome-less#readme",
+      "description": "CSS preprocessor."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "WebGL",
+      "url": "https://github.com/sjfricke/awesome-webgl#readme",
+      "description": "JavaScript API for rendering 3D graphics."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Preact",
+      "url": "https://github.com/preactjs/awesome-preact#readme",
+      "description": "App framework."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Progressive Enhancement",
+      "url": "https://github.com/jbmoelker/progressive-enhancement-resources#readme",
+      "description": ""
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Next.js",
+      "url": "https://github.com/unicodeveloper/awesome-nextjs#readme",
+      "description": "Framework for server-rendered React apps."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "lit",
+      "url": "https://github.com/web-padawan/awesome-lit#readme",
+      "description": "Library for building web components with a declarative template system."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "JAMstack",
+      "url": "https://github.com/automata/awesome-jamstack#readme",
+      "description": "Modern web development architecture based on client-side JavaScript, reusable APIs, and prebuilt markup."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "WordPress-Gatsby",
+      "url": "https://github.com/henrikwirth/awesome-wordpress-gatsby#readme",
+      "description": "Web development technology stack with WordPress as a back end and Gatsby as a front end."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Mobile Web Development",
+      "url": "https://github.com/myshov/awesome-mobile-web-development#readme",
+      "description": "Creating a great mobile web experience."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Storybook",
+      "url": "https://github.com/lauthieb/awesome-storybook#readme",
+      "description": "Development environment for UI components."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Blazor",
+      "url": "https://github.com/AdrienTorris/awesome-blazor#readme",
+      "description": ".NET web framework using C#/Razor and HTML that runs in the browser with WebAssembly."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "PageSpeed Metrics",
+      "url": "https://github.com/csabapalfi/awesome-pagespeed-metrics#readme",
+      "description": "Metrics to help understand page speed and user experience."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Tailwind CSS",
+      "url": "https://github.com/aniftyco/awesome-tailwindcss#readme",
+      "description": "Utility-first CSS framework for rapid UI development."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Seed",
+      "url": "https://github.com/seed-rs/awesome-seed-rs#readme",
+      "description": "Rust framework for creating web apps running in WebAssembly."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Web Performance Budget",
+      "url": "https://github.com/pajaydev/awesome-web-performance-budget#readme",
+      "description": "Techniques to ensure certain performance metrics for a website."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Web Animation",
+      "url": "https://github.com/sergey-pimenov/awesome-web-animation#readme",
+      "description": "Animations in the browser with JavaScript, CSS, SVG, etc."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Yew",
+      "url": "https://github.com/jetli/awesome-yew#readme",
+      "description": "Rust framework inspired by Elm and React for creating multi-threaded frontend web apps with WebAssembly."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Material-UI",
+      "url": "https://github.com/nadunindunil/awesome-material-ui#readme",
+      "description": "Material Design React components for faster and easier web development."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Building Blocks for Web Apps",
+      "url": "https://github.com/componently-com/awesome-building-blocks-for-web-apps#readme",
+      "description": "Standalone features to be integrated into web apps."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Svelte",
+      "url": "https://github.com/TheComputerM/awesome-svelte#readme",
+      "description": "App framework."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Design systems",
+      "url": "https://github.com/klaufel/awesome-design-systems#readme",
+      "description": "Collection of reusable components, guided by rules that ensure consistency and speed."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Inertia.js",
+      "url": "https://github.com/innocenzi/awesome-inertiajs#readme",
+      "description": "Make single-page apps without building an API."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "MDBootstrap",
+      "url": "https://github.com/mdbootstrap/awesome-mdbootstrap#readme",
+      "description": "Templates, layouts, components, and widgets to rapidly build websites."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Master CSS",
+      "url": "https://github.com/master-co/awesome-master-css#readme",
+      "description": "A virtual CSS language with enhanced syntax."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Hydrogen",
+      "url": "https://github.com/shopify/awesome-hydrogen#readme",
+      "description": "Edge-first framework for building Shopify storefronts with React."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Tiny JS",
+      "url": "https://github.com/thoughtspile/awesome-tiny-js#readme",
+      "description": "Frontend libraries that fit into 2 kB with dependencies."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "Frontend GIS",
+      "url": "https://github.com/joewdavies/awesome-frontend-gis#readme",
+      "description": "Geographic Information Systems (GIS) for web browsers."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "WebGPU",
+      "url": "https://github.com/mikbry/awesome-webgpu#readme",
+      "description": "JavaScript API for rendering and compute on GPUs."
+    },
+    {
+      "category": "Front-End Development",
+      "category_zh": "前端开发",
+      "subcategory": "",
+      "name": "WebAssembly",
+      "url": "https://github.com/idematos/awesome-webassembly#readme",
+      "description": "A portable binary format for running code efficiently across platforms."
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "Flask",
+      "url": "https://github.com/mjhea0/awesome-flask#readme",
+      "description": "Python framework."
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "Docker",
+      "url": "https://github.com/veggiemonk/awesome-docker#readme",
+      "description": ""
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "Vagrant",
+      "url": "https://github.com/iJackUA/awesome-vagrant#readme",
+      "description": "Automation virtual machine environment."
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "Pyramid",
+      "url": "https://github.com/uralbash/awesome-pyramid#readme",
+      "description": "Python framework."
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "Play1 Framework",
+      "url": "https://github.com/PerfectCarl/awesome-play1#readme",
+      "description": ""
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "CakePHP",
+      "url": "https://github.com/friendsofcake/awesome-cakephp#readme",
+      "description": "PHP framework."
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "Symfony",
+      "url": "https://github.com/sitepoint-editors/awesome-symfony#readme",
+      "description": "PHP framework."
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "Education",
+      "url": "https://github.com/pehapkari/awesome-symfony-education#readme",
+      "description": ""
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "Laravel",
+      "url": "https://github.com/chiraggude/awesome-laravel#readme",
+      "description": "PHP framework."
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "Education",
+      "url": "https://github.com/fukuball/Awesome-Laravel-Education#readme",
+      "description": ""
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "Rails",
+      "url": "https://github.com/gramantin/awesome-rails#readme",
+      "description": "Web app framework for Ruby."
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "Gems",
+      "url": "https://github.com/hothero/awesome-rails-gem#readme",
+      "description": "Packages."
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "Phalcon",
+      "url": "https://github.com/phalcon/awesome-phalcon#readme",
+      "description": "PHP framework."
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "Useful `.htaccess` Snippets",
+      "url": "https://github.com/phanan/htaccess#readme",
+      "description": ""
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "nginx",
+      "url": "https://github.com/fcambus/nginx-resources#readme",
+      "description": "Web server."
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "Dropwizard",
+      "url": "https://github.com/stve/awesome-dropwizard#readme",
+      "description": "Java framework."
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "Kubernetes",
+      "url": "https://github.com/ramitsurana/awesome-kubernetes#readme",
+      "description": "Open-source platform that automates Linux container operations."
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "Lumen",
+      "url": "https://github.com/unicodeveloper/awesome-lumen#readme",
+      "description": "PHP micro-framework."
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "Serverless Framework",
+      "url": "https://github.com/pmuens/awesome-serverless#readme",
+      "description": "Serverless computing and serverless architectures."
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "Apache Wicket",
+      "url": "https://github.com/PhantomYdn/awesome-wicket#readme",
+      "description": "Java web app framework."
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "Vert.x",
+      "url": "https://github.com/vert-x3/vertx-awesome#readme",
+      "description": "Toolkit for building reactive apps on the JVM."
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "Terraform",
+      "url": "https://github.com/shuaibiyy/awesome-terraform#readme",
+      "description": "Tool for building, changing, and versioning infrastructure."
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "Vapor",
+      "url": "https://github.com/vapor-community/awesome-vapor#readme",
+      "description": "Server-side development in Swift."
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "Dash",
+      "url": "https://github.com/ucg8j/awesome-dash#readme",
+      "description": "Python web app framework."
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "FastAPI",
+      "url": "https://github.com/mjhea0/awesome-fastapi#readme",
+      "description": "Python web app framework."
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "CDK",
+      "url": "https://github.com/kolomied/awesome-cdk#readme",
+      "description": "Open-source software development framework for defining cloud infrastructure in code."
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "IAM",
+      "url": "https://github.com/kdeldycke/awesome-iam#readme",
+      "description": "User accounts, authentication and authorization."
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "Slim",
+      "url": "https://github.com/nekofar/awesome-slim#readme",
+      "description": "PHP framework."
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "Fiber",
+      "url": "https://github.com/gofiber/awesome-fiber#readme",
+      "description": "Web framework built on top of Fasthttp, the fastest HTTP engine for Go."
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "Kustomize",
+      "url": "https://github.com/DevOpsHiveHQ/awesome-kustomize#readme",
+      "description": "Kubernetes native declarative configuration management tool."
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "OpenTofu",
+      "url": "https://github.com/virtualroot/awesome-opentofu#readme",
+      "description": "Open-source infrastructure as code tool."
+    },
+    {
+      "category": "Back-End Development",
+      "category_zh": "后端开发",
+      "subcategory": "",
+      "name": "Reflex",
+      "url": "https://github.com/reflex-dev/awesome-reflex#readme",
+      "description": "Python web framework for building both your frontend and backend with no JavaScript."
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "University Courses",
+      "url": "https://github.com/prakhar1989/awesome-courses#readme",
+      "description": ""
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "Data Science",
+      "url": "https://github.com/academic/awesome-datascience#readme",
+      "description": ""
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "Tutorials",
+      "url": "https://github.com/siboehm/awesome-learn-datascience#readme",
+      "description": ""
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "Machine Learning",
+      "url": "https://github.com/josephmisiti/awesome-machine-learning#readme",
+      "description": ""
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "Tutorials",
+      "url": "https://github.com/ujjwalkarn/Machine-Learning-Tutorials#readme",
+      "description": ""
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "ML with Ruby",
+      "url": "https://github.com/arbox/machine-learning-with-ruby#readme",
+      "description": "Learning, implementing, and applying Machine Learning using Ruby."
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "Core ML Models",
+      "url": "https://github.com/likedan/Awesome-CoreML-Models#readme",
+      "description": "Models for Apple's machine learning framework."
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "H2O",
+      "url": "https://github.com/h2oai/awesome-h2o#readme",
+      "description": "Open source distributed machine learning platform written in Java with APIs in R, Python, and Scala."
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "Software Engineering for Machine Learning",
+      "url": "https://github.com/SE-ML/awesome-seml#readme",
+      "description": "From experiment to production-level machine learning."
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "AI in Finance",
+      "url": "https://github.com/georgezouq/awesome-ai-in-finance#readme",
+      "description": "Solving problems in finance with machine learning."
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "JAX",
+      "url": "https://github.com/n2cholas/awesome-jax#readme",
+      "description": "Automatic differentiation and XLA compilation brought together for high-performance machine learning research."
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "XAI",
+      "url": "https://github.com/altamiracorp/awesome-xai#readme",
+      "description": "Providing insight, explanations, and interpretability to machine learning methods."
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "Speech and Natural Language Processing",
+      "url": "https://github.com/edobashira/speech-language-processing#readme",
+      "description": ""
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "Spanish",
+      "url": "https://github.com/dav009/awesome-spanish-nlp#readme",
+      "description": ""
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "NLP with Ruby",
+      "url": "https://github.com/arbox/nlp-with-ruby#readme",
+      "description": ""
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "Question Answering",
+      "url": "https://github.com/seriousran/awesome-qa#readme",
+      "description": "The science of asking and answering in natural language with a machine."
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "Natural Language Generation",
+      "url": "https://github.com/accelerated-text/awesome-nlg#readme",
+      "description": "Generation of text used in data-to-text, conversational agents, and narrative generation applications."
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "Linguistics",
+      "url": "https://github.com/theimpossibleastronaut/awesome-linguistics#readme",
+      "description": ""
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "Cryptography",
+      "url": "https://github.com/sobolevn/awesome-cryptography#readme",
+      "description": ""
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "Papers",
+      "url": "https://github.com/pFarb/awesome-crypto-papers#readme",
+      "description": "Theory basics for using cryptography by non-cryptographers."
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "Computer Vision",
+      "url": "https://github.com/jbhuang0604/awesome-computer-vision#readme",
+      "description": ""
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "Deep Learning",
+      "url": "https://github.com/ChristosChristofidis/awesome-deep-learning#readme",
+      "description": "Neural networks."
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "TensorFlow",
+      "url": "https://github.com/jtoy/awesome-tensorflow#readme",
+      "description": "Library for machine intelligence."
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "TensorFlow.js",
+      "url": "https://github.com/aaronhma/awesome-tensorflow-js#readme",
+      "description": "WebGL-accelerated machine learning JavaScript library for training and deploying models."
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "TensorFlow Lite",
+      "url": "https://github.com/margaretmz/awesome-tensorflow-lite#readme",
+      "description": "Framework that optimizes TensorFlow models for on-device machine learning."
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "Papers",
+      "url": "https://github.com/terryum/awesome-deep-learning-papers#readme",
+      "description": "The most cited deep learning papers."
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "Education",
+      "url": "https://github.com/guillaume-chevalier/awesome-deep-learning-resources#readme",
+      "description": ""
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "Deep Vision",
+      "url": "https://github.com/kjw0612/awesome-deep-vision#readme",
+      "description": ""
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "Open Source Society University",
+      "url": "https://github.com/ossu/computer-science#readme",
+      "description": ""
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "Functional Programming",
+      "url": "https://github.com/lucasviola/awesome-functional-programming#readme",
+      "description": ""
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "Empirical Software Engineering",
+      "url": "https://github.com/dspinellis/awesome-msr#readme",
+      "description": "Evidence-based research on software systems."
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "Static Analysis & Code Quality",
+      "url": "https://github.com/analysis-tools-dev/static-analysis#readme",
+      "description": ""
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "Information Retrieval",
+      "url": "https://github.com/harpribot/awesome-information-retrieval#readme",
+      "description": "Learn to develop your own search engine."
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "Quantum Computing",
+      "url": "https://github.com/desireevl/awesome-quantum-computing#readme",
+      "description": "Computing that utilizes quantum mechanics and qubits on quantum computers."
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "Theoretical Computer Science",
+      "url": "https://github.com/mostafatouny/awesome-theoretical-computer-science#readme",
+      "description": "The interplay of computer science and pure mathematics, distinguished by its emphasis on mathematical rigour and technique."
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "Conversational AI",
+      "url": "https://github.com/jyguyomarch/awesome-conversational-ai#readme",
+      "description": "Build awesome chatbots and digital assistants."
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "Generative AI",
+      "url": "https://github.com/steven2358/awesome-generative-ai#readme",
+      "description": "Automatically generates a wide range of unique content in text, image, and audio format."
+    },
+    {
+      "category": "Computer Science",
+      "category_zh": "计算机科学",
+      "subcategory": "",
+      "name": "Position-Based Quantum Cryptography",
+      "url": "https://github.com/Renaller/awesome-position-based-quantum-cryptography#readme",
+      "description": "Theory on quantum cryptography that utilizes special relativistic constraints to achieve quantum-security under certain conditions."
+    },
+    {
+      "category": "Big Data",
+      "category_zh": "大数据",
+      "subcategory": "",
+      "name": "Big Data",
+      "url": "https://github.com/0xnr/awesome-bigdata#readme",
+      "description": ""
+    },
+    {
+      "category": "Big Data",
+      "category_zh": "大数据",
+      "subcategory": "",
+      "name": "Public Datasets",
+      "url": "https://github.com/awesomedata/awesome-public-datasets#readme",
+      "description": ""
+    },
+    {
+      "category": "Big Data",
+      "category_zh": "大数据",
+      "subcategory": "",
+      "name": "Hadoop",
+      "url": "https://github.com/youngwookim/awesome-hadoop#readme",
+      "description": "Framework for distributed storage and processing of very large data sets."
+    },
+    {
+      "category": "Big Data",
+      "category_zh": "大数据",
+      "subcategory": "",
+      "name": "Data Engineering",
+      "url": "https://github.com/igorbarinov/awesome-data-engineering#readme",
+      "description": ""
+    },
+    {
+      "category": "Big Data",
+      "category_zh": "大数据",
+      "subcategory": "",
+      "name": "Streaming",
+      "url": "https://github.com/manuzhang/awesome-streaming#readme",
+      "description": ""
+    },
+    {
+      "category": "Big Data",
+      "category_zh": "大数据",
+      "subcategory": "",
+      "name": "Apache Spark",
+      "url": "https://github.com/awesome-spark/awesome-spark#readme",
+      "description": "Unified engine for large-scale data processing."
+    },
+    {
+      "category": "Big Data",
+      "category_zh": "大数据",
+      "subcategory": "",
+      "name": "Qlik",
+      "url": "https://github.com/ambster-public/awesome-qlik#readme",
+      "description": "Business intelligence platform for data visualization, analytics, and reporting apps."
+    },
+    {
+      "category": "Big Data",
+      "category_zh": "大数据",
+      "subcategory": "",
+      "name": "Splunk",
+      "url": "https://github.com/sduff/awesome-splunk#readme",
+      "description": "Platform for searching, monitoring, and analyzing structured and unstructured machine-generated big data in real time."
+    },
+    {
+      "category": "Big Data",
+      "category_zh": "大数据",
+      "subcategory": "",
+      "name": "Network Analysis",
+      "url": "https://github.com/briatte/awesome-network-analysis#readme",
+      "description": ""
+    },
+    {
+      "category": "Theory",
+      "category_zh": "理论",
+      "subcategory": "",
+      "name": "Papers We Love",
+      "url": "https://github.com/papers-we-love/papers-we-love#readme",
+      "description": ""
+    },
+    {
+      "category": "Theory",
+      "category_zh": "理论",
+      "subcategory": "",
+      "name": "Talks",
+      "url": "https://github.com/JanVanRyswyck/awesome-talks#readme",
+      "description": ""
+    },
+    {
+      "category": "Theory",
+      "category_zh": "理论",
+      "subcategory": "",
+      "name": "Algorithms",
+      "url": "https://github.com/tayllan/awesome-algorithms#readme",
+      "description": ""
+    },
+    {
+      "category": "Theory",
+      "category_zh": "理论",
+      "subcategory": "",
+      "name": "Education",
+      "url": "https://github.com/gaerae/awesome-algorithms-education#readme",
+      "description": "Learning and practicing."
+    },
+    {
+      "category": "Theory",
+      "category_zh": "理论",
+      "subcategory": "",
+      "name": "Algorithm Visualizations",
+      "url": "https://github.com/enjalot/algovis#readme",
+      "description": ""
+    },
+    {
+      "category": "Theory",
+      "category_zh": "理论",
+      "subcategory": "",
+      "name": "Artificial Intelligence",
+      "url": "https://github.com/owainlewis/awesome-artificial-intelligence#readme",
+      "description": ""
+    },
+    {
+      "category": "Theory",
+      "category_zh": "理论",
+      "subcategory": "",
+      "name": "Search Engine Optimization",
+      "url": "https://github.com/marcobiedermann/search-engine-optimization#readme",
+      "description": ""
+    },
+    {
+      "category": "Theory",
+      "category_zh": "理论",
+      "subcategory": "",
+      "name": "Competitive Programming",
+      "url": "https://github.com/lnishan/awesome-competitive-programming#readme",
+      "description": ""
+    },
+    {
+      "category": "Theory",
+      "category_zh": "理论",
+      "subcategory": "",
+      "name": "Math",
+      "url": "https://github.com/rossant/awesome-math#readme",
+      "description": ""
+    },
+    {
+      "category": "Theory",
+      "category_zh": "理论",
+      "subcategory": "",
+      "name": "Recursion Schemes",
+      "url": "https://github.com/passy/awesome-recursion-schemes#readme",
+      "description": "Traversing nested data structures."
+    },
+    {
+      "category": "Theory",
+      "category_zh": "理论",
+      "subcategory": "",
+      "name": "Audit Algorithms",
+      "url": "https://github.com/erwanlemerrer/awesome-audit-algorithms#readme",
+      "description": "Algorithmic audits of algorithms."
+    },
+    {
+      "category": "Theory",
+      "category_zh": "理论",
+      "subcategory": "",
+      "name": "AGI & CoCoSci",
+      "url": "https://github.com/YuzheSHI/awesome-agi-cocosci#readme",
+      "description": "The reciprocation of Artificial General Intelligence (AGI) and Computational Cognitive Sciences (CoCoSci)."
+    },
+    {
+      "category": "Theory",
+      "category_zh": "理论",
+      "subcategory": "",
+      "name": "Complex Systems",
+      "url": "https://github.com/sellisd/awesome-complexity#readme",
+      "description": "The scientific field studying systems with multiple interacting parts and emergent properties."
+    },
+    {
+      "category": "Theory",
+      "category_zh": "理论",
+      "subcategory": "",
+      "name": "VLM Architectures",
+      "url": "https://github.com/gokayfem/awesome-vlm-architectures#readme",
+      "description": "Vision Language Model architectures."
+    },
+    {
+      "category": "Books",
+      "category_zh": "书籍",
+      "subcategory": "",
+      "name": "Free Programming Books",
+      "url": "https://github.com/EbookFoundation/free-programming-books#readme",
+      "description": ""
+    },
+    {
+      "category": "Books",
+      "category_zh": "书籍",
+      "subcategory": "",
+      "name": "Go Books",
+      "url": "https://github.com/dariubs/GoBooks#readme",
+      "description": ""
+    },
+    {
+      "category": "Books",
+      "category_zh": "书籍",
+      "subcategory": "",
+      "name": "R Books",
+      "url": "https://github.com/RomanTsegelskyi/rbooks#readme",
+      "description": ""
+    },
+    {
+      "category": "Books",
+      "category_zh": "书籍",
+      "subcategory": "",
+      "name": "Mind Expanding Books",
+      "url": "https://github.com/hackerkid/Mind-Expanding-Books#readme",
+      "description": ""
+    },
+    {
+      "category": "Books",
+      "category_zh": "书籍",
+      "subcategory": "",
+      "name": "Book Authoring",
+      "url": "https://github.com/TalAter/awesome-book-authoring#readme",
+      "description": ""
+    },
+    {
+      "category": "Books",
+      "category_zh": "书籍",
+      "subcategory": "",
+      "name": "Elixir Books",
+      "url": "https://github.com/sger/ElixirBooks#readme",
+      "description": ""
+    },
+    {
+      "category": "Editors",
+      "category_zh": "编辑器",
+      "subcategory": "",
+      "name": "Sublime Text",
+      "url": "https://github.com/dreikanter/sublime-bookmarks#readme",
+      "description": ""
+    },
+    {
+      "category": "Editors",
+      "category_zh": "编辑器",
+      "subcategory": "",
+      "name": "Vim",
+      "url": "https://github.com/mhinz/vim-galore#readme",
+      "description": ""
+    },
+    {
+      "category": "Editors",
+      "category_zh": "编辑器",
+      "subcategory": "",
+      "name": "Neovim",
+      "url": "https://github.com/rockerBOO/awesome-neovim#readme",
+      "description": "Vim-fork focused on extensibility and usability."
+    },
+    {
+      "category": "Editors",
+      "category_zh": "编辑器",
+      "subcategory": "",
+      "name": "Emacs",
+      "url": "https://github.com/emacs-tw/awesome-emacs#readme",
+      "description": ""
+    },
+    {
+      "category": "Editors",
+      "category_zh": "编辑器",
+      "subcategory": "",
+      "name": "Visual Studio Code",
+      "url": "https://github.com/viatsko/awesome-vscode#readme",
+      "description": "Cross-platform open-source text editor."
+    },
+    {
+      "category": "Gaming",
+      "category_zh": "游戏",
+      "subcategory": "",
+      "name": "Game Development",
+      "url": "https://github.com/ellisonleao/magictools#readme",
+      "description": ""
+    },
+    {
+      "category": "Gaming",
+      "category_zh": "游戏",
+      "subcategory": "",
+      "name": "Game Talks",
+      "url": "https://github.com/hzoo/awesome-gametalks#readme",
+      "description": ""
+    },
+    {
+      "category": "Gaming",
+      "category_zh": "游戏",
+      "subcategory": "",
+      "name": "Godot",
+      "url": "https://github.com/godotengine/awesome-godot#readme",
+      "description": "Game engine."
+    },
+    {
+      "category": "Gaming",
+      "category_zh": "游戏",
+      "subcategory": "",
+      "name": "Open Source Games",
+      "url": "https://github.com/michelpereira/awesome-open-source-games#readme",
+      "description": ""
+    },
+    {
+      "category": "Gaming",
+      "category_zh": "游戏",
+      "subcategory": "",
+      "name": "Chess",
+      "url": "https://github.com/hkirat/awesome-chess#readme",
+      "description": ""
+    },
+    {
+      "category": "Gaming",
+      "category_zh": "游戏",
+      "subcategory": "",
+      "name": "LÖVE",
+      "url": "https://github.com/love2d-community/awesome-love2d#readme",
+      "description": "Game engine."
+    },
+    {
+      "category": "Gaming",
+      "category_zh": "游戏",
+      "subcategory": "",
+      "name": "PICO-8",
+      "url": "https://github.com/pico-8/awesome-PICO-8#readme",
+      "description": "Fantasy console."
+    },
+    {
+      "category": "Gaming",
+      "category_zh": "游戏",
+      "subcategory": "",
+      "name": "Game Boy Development",
+      "url": "https://github.com/gbdev/awesome-gbdev#readme",
+      "description": ""
+    },
+    {
+      "category": "Gaming",
+      "category_zh": "游戏",
+      "subcategory": "",
+      "name": "Construct 2",
+      "url": "https://github.com/ConstructCommunity/awesome-construct#readme",
+      "description": "Game engine."
+    },
+    {
+      "category": "Gaming",
+      "category_zh": "游戏",
+      "subcategory": "",
+      "name": "Gideros",
+      "url": "https://github.com/stetso/awesome-gideros#readme",
+      "description": "Game engine."
+    },
+    {
+      "category": "Gaming",
+      "category_zh": "游戏",
+      "subcategory": "",
+      "name": "Minecraft",
+      "url": "https://github.com/bs-community/awesome-minecraft#readme",
+      "description": "Sandbox video game."
+    },
+    {
+      "category": "Gaming",
+      "category_zh": "游戏",
+      "subcategory": "",
+      "name": "ComputerCraft",
+      "url": "https://github.com/tomodachi94/awesome-computercraft#readme",
+      "description": "Minecraft mod that adds programmable computers."
+    },
+    {
+      "category": "Gaming",
+      "category_zh": "游戏",
+      "subcategory": "",
+      "name": "Game Datasets",
+      "url": "https://github.com/leomaurodesenv/game-datasets#readme",
+      "description": "Materials and datasets for Artificial Intelligence in games."
+    },
+    {
+      "category": "Gaming",
+      "category_zh": "游戏",
+      "subcategory": "",
+      "name": "Haxe Game Development",
+      "url": "https://github.com/Dvergar/awesome-haxe-gamedev#readme",
+      "description": "A high-level strongly typed programming language used to produce cross-platform native code."
+    },
+    {
+      "category": "Gaming",
+      "category_zh": "游戏",
+      "subcategory": "",
+      "name": "libGDX",
+      "url": "https://github.com/rafaskb/awesome-libgdx#readme",
+      "description": "Java game framework."
+    },
+    {
+      "category": "Gaming",
+      "category_zh": "游戏",
+      "subcategory": "",
+      "name": "PlayCanvas",
+      "url": "https://github.com/playcanvas/awesome-playcanvas#readme",
+      "description": "Game engine."
+    },
+    {
+      "category": "Gaming",
+      "category_zh": "游戏",
+      "subcategory": "",
+      "name": "Game Remakes",
+      "url": "https://github.com/radek-sprta/awesome-game-remakes#readme",
+      "description": "Actively maintained open-source game remakes."
+    },
+    {
+      "category": "Gaming",
+      "category_zh": "游戏",
+      "subcategory": "",
+      "name": "Flame",
+      "url": "https://github.com/flame-engine/awesome-flame#readme",
+      "description": "Game engine for Flutter."
+    },
+    {
+      "category": "Gaming",
+      "category_zh": "游戏",
+      "subcategory": "",
+      "name": "Discord Communities",
+      "url": "https://github.com/mhxion/awesome-discord-communities#readme",
+      "description": "Chat with friends and communities."
+    },
+    {
+      "category": "Gaming",
+      "category_zh": "游戏",
+      "subcategory": "",
+      "name": "CHIP-8",
+      "url": "https://github.com/tobiasvl/awesome-chip-8#readme",
+      "description": "Virtual computer game machine from the 70s."
+    },
+    {
+      "category": "Gaming",
+      "category_zh": "游戏",
+      "subcategory": "",
+      "name": "Games of Coding",
+      "url": "https://github.com/michelpereira/awesome-games-of-coding#readme",
+      "description": "Learn a programming language by making games."
+    },
+    {
+      "category": "Gaming",
+      "category_zh": "游戏",
+      "subcategory": "",
+      "name": "Esports",
+      "url": "https://github.com/strift/awesome-esports#readme",
+      "description": "Video games played as a sport."
+    },
+    {
+      "category": "Gaming",
+      "category_zh": "游戏",
+      "subcategory": "",
+      "name": "Learn Gamedev",
+      "url": "https://github.com/notpresident35/awesome-learn-gamedev#readme",
+      "description": "The craft of video game creation."
+    },
+    {
+      "category": "Gaming",
+      "category_zh": "游戏",
+      "subcategory": "",
+      "name": "Game Engine Development",
+      "url": "https://github.com/stevinz/awesome-game-engine-dev#readme",
+      "description": "Building software to speed up game creation."
+    },
+    {
+      "category": "Gaming",
+      "category_zh": "游戏",
+      "subcategory": "",
+      "name": "GameMaker",
+      "url": "https://github.com/bytecauldron/awesome-gamemaker#readme",
+      "description": "Game engine."
+    },
+    {
+      "category": "Gaming",
+      "category_zh": "游戏",
+      "subcategory": "",
+      "name": "Game Production",
+      "url": "https://github.com/vhladiienko/awesome-game-production#readme",
+      "description": "Leading the process of designing, developing, testing and distributing a video game from concept to release."
+    },
+    {
+      "category": "Gaming",
+      "category_zh": "游戏",
+      "subcategory": "",
+      "name": "Babylon.js",
+      "url": "https://github.com/Symbitic/awesome-babylonjs#readme",
+      "description": "Game engine for cross-platform web and native game development."
+    },
+    {
+      "category": "Gaming",
+      "category_zh": "游戏",
+      "subcategory": "",
+      "name": "Roblox",
+      "url": "https://github.com/awesome-roblox/awesome-roblox#readme",
+      "description": "Immersive platform for hosting millions of diverse experiences."
+    },
+    {
+      "category": "Development Environment",
+      "category_zh": "开发环境",
+      "subcategory": "",
+      "name": "Quick Look Plugins",
+      "url": "https://github.com/sindresorhus/quick-look-plugins#readme",
+      "description": "For macOS."
+    },
+    {
+      "category": "Development Environment",
+      "category_zh": "开发环境",
+      "subcategory": "",
+      "name": "Dev Env",
+      "url": "https://github.com/jondot/awesome-devenv#readme",
+      "description": ""
+    },
+    {
+      "category": "Development Environment",
+      "category_zh": "开发环境",
+      "subcategory": "",
+      "name": "Dotfiles",
+      "url": "https://github.com/webpro/awesome-dotfiles#readme",
+      "description": ""
+    },
+    {
+      "category": "Development Environment",
+      "category_zh": "开发环境",
+      "subcategory": "",
+      "name": "Shell",
+      "url": "https://github.com/alebcay/awesome-shell#readme",
+      "description": ""
+    },
+    {
+      "category": "Development Environment",
+      "category_zh": "开发环境",
+      "subcategory": "",
+      "name": "Fish",
+      "url": "https://github.com/jorgebucaran/awsm.fish#readme",
+      "description": "User-friendly shell."
+    },
+    {
+      "category": "Development Environment",
+      "category_zh": "开发环境",
+      "subcategory": "",
+      "name": "Command-Line Apps",
+      "url": "https://github.com/agarrharr/awesome-cli-apps#readme",
+      "description": ""
+    },
+    {
+      "category": "Development Environment",
+      "category_zh": "开发环境",
+      "subcategory": "",
+      "name": "ZSH Plugins",
+      "url": "https://github.com/unixorn/awesome-zsh-plugins#readme",
+      "description": ""
+    },
+    {
+      "category": "Development Environment",
+      "category_zh": "开发环境",
+      "subcategory": "",
+      "name": "GitHub",
+      "url": "https://github.com/phillipadsmith/awesome-github#readme",
+      "description": "Hosting service for Git repositories."
+    },
+    {
+      "category": "Development Environment",
+      "category_zh": "开发环境",
+      "subcategory": "",
+      "name": "Browser Extensions",
+      "url": "https://github.com/stefanbuck/awesome-browser-extensions-for-github#readme",
+      "description": ""
+    },
+    {
+      "category": "Development Environment",
+      "category_zh": "开发环境",
+      "subcategory": "",
+      "name": "Cheat Sheet",
+      "url": "https://github.com/tiimgreen/github-cheat-sheet#readme",
+      "description": ""
+    },
+    {
+      "category": "Development Environment",
+      "category_zh": "开发环境",
+      "subcategory": "",
+      "name": "Pinned Gists",
+      "url": "https://github.com/matchai/awesome-pinned-gists#readme",
+      "description": "Dynamic pinned gists for your GitHub profile."
+    },
+    {
+      "category": "Development Environment",
+      "category_zh": "开发环境",
+      "subcategory": "",
+      "name": "Git Cheat Sheet & Git Flow",
+      "url": "https://github.com/arslanbilal/git-cheat-sheet#readme",
+      "description": ""
+    },
+    {
+      "category": "Development Environment",
+      "category_zh": "开发环境",
+      "subcategory": "",
+      "name": "Git Tips",
+      "url": "https://github.com/git-tips/tips#readme",
+      "description": ""
+    },
+    {
+      "category": "Development Environment",
+      "category_zh": "开发环境",
+      "subcategory": "",
+      "name": "Git Add-ons",
+      "url": "https://github.com/stevemao/awesome-git-addons#readme",
+      "description": "Enhance the `git` CLI."
+    },
+    {
+      "category": "Development Environment",
+      "category_zh": "开发环境",
+      "subcategory": "",
+      "name": "Git Hooks",
+      "url": "https://github.com/compscilauren/awesome-git-hooks#readme",
+      "description": "Scripts for automating tasks during `git` workflows."
+    },
+    {
+      "category": "Development Environment",
+      "category_zh": "开发环境",
+      "subcategory": "",
+      "name": "SSH",
+      "url": "https://github.com/moul/awesome-ssh#readme",
+      "description": ""
+    },
+    {
+      "category": "Development Environment",
+      "category_zh": "开发环境",
+      "subcategory": "",
+      "name": "FOSS for Developers",
+      "url": "https://github.com/tvvocold/FOSS-for-Dev#readme",
+      "description": ""
+    },
+    {
+      "category": "Development Environment",
+      "category_zh": "开发环境",
+      "subcategory": "",
+      "name": "Hyper",
+      "url": "https://github.com/bnb/awesome-hyper#readme",
+      "description": "Cross-platform terminal app built on web technologies."
+    },
+    {
+      "category": "Development Environment",
+      "category_zh": "开发环境",
+      "subcategory": "",
+      "name": "Terminals Are Sexy",
+      "url": "https://github.com/k4m4/terminals-are-sexy#readme",
+      "description": ""
+    },
+    {
+      "category": "Development Environment",
+      "category_zh": "开发环境",
+      "subcategory": "",
+      "name": "GitHub Actions",
+      "url": "https://github.com/sdras/awesome-actions#readme",
+      "description": "Create tasks to automate your workflow and share them with others on GitHub."
+    },
+    {
+      "category": "Development Environment",
+      "category_zh": "开发环境",
+      "subcategory": "",
+      "name": "WezTerm",
+      "url": "https://github.com/michaelbrusegard/awesome-wezterm#readme",
+      "description": "Powerful cross-platform terminal emulator."
+    },
+    {
+      "category": "Entertainment",
+      "category_zh": "娱乐",
+      "subcategory": "",
+      "name": "Science Fiction",
+      "url": "https://github.com/sindresorhus/awesome-scifi#readme",
+      "description": "Scifi."
+    },
+    {
+      "category": "Entertainment",
+      "category_zh": "娱乐",
+      "subcategory": "",
+      "name": "Fantasy",
+      "url": "https://github.com/RichardLitt/awesome-fantasy#readme",
+      "description": ""
+    },
+    {
+      "category": "Entertainment",
+      "category_zh": "娱乐",
+      "subcategory": "",
+      "name": "Podcasts",
+      "url": "https://github.com/ayr-ton/awesome-geek-podcasts#readme",
+      "description": ""
+    },
+    {
+      "category": "Entertainment",
+      "category_zh": "娱乐",
+      "subcategory": "",
+      "name": "Email Newsletters",
+      "url": "https://github.com/zudochkin/awesome-newsletters#readme",
+      "description": ""
+    },
+    {
+      "category": "Entertainment",
+      "category_zh": "娱乐",
+      "subcategory": "",
+      "name": "IT Quotes",
+      "url": "https://github.com/victorlaerte/awesome-it-quotes#readme",
+      "description": ""
+    },
+    {
+      "category": "Databases",
+      "category_zh": "数据库",
+      "subcategory": "",
+      "name": "Database",
+      "url": "https://github.com/numetriclabz/awesome-db#readme",
+      "description": ""
+    },
+    {
+      "category": "Databases",
+      "category_zh": "数据库",
+      "subcategory": "",
+      "name": "MySQL",
+      "url": "https://github.com/shlomi-noach/awesome-mysql#readme",
+      "description": ""
+    },
+    {
+      "category": "Databases",
+      "category_zh": "数据库",
+      "subcategory": "",
+      "name": "SQLAlchemy",
+      "url": "https://github.com/dahlia/awesome-sqlalchemy#readme",
+      "description": ""
+    },
+    {
+      "category": "Databases",
+      "category_zh": "数据库",
+      "subcategory": "",
+      "name": "InfluxDB",
+      "url": "https://github.com/mark-rushakoff/awesome-influxdb#readme",
+      "description": ""
+    },
+    {
+      "category": "Databases",
+      "category_zh": "数据库",
+      "subcategory": "",
+      "name": "Neo4j",
+      "url": "https://github.com/neueda/awesome-neo4j#readme",
+      "description": ""
+    },
+    {
+      "category": "Databases",
+      "category_zh": "数据库",
+      "subcategory": "",
+      "name": "MongoDB",
+      "url": "https://github.com/ramnes/awesome-mongodb#readme",
+      "description": "NoSQL database."
+    },
+    {
+      "category": "Databases",
+      "category_zh": "数据库",
+      "subcategory": "",
+      "name": "RethinkDB",
+      "url": "https://github.com/d3viant0ne/awesome-rethinkdb#readme",
+      "description": ""
+    },
+    {
+      "category": "Databases",
+      "category_zh": "数据库",
+      "subcategory": "",
+      "name": "TinkerPop",
+      "url": "https://github.com/mohataher/awesome-tinkerpop#readme",
+      "description": "Graph computing framework."
+    },
+    {
+      "category": "Databases",
+      "category_zh": "数据库",
+      "subcategory": "",
+      "name": "PostgreSQL",
+      "url": "https://github.com/dhamaniasad/awesome-postgres#readme",
+      "description": "Object-relational database."
+    },
+    {
+      "category": "Databases",
+      "category_zh": "数据库",
+      "subcategory": "",
+      "name": "CouchDB",
+      "url": "https://github.com/quangv/awesome-couchdb#readme",
+      "description": "Document-oriented NoSQL database."
+    },
+    {
+      "category": "Databases",
+      "category_zh": "数据库",
+      "subcategory": "",
+      "name": "HBase",
+      "url": "https://github.com/rayokota/awesome-hbase#readme",
+      "description": "Distributed, scalable, big data store."
+    },
+    {
+      "category": "Databases",
+      "category_zh": "数据库",
+      "subcategory": "",
+      "name": "NoSQL Guides",
+      "url": "https://github.com/erictleung/awesome-nosql-guides#readme",
+      "description": "Help on using non-relational, distributed, open-source, and horizontally scalable databases."
+    },
+    {
+      "category": "Databases",
+      "category_zh": "数据库",
+      "subcategory": "",
+      "name": "Database Tools",
+      "url": "https://github.com/mgramin/awesome-db-tools#readme",
+      "description": "Everything that makes working with databases easier."
+    },
+    {
+      "category": "Databases",
+      "category_zh": "数据库",
+      "subcategory": "",
+      "name": "TypeDB",
+      "url": "https://github.com/vaticle/typedb-awesome#readme",
+      "description": "Logical database to organize large and complex networks of data as one body of knowledge."
+    },
+    {
+      "category": "Databases",
+      "category_zh": "数据库",
+      "subcategory": "",
+      "name": "Supabase",
+      "url": "https://github.com/lyqht/awesome-supabase#readme",
+      "description": "An open-source alternative to Firebase."
+    },
+    {
+      "category": "Databases",
+      "category_zh": "数据库",
+      "subcategory": "",
+      "name": "PocketBase",
+      "url": "https://github.com/benallfree/awesome-pocketbase#readme",
+      "description": "An open-source, Go-based backend in one file."
+    },
+    {
+      "category": "Databases",
+      "category_zh": "数据库",
+      "subcategory": "",
+      "name": "Neon",
+      "url": "https://github.com/tyaga001/awesome-neon#readme",
+      "description": "An open-source alternative to AWS Aurora."
+    },
+    {
+      "category": "Media",
+      "category_zh": "媒体",
+      "subcategory": "",
+      "name": "Fonts",
+      "url": "https://github.com/brabadu/awesome-fonts#readme",
+      "description": ""
+    },
+    {
+      "category": "Media",
+      "category_zh": "媒体",
+      "subcategory": "",
+      "name": "Codeface",
+      "url": "https://github.com/chrissimpkins/codeface#readme",
+      "description": "Text editor fonts."
+    },
+    {
+      "category": "Media",
+      "category_zh": "媒体",
+      "subcategory": "",
+      "name": "Stock Resources",
+      "url": "https://github.com/neutraltone/awesome-stock-resources#readme",
+      "description": ""
+    },
+    {
+      "category": "Media",
+      "category_zh": "媒体",
+      "subcategory": "",
+      "name": "GIF",
+      "url": "https://github.com/davisonio/awesome-gif#readme",
+      "description": "Image format known for animated images."
+    },
+    {
+      "category": "Media",
+      "category_zh": "媒体",
+      "subcategory": "",
+      "name": "Music",
+      "url": "https://github.com/ciconia/awesome-music#readme",
+      "description": ""
+    },
+    {
+      "category": "Media",
+      "category_zh": "媒体",
+      "subcategory": "",
+      "name": "Open Source Documents",
+      "url": "https://github.com/44bits/awesome-opensource-documents#readme",
+      "description": ""
+    },
+    {
+      "category": "Media",
+      "category_zh": "媒体",
+      "subcategory": "",
+      "name": "Audio Visualization",
+      "url": "https://github.com/willianjusten/awesome-audio-visualization#readme",
+      "description": ""
+    },
+    {
+      "category": "Media",
+      "category_zh": "媒体",
+      "subcategory": "",
+      "name": "Broadcasting",
+      "url": "https://github.com/ebu/awesome-broadcasting#readme",
+      "description": ""
+    },
+    {
+      "category": "Media",
+      "category_zh": "媒体",
+      "subcategory": "",
+      "name": "Pixel Art",
+      "url": "https://github.com/Siilwyn/awesome-pixel-art#readme",
+      "description": "Pixel-level digital art."
+    },
+    {
+      "category": "Media",
+      "category_zh": "媒体",
+      "subcategory": "",
+      "name": "FFmpeg",
+      "url": "https://github.com/transitive-bullshit/awesome-ffmpeg#readme",
+      "description": "Cross-platform solution to record, convert and stream audio and video."
+    },
+    {
+      "category": "Media",
+      "category_zh": "媒体",
+      "subcategory": "",
+      "name": "Icons",
+      "url": "https://github.com/notlmn/awesome-icons#readme",
+      "description": "Downloadable SVG/PNG/font icon projects."
+    },
+    {
+      "category": "Media",
+      "category_zh": "媒体",
+      "subcategory": "",
+      "name": "Audiovisual",
+      "url": "https://github.com/stingalleman/awesome-audiovisual#readme",
+      "description": "Lighting, audio and video in professional environments."
+    },
+    {
+      "category": "Media",
+      "category_zh": "媒体",
+      "subcategory": "",
+      "name": "VLC",
+      "url": "https://github.com/mfkl/awesome-vlc#readme",
+      "description": "Cross-platform media player software and streaming server."
+    },
+    {
+      "category": "Media",
+      "category_zh": "媒体",
+      "subcategory": "",
+      "name": "Audio Over IP",
+      "url": "https://github.com/Mo-way/awesome-aoip#readme",
+      "description": "Reliably transmit uncompressed, low-latency audio over an IP (layer 3) network."
+    },
+    {
+      "category": "Learn",
+      "category_zh": "学习",
+      "subcategory": "",
+      "name": "CLI Workshoppers",
+      "url": "https://github.com/therebelrobot/awesome-workshopper#readme",
+      "description": "Interactive tutorials."
+    },
+    {
+      "category": "Learn",
+      "category_zh": "学习",
+      "subcategory": "",
+      "name": "Learn to Program",
+      "url": "https://github.com/karlhorky/learn-to-program#readme",
+      "description": ""
+    },
+    {
+      "category": "Learn",
+      "category_zh": "学习",
+      "subcategory": "",
+      "name": "Speaking",
+      "url": "https://github.com/matteofigus/awesome-speaking#readme",
+      "description": ""
+    },
+    {
+      "category": "Learn",
+      "category_zh": "学习",
+      "subcategory": "",
+      "name": "Tech Videos",
+      "url": "https://github.com/lucasviola/awesome-tech-videos#readme",
+      "description": ""
+    },
+    {
+      "category": "Learn",
+      "category_zh": "学习",
+      "subcategory": "",
+      "name": "Computer History",
+      "url": "https://github.com/watson/awesome-computer-history#readme",
+      "description": ""
+    },
+    {
+      "category": "Learn",
+      "category_zh": "学习",
+      "subcategory": "",
+      "name": "Programming for Kids",
+      "url": "https://github.com/HollyAdele/awesome-programming-for-kids#readme",
+      "description": ""
+    },
+    {
+      "category": "Learn",
+      "category_zh": "学习",
+      "subcategory": "",
+      "name": "STEAM",
+      "url": "https://github.com/RahulBirCodes/awesome-steam#readme",
+      "description": "Supplements for specific science, technology, engineering, arts, and math (STEAM) courses across all grade levels."
+    },
+    {
+      "category": "Learn",
+      "category_zh": "学习",
+      "subcategory": "",
+      "name": "Educational Games",
+      "url": "https://github.com/yrgo/awesome-educational-games#readme",
+      "description": "Learn while playing."
+    },
+    {
+      "category": "Learn",
+      "category_zh": "学习",
+      "subcategory": "",
+      "name": "JavaScript Learning",
+      "url": "https://github.com/micromata/awesome-javascript-learning#readme",
+      "description": ""
+    },
+    {
+      "category": "Learn",
+      "category_zh": "学习",
+      "subcategory": "",
+      "name": "CSS Learning",
+      "url": "https://github.com/micromata/awesome-css-learning#readme",
+      "description": "Mainly about CSS – the language and the modules."
+    },
+    {
+      "category": "Learn",
+      "category_zh": "学习",
+      "subcategory": "",
+      "name": "Product Management",
+      "url": "https://github.com/dend/awesome-product-management#readme",
+      "description": "Learn how to be a better product manager."
+    },
+    {
+      "category": "Learn",
+      "category_zh": "学习",
+      "subcategory": "",
+      "name": "Roadmaps",
+      "url": "https://github.com/liuchong/awesome-roadmaps#readme",
+      "description": "Gives you a clear route to improve your knowledge and skills."
+    },
+    {
+      "category": "Learn",
+      "category_zh": "学习",
+      "subcategory": "",
+      "name": "YouTubers",
+      "url": "https://github.com/JoseDeFreitas/awesome-youtubers#readme",
+      "description": "Watch video tutorials from YouTubers that teach you about technology."
+    },
+    {
+      "category": "Learn",
+      "category_zh": "学习",
+      "subcategory": "",
+      "name": "Hackathon",
+      "url": "https://github.com/dribdat/awesome-hackathon#readme",
+      "description": "Running fun and productive hackathons."
+    },
+    {
+      "category": "Learn",
+      "category_zh": "学习",
+      "subcategory": "",
+      "name": "Certificates",
+      "url": "https://github.com/PanXProject/awesome-certificates#readme",
+      "description": "Free computer science certifications to showcase your knowledge."
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "subcategory": "",
+      "name": "Application Security",
+      "url": "https://github.com/paragonie/awesome-appsec#readme",
+      "description": ""
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "subcategory": "",
+      "name": "Security",
+      "url": "https://github.com/sbilly/awesome-security#readme",
+      "description": ""
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "subcategory": "",
+      "name": "CTF",
+      "url": "https://github.com/apsdehal/awesome-ctf#readme",
+      "description": "Capture The Flag."
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "subcategory": "",
+      "name": "Cyber Security University",
+      "url": "https://github.com/brootware/awesome-cyber-security-university#readme",
+      "description": "Free educational resources that focus on learning by doing."
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "subcategory": "",
+      "name": "Malware Analysis",
+      "url": "https://github.com/rshipp/awesome-malware-analysis#readme",
+      "description": ""
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "subcategory": "",
+      "name": "Android Security",
+      "url": "https://github.com/ashishb/android-security-awesome#readme",
+      "description": ""
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "subcategory": "",
+      "name": "Hacking",
+      "url": "https://github.com/carpedm20/awesome-hacking#readme",
+      "description": ""
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "subcategory": "",
+      "name": "Hacking Spots",
+      "url": "https://github.com/daviddias/awesome-hacking-locations#readme",
+      "description": ""
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "subcategory": "",
+      "name": "Honeypots",
+      "url": "https://github.com/paralax/awesome-honeypots#readme",
+      "description": "Deception trap, designed to entice an attacker into attempting to compromise the information systems in an organization."
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "subcategory": "",
+      "name": "Incident Response",
+      "url": "https://github.com/meirwah/awesome-incident-response#readme",
+      "description": ""
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "subcategory": "",
+      "name": "Vehicle Security and Car Hacking",
+      "url": "https://github.com/jaredthecoder/awesome-vehicle-security#readme",
+      "description": ""
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "subcategory": "",
+      "name": "Web Security",
+      "url": "https://github.com/qazbnm456/awesome-web-security#readme",
+      "description": "Security of web apps & services."
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "subcategory": "",
+      "name": "Lockpicking",
+      "url": "https://github.com/fabacab/awesome-lockpicking#readme",
+      "description": "The art of unlocking a lock by manipulating its components without the key."
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "subcategory": "",
+      "name": "Cybersecurity Blue Team",
+      "url": "https://github.com/fabacab/awesome-cybersecurity-blueteam#readme",
+      "description": "Groups of individuals who identify security flaws in information technology systems."
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "subcategory": "",
+      "name": "Fuzzing",
+      "url": "https://github.com/cpuu/awesome-fuzzing#readme",
+      "description": "Automated software testing technique that involves feeding pseudo-randomly generated input data."
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "subcategory": "",
+      "name": "Embedded and IoT Security",
+      "url": "https://github.com/fkie-cad/awesome-embedded-and-iot-security#readme",
+      "description": ""
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "subcategory": "",
+      "name": "GDPR",
+      "url": "https://github.com/bakke92/awesome-gdpr#readme",
+      "description": "Regulation on data protection and privacy for all individuals within EU."
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "subcategory": "",
+      "name": "DevSecOps",
+      "url": "https://github.com/TaptuIT/awesome-devsecops#readme",
+      "description": "Integration of security practices into [DevOps](https://en.wikipedia.org/wiki/DevOps)."
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "subcategory": "",
+      "name": "Executable Packing",
+      "url": "https://github.com/dhondta/awesome-executable-packing#readme",
+      "description": "Packing and unpacking executable formats."
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "subcategory": "",
+      "name": "Malware Persistence",
+      "url": "https://github.com/Karneades/awesome-malware-persistence#readme",
+      "description": "Techniques that adversaries use to keep access to systems across restarts."
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "subcategory": "",
+      "name": "EVM Security",
+      "url": "https://github.com/kareniel/awesome-evm-security#readme",
+      "description": "Understanding the Ethereum Virtual Machine security ecosystem."
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "subcategory": "",
+      "name": "Password Cracking",
+      "url": "https://github.com/n0kovo/awesome-password-cracking#readme",
+      "description": "The process of recovering passwords from data that has been stored in or transmitted by a system in scrambled form."
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "subcategory": "",
+      "name": "Security Card Games",
+      "url": "https://github.com/Karneades/awesome-security-card-games#readme",
+      "description": "Train your skills and discuss various security topics."
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "subcategory": "",
+      "name": "Suricata",
+      "url": "https://github.com/satta/awesome-suricata#readme",
+      "description": "Intrusion detection/prevention system and network security monitoring engine."
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "subcategory": "",
+      "name": "Prompt Injection",
+      "url": "https://github.com/FonduAI/awesome-prompt-injection#readme",
+      "description": "A type of vulnerability that specifically targets machine learning models."
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "subcategory": "",
+      "name": "Detection Engineering",
+      "url": "https://github.com/infosecB/awesome-detection-engineering#readme",
+      "description": "Design, build, and operate detective cybersecurity controls."
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "subcategory": "",
+      "name": "Annual Security Reports",
+      "url": "https://github.com/jacobdjwilson/awesome-annual-security-reports#readme",
+      "description": "Exploring cybersecurity trends, insights, and challenges."
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "subcategory": "",
+      "name": "CI/CD Attacks",
+      "url": "https://github.com/TupleType/awesome-cicd-attacks#readme",
+      "description": "Offensive research of systems and processes related to developing and deploying code."
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "subcategory": "",
+      "name": "OpenID Connect",
+      "url": "https://github.com/cerberauth/awesome-openid-connect#readme",
+      "description": "Identity standard and authentication protocol built on OAuth 2.0 for user identity assertion."
+    },
+    {
+      "category": "Content Management Systems",
+      "category_zh": "内容管理系统",
+      "subcategory": "",
+      "name": "Umbraco",
+      "url": "https://github.com/umbraco-community/awesome-umbraco#readme",
+      "description": ""
+    },
+    {
+      "category": "Content Management Systems",
+      "category_zh": "内容管理系统",
+      "subcategory": "",
+      "name": "Refinery CMS",
+      "url": "https://github.com/refinerycms-contrib/awesome-refinerycms#readme",
+      "description": "Ruby on Rails CMS."
+    },
+    {
+      "category": "Content Management Systems",
+      "category_zh": "内容管理系统",
+      "subcategory": "",
+      "name": "Wagtail",
+      "url": "https://github.com/springload/awesome-wagtail#readme",
+      "description": "Django CMS focused on flexibility and user experience."
+    },
+    {
+      "category": "Content Management Systems",
+      "category_zh": "内容管理系统",
+      "subcategory": "",
+      "name": "Textpattern",
+      "url": "https://github.com/drmonkeyninja/awesome-textpattern#readme",
+      "description": "Lightweight PHP-based CMS."
+    },
+    {
+      "category": "Content Management Systems",
+      "category_zh": "内容管理系统",
+      "subcategory": "",
+      "name": "Drupal",
+      "url": "https://github.com/nirgn975/awesome-drupal#readme",
+      "description": "Extensible PHP-based CMS."
+    },
+    {
+      "category": "Content Management Systems",
+      "category_zh": "内容管理系统",
+      "subcategory": "",
+      "name": "Craft CMS",
+      "url": "https://github.com/craftcms/awesome#readme",
+      "description": "Content-first CMS."
+    },
+    {
+      "category": "Content Management Systems",
+      "category_zh": "内容管理系统",
+      "subcategory": "",
+      "name": "Sitecore",
+      "url": "https://github.com/MartinMiles/Awesome-Sitecore#readme",
+      "description": ".NET digital marketing platform that combines CMS with tools for managing multiple websites."
+    },
+    {
+      "category": "Content Management Systems",
+      "category_zh": "内容管理系统",
+      "subcategory": "",
+      "name": "Silverstripe CMS",
+      "url": "https://github.com/wernerkrauss/awesome-silverstripe-cms#readme",
+      "description": "PHP MVC framework that serves as a classic or headless CMS."
+    },
+    {
+      "category": "Content Management Systems",
+      "category_zh": "内容管理系统",
+      "subcategory": "",
+      "name": "Directus",
+      "url": "https://github.com/directus-community/awesome-directus#readme",
+      "description": "A real-time API and app dashboard for managing SQL database content."
+    },
+    {
+      "category": "Content Management Systems",
+      "category_zh": "内容管理系统",
+      "subcategory": "",
+      "name": "Plone",
+      "url": "https://github.com/collective/awesome-plone#readme",
+      "description": "Open source Python CMS."
+    },
+    {
+      "category": "Content Management Systems",
+      "category_zh": "内容管理系统",
+      "subcategory": "",
+      "name": "Payload",
+      "url": "https://github.com/DanailMinchev/awesome-payload#readme",
+      "description": "Next.js native and open source headless CMS."
+    },
+    {
+      "category": "Hardware",
+      "category_zh": "硬件",
+      "subcategory": "",
+      "name": "Robotics",
+      "url": "https://github.com/Kiloreux/awesome-robotics#readme",
+      "description": ""
+    },
+    {
+      "category": "Hardware",
+      "category_zh": "硬件",
+      "subcategory": "",
+      "name": "Internet of Things",
+      "url": "https://github.com/HQarroum/awesome-iot#readme",
+      "description": ""
+    },
+    {
+      "category": "Hardware",
+      "category_zh": "硬件",
+      "subcategory": "",
+      "name": "Electronics",
+      "url": "https://github.com/kitspace/awesome-electronics#readme",
+      "description": "For electronic engineers and hobbyists."
+    },
+    {
+      "category": "Hardware",
+      "category_zh": "硬件",
+      "subcategory": "",
+      "name": "Bluetooth Beacons",
+      "url": "https://github.com/rabschi/awesome-beacon#readme",
+      "description": ""
+    },
+    {
+      "category": "Hardware",
+      "category_zh": "硬件",
+      "subcategory": "",
+      "name": "Electric Guitar Specifications",
+      "url": "https://github.com/gitfrage/guitarspecs#readme",
+      "description": "Checklist for building your own electric guitar."
+    },
+    {
+      "category": "Hardware",
+      "category_zh": "硬件",
+      "subcategory": "",
+      "name": "Plotters",
+      "url": "https://github.com/beardicus/awesome-plotters#readme",
+      "description": "Computer-controlled drawing machines and other visual art robots."
+    },
+    {
+      "category": "Hardware",
+      "category_zh": "硬件",
+      "subcategory": "",
+      "name": "Robotic Tooling",
+      "url": "https://github.com/protontypes/awesome-robotic-tooling#readme",
+      "description": "Free and open tools for professional robotic development."
+    },
+    {
+      "category": "Hardware",
+      "category_zh": "硬件",
+      "subcategory": "",
+      "name": "LIDAR",
+      "url": "https://github.com/szenergy/awesome-lidar#readme",
+      "description": "Sensor for measuring distances by illuminating the target with laser light."
+    },
+    {
+      "category": "Hardware",
+      "category_zh": "硬件",
+      "subcategory": "",
+      "name": "Open Hardware",
+      "url": "https://github.com/delftopenhardware/awesome-open-hardware#readme",
+      "description": "Open-source hardware projects."
+    },
+    {
+      "category": "Hardware",
+      "category_zh": "硬件",
+      "subcategory": "",
+      "name": "ADS-B",
+      "url": "https://github.com/rickstaa/awesome-adsb#readme",
+      "description": "Technology broadcasting aircraft's identity, position, and data periodically."
+    },
+    {
+      "category": "Hardware",
+      "category_zh": "硬件",
+      "subcategory": "",
+      "name": "Flying FPV",
+      "url": "https://github.com/Matthias84/awesome-flying-fpv#readme",
+      "description": "Open hardware and software related to drones / UAVs."
+    },
+    {
+      "category": "Business",
+      "category_zh": "商业",
+      "subcategory": "",
+      "name": "Open Companies",
+      "url": "https://github.com/opencompany/awesome-open-company#readme",
+      "description": ""
+    },
+    {
+      "category": "Business",
+      "category_zh": "商业",
+      "subcategory": "",
+      "name": "Places to Post Your Startup",
+      "url": "https://github.com/mmccaff/PlacesToPostYourStartup#readme",
+      "description": ""
+    },
+    {
+      "category": "Business",
+      "category_zh": "商业",
+      "subcategory": "",
+      "name": "OKR Methodology",
+      "url": "https://github.com/domenicosolazzo/awesome-okr#readme",
+      "description": "Goal setting & communication best practices."
+    },
+    {
+      "category": "Business",
+      "category_zh": "商业",
+      "subcategory": "",
+      "name": "Indie",
+      "url": "https://github.com/mezod/awesome-indie#readme",
+      "description": "Independent developer businesses."
+    },
+    {
+      "category": "Business",
+      "category_zh": "商业",
+      "subcategory": "",
+      "name": "Tools of the Trade",
+      "url": "https://github.com/cjbarber/ToolsOfTheTrade#readme",
+      "description": "Tools used by companies on Hacker News."
+    },
+    {
+      "category": "Business",
+      "category_zh": "商业",
+      "subcategory": "",
+      "name": "Clean Tech",
+      "url": "https://github.com/nglgzz/awesome-clean-tech#readme",
+      "description": "Fighting climate change with technology."
+    },
+    {
+      "category": "Business",
+      "category_zh": "商业",
+      "subcategory": "",
+      "name": "Wardley Maps",
+      "url": "https://github.com/wardley-maps-community/awesome-wardley-maps#readme",
+      "description": "Provides high situational awareness to help improve strategic planning and decision making."
+    },
+    {
+      "category": "Business",
+      "category_zh": "商业",
+      "subcategory": "",
+      "name": "Social Enterprise",
+      "url": "https://github.com/RayBB/awesome-social-enterprise#readme",
+      "description": "Building an organization primarily focused on social impact that is at least partially self-funded."
+    },
+    {
+      "category": "Business",
+      "category_zh": "商业",
+      "subcategory": "",
+      "name": "Engineering Team Management",
+      "url": "https://github.com/kdeldycke/awesome-engineering-team-management#readme",
+      "description": "How to transition from software development to engineering management."
+    },
+    {
+      "category": "Business",
+      "category_zh": "商业",
+      "subcategory": "",
+      "name": "Developer-First Products",
+      "url": "https://github.com/agamm/awesome-developer-first#readme",
+      "description": "Products that target developers as the user."
+    },
+    {
+      "category": "Business",
+      "category_zh": "商业",
+      "subcategory": "",
+      "name": "Billing",
+      "url": "https://github.com/kdeldycke/awesome-billing#readme",
+      "description": "Payments, invoicing, pricing, accounting, marketplace, fraud, and business intelligence."
+    },
+    {
+      "category": "Business",
+      "category_zh": "商业",
+      "subcategory": "",
+      "name": "Engineering Strategy",
+      "url": "https://github.com/aleixmorgadas/awesome-engineering-strategy#readme",
+      "description": "How to design and execute engineering strategies for tech leadership."
+    },
+    {
+      "category": "Work",
+      "category_zh": "工作",
+      "subcategory": "",
+      "name": "Slack",
+      "url": "https://github.com/matiassingers/awesome-slack#readme",
+      "description": "Team collaboration."
+    },
+    {
+      "category": "Work",
+      "category_zh": "工作",
+      "subcategory": "",
+      "name": "Communities",
+      "url": "https://github.com/filipelinhares/awesome-slack#readme",
+      "description": ""
+    },
+    {
+      "category": "Work",
+      "category_zh": "工作",
+      "subcategory": "",
+      "name": "Remote Jobs",
+      "url": "https://github.com/lukasz-madon/awesome-remote-job#readme",
+      "description": ""
+    },
+    {
+      "category": "Work",
+      "category_zh": "工作",
+      "subcategory": "",
+      "name": "Productivity",
+      "url": "https://github.com/jyguyomarch/awesome-productivity#readme",
+      "description": ""
+    },
+    {
+      "category": "Work",
+      "category_zh": "工作",
+      "subcategory": "",
+      "name": "Niche Job Boards",
+      "url": "https://github.com/tramcar/awesome-job-boards#readme",
+      "description": ""
+    },
+    {
+      "category": "Work",
+      "category_zh": "工作",
+      "subcategory": "",
+      "name": "Code Review",
+      "url": "https://github.com/joho/awesome-code-review#readme",
+      "description": "Reviewing code."
+    },
+    {
+      "category": "Work",
+      "category_zh": "工作",
+      "subcategory": "",
+      "name": "Creative Technology",
+      "url": "https://github.com/j0hnm4r5/awesome-creative-technology#readme",
+      "description": "Businesses & groups that specialize in combining computing, design, art, and user experience."
+    },
+    {
+      "category": "Networking",
+      "category_zh": "网络",
+      "subcategory": "",
+      "name": "PCAPTools",
+      "url": "https://github.com/caesar0301/awesome-pcaptools#readme",
+      "description": ""
+    },
+    {
+      "category": "Networking",
+      "category_zh": "网络",
+      "subcategory": "",
+      "name": "Real-Time Communications",
+      "url": "https://github.com/rtckit/awesome-rtc#readme",
+      "description": "Network protocols for near simultaneous exchange of media and data."
+    },
+    {
+      "category": "Networking",
+      "category_zh": "网络",
+      "subcategory": "",
+      "name": "SNMP",
+      "url": "https://github.com/eozer/awesome-snmp#readme",
+      "description": "A protocol for collecting, modifying, and organizing information about managed devices on IP networks."
+    },
+    {
+      "category": "Networking",
+      "category_zh": "网络",
+      "subcategory": "",
+      "name": "Scapy",
+      "url": "https://github.com/secdev/awesome-scapy#readme",
+      "description": "Python-based interactive packet manipulation."
+    },
+    {
+      "category": "Networking",
+      "category_zh": "网络",
+      "subcategory": "",
+      "name": "Cilium",
+      "url": "https://github.com/seifrajhi/awesome-cilium#readme",
+      "description": "Provides networking and security capabilities for containerized apps, microservices, and virtual machines."
+    },
+    {
+      "category": "Decentralized Systems",
+      "category_zh": "去中心化系统",
+      "subcategory": "",
+      "name": "Bitcoin",
+      "url": "https://github.com/igorbarinov/awesome-bitcoin#readme",
+      "description": "Services and tools for Bitcoin software developers."
+    },
+    {
+      "category": "Decentralized Systems",
+      "category_zh": "去中心化系统",
+      "subcategory": "",
+      "name": "Ripple",
+      "url": "https://github.com/vhpoet/awesome-ripple#readme",
+      "description": "Open source distributed settlement network."
+    },
+    {
+      "category": "Decentralized Systems",
+      "category_zh": "去中心化系统",
+      "subcategory": "",
+      "name": "Non-Financial Blockchain",
+      "url": "https://github.com/machinomy/awesome-non-financial-blockchain#readme",
+      "description": "Applications of Blockchain beyond finance."
+    },
+    {
+      "category": "Decentralized Systems",
+      "category_zh": "去中心化系统",
+      "subcategory": "",
+      "name": "Mastodon",
+      "url": "https://github.com/hyperupcall/awesome-mastodon#readme",
+      "description": "Open source decentralized microblogging network."
+    },
+    {
+      "category": "Decentralized Systems",
+      "category_zh": "去中心化系统",
+      "subcategory": "",
+      "name": "Ethereum",
+      "url": "https://github.com/ttumiel/Awesome-Ethereum#readme",
+      "description": "Distributed computing platform for smart contract development."
+    },
+    {
+      "category": "Decentralized Systems",
+      "category_zh": "去中心化系统",
+      "subcategory": "",
+      "name": "Blockchain AI",
+      "url": "https://github.com/steven2358/awesome-blockchain-ai#readme",
+      "description": "AI and machine-learning projects built on Blockchain."
+    },
+    {
+      "category": "Decentralized Systems",
+      "category_zh": "去中心化系统",
+      "subcategory": "",
+      "name": "EOSIO",
+      "url": "https://github.com/DanailMinchev/awesome-eosio#readme",
+      "description": "A decentralized operating system supporting industrial-scale apps."
+    },
+    {
+      "category": "Decentralized Systems",
+      "category_zh": "去中心化系统",
+      "subcategory": "",
+      "name": "Corda",
+      "url": "https://github.com/chainstack/awesome-corda#readme",
+      "description": "Open source Blockchain platform designed for business."
+    },
+    {
+      "category": "Decentralized Systems",
+      "category_zh": "去中心化系统",
+      "subcategory": "",
+      "name": "Waves",
+      "url": "https://github.com/msmolyakov/awesome-waves#readme",
+      "description": "Open source Blockchain platform and development toolset for Web 3.0 apps and decentralized solutions."
+    },
+    {
+      "category": "Decentralized Systems",
+      "category_zh": "去中心化系统",
+      "subcategory": "",
+      "name": "Substrate",
+      "url": "https://github.com/substrate-developer-hub/awesome-substrate#readme",
+      "description": "Framework for writing scalable, upgradeable blockchains in Rust."
+    },
+    {
+      "category": "Decentralized Systems",
+      "category_zh": "去中心化系统",
+      "subcategory": "",
+      "name": "Golem",
+      "url": "https://github.com/golemfactory/awesome-golem#readme",
+      "description": "Open source peer-to-peer marketplace for computing resources."
+    },
+    {
+      "category": "Decentralized Systems",
+      "category_zh": "去中心化系统",
+      "subcategory": "",
+      "name": "Stacks",
+      "url": "https://github.com/friedger/awesome-stacks-chain#readme",
+      "description": "A smart contract platform secured by Bitcoin."
+    },
+    {
+      "category": "Decentralized Systems",
+      "category_zh": "去中心化系统",
+      "subcategory": "",
+      "name": "Algorand",
+      "url": "https://github.com/aorumbayev/awesome-algorand#readme",
+      "description": "An open-source, proof of stake Blockchain and smart contract computing platform."
+    },
+    {
+      "category": "Decentralized Systems",
+      "category_zh": "去中心化系统",
+      "subcategory": "",
+      "name": "ZeroNet",
+      "url": "https://github.com/zolagonano/awesome-zeronet#readme",
+      "description": "A decentralized web-like network of peer-to-peer users."
+    },
+    {
+      "category": "Decentralized Systems",
+      "category_zh": "去中心化系统",
+      "subcategory": "",
+      "name": "Cosmos SDK",
+      "url": "https://github.com/cosmos/awesome-cosmos#readme",
+      "description": "Modular framework for building app-specific blockchains in Go."
+    },
+    {
+      "category": "Decentralized Systems",
+      "category_zh": "去中心化系统",
+      "subcategory": "",
+      "name": "Tor",
+      "url": "https://github.com/polycarbohydrate/awesome-tor#readme",
+      "description": "A free overlay network for enabling anonymous communication."
+    },
+    {
+      "category": "Decentralized Systems",
+      "category_zh": "去中心化系统",
+      "subcategory": "",
+      "name": "ATProto",
+      "url": "https://github.com/atblueprints/awesome-atproto#readme",
+      "description": "Open, decentralized network for building social apps."
+    },
+    {
+      "category": "Health and Social Science",
+      "category_zh": "健康与社会科学",
+      "subcategory": "",
+      "name": "Biomedical Information Extraction",
+      "url": "https://github.com/caufieldjh/awesome-bioie#readme",
+      "description": "How to extract information from unstructured biomedical data and text."
+    },
+    {
+      "category": "Health and Social Science",
+      "category_zh": "健康与社会科学",
+      "subcategory": "",
+      "name": "Computational Neuroscience",
+      "url": "https://github.com/eselkin/awesome-computational-neuroscience#readme",
+      "description": "A multidisciplinary science which uses computational approaches to study the nervous system."
+    },
+    {
+      "category": "Health and Social Science",
+      "category_zh": "健康与社会科学",
+      "subcategory": "",
+      "name": "Diversity",
+      "url": "https://github.com/folkswhocode/awesome-diversity#readme",
+      "description": "Creating a more inclusive and diverse tech community."
+    },
+    {
+      "category": "Health and Social Science",
+      "category_zh": "健康与社会科学",
+      "subcategory": "",
+      "name": "Digital History",
+      "url": "https://github.com/maehr/awesome-digital-history#readme",
+      "description": "Computer-aided scientific investigation of history."
+    },
+    {
+      "category": "Health and Social Science",
+      "category_zh": "健康与社会科学",
+      "subcategory": "",
+      "name": "Empathy in Engineering",
+      "url": "https://github.com/KimberlyMunoz/empathy-in-engineering#readme",
+      "description": "Building and promoting more compassionate engineering cultures."
+    },
+    {
+      "category": "Health and Social Science",
+      "category_zh": "健康与社会科学",
+      "subcategory": "",
+      "name": "Healthcare",
+      "url": "https://github.com/kakoni/awesome-healthcare#readme",
+      "description": "Open source healthcare software for facilities, providers, developers, policy experts, and researchers."
+    },
+    {
+      "category": "Health and Social Science",
+      "category_zh": "健康与社会科学",
+      "subcategory": "",
+      "name": "Mental Health",
+      "url": "https://github.com/dreamingechoes/awesome-mental-health#readme",
+      "description": "Awareness and self-care in the software industry."
+    },
+    {
+      "category": "Health and Social Science",
+      "category_zh": "健康与社会科学",
+      "subcategory": "",
+      "name": "Neuroscience",
+      "url": "https://github.com/analyticalmonk/awesome-neuroscience#readme",
+      "description": "Study of the nervous system and brain."
+    },
+    {
+      "category": "Health and Social Science",
+      "category_zh": "健康与社会科学",
+      "subcategory": "",
+      "name": "Digital Humanities",
+      "url": "https://github.com/dh-tech/awesome-digital-humanities#readme",
+      "description": "Software for humanities scholars using quantitative or computational methods."
+    },
+    {
+      "category": "Health and Social Science",
+      "category_zh": "健康与社会科学",
+      "subcategory": "",
+      "name": "Lucid Dreams",
+      "url": "https://github.com/IAmCoder/awesome-lucid-dreams#readme",
+      "description": "A dream where one becomes aware they are dreaming."
+    },
+    {
+      "category": "Health and Social Science",
+      "category_zh": "健康与社会科学",
+      "subcategory": "",
+      "name": "Neuroimaging",
+      "url": "https://github.com/NPACore/awesome-neuroimaging#readme",
+      "description": "Software for analyzing brain data from living subjects."
+    },
+    {
+      "category": "Health and Social Science",
+      "category_zh": "健康与社会科学",
+      "subcategory": "",
+      "name": "Transgender",
+      "url": "https://github.com/cvyl/awesome-transgender#readme",
+      "description": "Someone whose gender identity differs from their assigned birth sex."
+    },
+    {
+      "category": "Events",
+      "category_zh": "活动",
+      "subcategory": "",
+      "name": "Creative Tech Events",
+      "url": "https://github.com/danvoyce/awesome-creative-tech-events#readme",
+      "description": "Events around the globe for creative coding, tech, design, music, arts and cool stuff."
+    },
+    {
+      "category": "Events",
+      "category_zh": "活动",
+      "subcategory": "",
+      "name": "Events in Italy",
+      "url": "https://github.com/ildoc/awesome-italy-events#readme",
+      "description": "Tech-related events in Italy."
+    },
+    {
+      "category": "Events",
+      "category_zh": "活动",
+      "subcategory": "",
+      "name": "Events in the Netherlands",
+      "url": "https://github.com/awkward/awesome-netherlands-events#readme",
+      "description": "Tech-related events in the Netherlands."
+    },
+    {
+      "category": "Testing",
+      "category_zh": "测试",
+      "subcategory": "",
+      "name": "Testing",
+      "url": "https://github.com/TheJambo/awesome-testing#readme",
+      "description": "Software testing."
+    },
+    {
+      "category": "Testing",
+      "category_zh": "测试",
+      "subcategory": "",
+      "name": "Visual Regression Testing",
+      "url": "https://github.com/mojoaxel/awesome-regression-testing#readme",
+      "description": "Ensures changes did not break the functionality or style."
+    },
+    {
+      "category": "Testing",
+      "category_zh": "测试",
+      "subcategory": "",
+      "name": "Selenium",
+      "url": "https://github.com/christian-bromann/awesome-selenium#readme",
+      "description": "Open-source browser automation framework and ecosystem."
+    },
+    {
+      "category": "Testing",
+      "category_zh": "测试",
+      "subcategory": "",
+      "name": "Appium",
+      "url": "https://github.com/SrinivasanTarget/awesome-appium#readme",
+      "description": "Test automation tool for apps."
+    },
+    {
+      "category": "Testing",
+      "category_zh": "测试",
+      "subcategory": "",
+      "name": "TAP",
+      "url": "https://github.com/sindresorhus/awesome-tap#readme",
+      "description": "Test Anything Protocol."
+    },
+    {
+      "category": "Testing",
+      "category_zh": "测试",
+      "subcategory": "",
+      "name": "JMeter",
+      "url": "https://github.com/aliesbelik/awesome-jmeter#readme",
+      "description": "Load testing and performance measurement tool."
+    },
+    {
+      "category": "Testing",
+      "category_zh": "测试",
+      "subcategory": "",
+      "name": "k6",
+      "url": "https://github.com/grafana/awesome-k6#readme",
+      "description": "Open-source, developer-centric performance monitoring and load testing solution."
+    },
+    {
+      "category": "Testing",
+      "category_zh": "测试",
+      "subcategory": "",
+      "name": "Playwright",
+      "url": "https://github.com/mxschmitt/awesome-playwright#readme",
+      "description": "Node.js library to automate Chromium, Firefox and WebKit with a single API."
+    },
+    {
+      "category": "Testing",
+      "category_zh": "测试",
+      "subcategory": "",
+      "name": "Quality Assurance Roadmap",
+      "url": "https://github.com/fityanos/awesome-quality-assurance-roadmap#readme",
+      "description": "How to start & build a career in software testing."
+    },
+    {
+      "category": "Testing",
+      "category_zh": "测试",
+      "subcategory": "",
+      "name": "Gatling",
+      "url": "https://github.com/aliesbelik/awesome-gatling#readme",
+      "description": "Open-source load and performance testing framework based on Scala, Akka, and Netty."
+    },
+    {
+      "category": "Testing",
+      "category_zh": "测试",
+      "subcategory": "",
+      "name": "CodeRabbit",
+      "url": "https://github.com/coderabbitai/awesome-coderabbit#readme",
+      "description": "AI-powered code review platform."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Scientific Writing",
+      "url": "https://github.com/writing-resources/awesome-scientific-writing#readme",
+      "description": "Distraction-free scientific writing with Markdown, reStructuredText and Jupyter notebooks."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "JSON",
+      "url": "https://github.com/burningtree/awesome-json#readme",
+      "description": "Text based data interchange format."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "GeoJSON",
+      "url": "https://github.com/tmcw/awesome-geojson#readme",
+      "description": ""
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "CSV",
+      "url": "https://github.com/secretGeek/awesomeCSV#readme",
+      "description": "A text file format that stores tabular data and uses a comma to separate values."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Discounts for Student Developers",
+      "url": "https://github.com/AchoArnold/discount-for-student-dev#readme",
+      "description": ""
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Radio",
+      "url": "https://github.com/kyleterry/awesome-radio#readme",
+      "description": ""
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Awesome",
+      "url": "https://github.com/sindresorhus/awesome#readme",
+      "description": "Recursion illustrated."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Analytics",
+      "url": "https://github.com/0xnr/awesome-analytics#readme",
+      "description": ""
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "REST",
+      "url": "https://github.com/marmelab/awesome-rest#readme",
+      "description": ""
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Continuous Integration and Continuous Delivery",
+      "url": "https://github.com/cicdops/awesome-ciandcd#readme",
+      "description": ""
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Services Engineering",
+      "url": "https://github.com/mmcgrana/services-engineering#readme",
+      "description": ""
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Free for Developers",
+      "url": "https://github.com/ripienaar/free-for-dev#readme",
+      "description": ""
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Boilerplate Projects",
+      "url": "https://github.com/melvin0008/awesome-projects-boilerplates#readme",
+      "description": ""
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Readme",
+      "url": "https://github.com/matiassingers/awesome-readme#readme",
+      "description": ""
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "GitHub Wiki",
+      "url": "https://github.com/MyHoneyBadger/awesome-github-wiki#readme",
+      "description": "Comprehensive documentation on GitHub beyond README."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Design and Development Guides",
+      "url": "https://github.com/NARKOZ/guides#readme",
+      "description": ""
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Software Engineering Blogs",
+      "url": "https://github.com/kilimchoi/engineering-blogs#readme",
+      "description": ""
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Self Hosted",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted#readme",
+      "description": ""
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "FOSS Production Apps",
+      "url": "https://github.com/DataDaoDe/awesome-foss-apps#readme",
+      "description": ""
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Gulp",
+      "url": "https://github.com/alferov/awesome-gulp#readme",
+      "description": "Task runner."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "AMA",
+      "url": "https://github.com/sindresorhus/amas#readme",
+      "description": "Ask Me Anything."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Answers",
+      "url": "https://github.com/stoeffel/awesome-ama-answers#readme",
+      "description": ""
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Open Source Photography",
+      "url": "https://github.com/ibaaj/awesome-OpenSourcePhotography#readme",
+      "description": ""
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "OpenGL",
+      "url": "https://github.com/eug/awesome-opengl#readme",
+      "description": "Cross-platform API for rendering 2D and 3D graphics."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "GraphQL",
+      "url": "https://github.com/chentsulin/awesome-graphql#readme",
+      "description": ""
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Urban & Regional Planning",
+      "url": "https://github.com/APA-Technology-Division/urban-and-regional-planning-resources#readme",
+      "description": "Concerning the built environment and communities."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Transit",
+      "url": "https://github.com/MobilityData/awesome-transit#readme",
+      "description": "Data standards, APIs, apps, tools, datasets, and research around open source technology of public transit."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Research Tools",
+      "url": "https://github.com/emptymalei/awesome-research#readme",
+      "description": ""
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Data Visualization",
+      "url": "https://github.com/javierluraschi/awesome-dataviz#readme",
+      "description": ""
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Microservices",
+      "url": "https://github.com/mfornos/awesome-microservices#readme",
+      "description": ""
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Unicode",
+      "url": "https://github.com/jagracey/Awesome-Unicode#readme",
+      "description": "Standards, quirks, packages and resources for Unicode."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Code Points",
+      "url": "https://github.com/Codepoints/awesome-codepoints#readme",
+      "description": ""
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Beginner-Friendly Projects",
+      "url": "https://github.com/MunGell/awesome-for-beginners#readme",
+      "description": ""
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Katas",
+      "url": "https://github.com/gamontal/awesome-katas#readme",
+      "description": ""
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Tools for Activism",
+      "url": "https://github.com/drewrwilson/toolsforactivism#readme",
+      "description": ""
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Citizen Science",
+      "url": "https://github.com/dylanrees/citizen-science#readme",
+      "description": "For community-based and non-institutional scientists."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "MQTT",
+      "url": "https://github.com/hobbyquaker/awesome-mqtt#readme",
+      "description": "\"Internet of Things\" connectivity protocol."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "For Girls",
+      "url": "https://github.com/cristianoliveira/awesome4girls#readme",
+      "description": ""
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Vorpal",
+      "url": "https://github.com/vorpaljs/awesome-vorpal#readme",
+      "description": "Node.js CLI framework."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Vulkan",
+      "url": "https://github.com/vinjn/awesome-vulkan#readme",
+      "description": "Low-overhead, cross-platform 3D graphics and compute API."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "LaTeX",
+      "url": "https://github.com/egeerardyn/awesome-LaTeX#readme",
+      "description": "Typesetting language."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Economics",
+      "url": "https://github.com/antontarasenko/awesome-economics#readme",
+      "description": "An economist's starter kit."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Funny Markov Chains",
+      "url": "https://github.com/sublimino/awesome-funny-markov#readme",
+      "description": ""
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Bioinformatics",
+      "url": "https://github.com/danielecook/Awesome-Bioinformatics#readme",
+      "description": ""
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Cheminformatics",
+      "url": "https://github.com/hsiaoyi0504/awesome-cheminformatics#readme",
+      "description": "Informatics techniques applied to problems in chemistry."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Colorful",
+      "url": "https://github.com/Siddharth11/Colorful#readme",
+      "description": "Choose your next color scheme."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Steam",
+      "url": "https://github.com/scholtzm/awesome-steam#readme",
+      "description": "Digital distribution platform."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Bots",
+      "url": "https://github.com/hackerkid/bots#readme",
+      "description": "Building bots."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Site Reliability Engineering",
+      "url": "https://github.com/dastergon/awesome-sre#readme",
+      "description": ""
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "DTrace",
+      "url": "https://github.com/xen0l/awesome-dtrace#readme",
+      "description": "Dynamic tracing framework."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Userscripts",
+      "url": "https://github.com/bvolpato/awesome-userscripts#readme",
+      "description": "Enhance your browsing experience."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Pokémon",
+      "url": "https://github.com/tobiasbueschel/awesome-pokemon#readme",
+      "description": "Resources for Pokémon and Pokémon GO."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "ChatOps",
+      "url": "https://github.com/exAspArk/awesome-chatops#readme",
+      "description": "Managing technical and business operations through a chat."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Falsehood",
+      "url": "https://github.com/kdeldycke/awesome-falsehood#readme",
+      "description": "Falsehoods programmers believe in."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Domain-Driven Design",
+      "url": "https://github.com/heynickc/awesome-ddd#readme",
+      "description": "Software development approach for complex needs by connecting the implementation to an evolving model."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Quantified Self",
+      "url": "https://github.com/woop/awesome-quantified-self#readme",
+      "description": "Self-tracking through technology."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Web Design",
+      "url": "https://github.com/nicolesaidy/awesome-web-design#readme",
+      "description": "For digital designers."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Creative Coding",
+      "url": "https://github.com/terkelg/awesome-creative-coding#readme",
+      "description": "Programming something expressive instead of something functional."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "No-Login Web Apps",
+      "url": "https://github.com/aviaryan/awesome-no-login-web-apps#readme",
+      "description": "Web apps that work without login."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Free Software",
+      "url": "https://github.com/johnjago/awesome-free-software#readme",
+      "description": "Free as in freedom."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Framer",
+      "url": "https://github.com/podo/awesome-framer#readme",
+      "description": "Prototyping interactive UI designs."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Markdown",
+      "url": "https://github.com/BubuAnabelas/awesome-markdown#readme",
+      "description": "Markup language."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Dev Fun",
+      "url": "https://github.com/mislavcimpersak/awesome-dev-fun#readme",
+      "description": "Funny developer projects."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Magento 2",
+      "url": "https://github.com/DavidLambauer/awesome-magento2#readme",
+      "description": "Open Source eCommerce built with PHP."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "TikZ",
+      "url": "https://github.com/xiaohanyu/awesome-tikz#readme",
+      "description": "Graph drawing packages for TeX/LaTeX/ConTeXt."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Ad-Free",
+      "url": "https://github.com/johnjago/awesome-ad-free#readme",
+      "description": "Alternatives without ads."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Prometheus",
+      "url": "https://github.com/roaldnefs/awesome-prometheus#readme",
+      "description": "Open-source monitoring system."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Homematic",
+      "url": "https://github.com/homematic-community/awesome-homematic#readme",
+      "description": "Smart home devices."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Ledger",
+      "url": "https://github.com/sfischer13/awesome-ledger#readme",
+      "description": "Double-entry accounting on the command-line."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Web Monetization",
+      "url": "https://github.com/thomasbnt/awesome-web-monetization#readme",
+      "description": "A free open web standard service that allows you to send money directly in your browser."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Uncopyright",
+      "url": "https://github.com/johnjago/awesome-uncopyright#readme",
+      "description": "Public domain works."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Crypto Currency Tools & Algorithms",
+      "url": "https://github.com/Zheaoli/awesome-coins#readme",
+      "description": "Digital currency where encryption is used to regulate the generation of units and verify transfers."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Open Source Supporters",
+      "url": "https://github.com/zachflower/awesome-open-source-supporters#readme",
+      "description": "Companies that offer their tools and services for free to open source projects."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Design Principles",
+      "url": "https://github.com/robinstickel/awesome-design-principles#readme",
+      "description": "Create better and more consistent designs and experiences."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Theravada",
+      "url": "https://github.com/johnjago/awesome-theravada#readme",
+      "description": "Teachings from the Theravada Buddhist tradition."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "inspectIT",
+      "url": "https://github.com/inspectit-labs/awesome-inspectit#readme",
+      "description": "Open source Java app performance management tool."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Open Source Maintainers",
+      "url": "https://github.com/nayafia/awesome-maintainers#readme",
+      "description": "The experience of being an open source maintainer."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Calculators",
+      "url": "https://github.com/xxczaki/awesome-calculators#readme",
+      "description": "Tools for every platform."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Captcha",
+      "url": "https://github.com/ZYSzys/awesome-captcha#readme",
+      "description": "A type of challenge–response test used in computing to determine whether or not the user is human."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Jupyter",
+      "url": "https://github.com/markusschanta/awesome-jupyter#readme",
+      "description": "Create and share documents that contain code, equations, visualizations and narrative text."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "FIRST Robotics Competition",
+      "url": "https://github.com/andrewda/awesome-frc#readme",
+      "description": "International high school robotics championship."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Speakers",
+      "url": "https://github.com/karlhorky/awesome-speakers#readme",
+      "description": "Conference and meetup speakers in the programming and design community."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Board Games",
+      "url": "https://github.com/edm00se/awesome-board-games#readme",
+      "description": "Table-top gaming fun for all."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Software Patreons",
+      "url": "https://github.com/uraimo/awesome-software-patreons#readme",
+      "description": "Fund individual programmers or the development of open source projects."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Parasite",
+      "url": "https://github.com/ecohealthalliance/awesome-parasite#readme",
+      "description": "Parasites and host-pathogen interactions."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Food",
+      "url": "https://github.com/jzarca01/awesome-food#readme",
+      "description": "Projects on GitHub related to food."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Bitcoin Payment Processors",
+      "url": "https://github.com/alexk111/awesome-bitcoin-payment-processors#readme",
+      "description": "Start accepting Bitcoin."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Scientific Computing",
+      "url": "https://github.com/nschloe/awesome-scientific-computing#readme",
+      "description": "Solving complex scientific problems using computers."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Amazon Sellers",
+      "url": "https://github.com/ScaleLeap/awesome-amazon-seller#readme",
+      "description": ""
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Agriculture",
+      "url": "https://github.com/brycejohnston/awesome-agriculture#readme",
+      "description": "Open source technology for farming and gardening."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Product Design",
+      "url": "https://github.com/ttt30ga/awesome-product-design#readme",
+      "description": "Design a product from the initial concept to production."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Prisma",
+      "url": "https://github.com/catalinmiron/awesome-prisma#readme",
+      "description": "Turn your database into a GraphQL API."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Software Architecture",
+      "url": "https://github.com/simskij/awesome-software-architecture#readme",
+      "description": "The discipline of designing and building software."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Connectivity Data and Reports",
+      "url": "https://github.com/stevesong/awesome-connectivity-info#readme",
+      "description": "Better understand who has access to telecommunication and internet infrastructure and on what terms."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Stacks",
+      "url": "https://github.com/stackshareio/awesome-stacks#readme",
+      "description": "Tech stacks for building different apps and features."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Cytodata",
+      "url": "https://github.com/cytodata/awesome-cytodata#readme",
+      "description": "Image-based profiling of biological phenotypes for computational biologists."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "IRC",
+      "url": "https://github.com/davisonio/awesome-irc#readme",
+      "description": "Open source messaging protocol."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Advertising",
+      "url": "https://github.com/cenoura/awesome-ads#readme",
+      "description": "Programmatic media and ad tech for websites."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Earth",
+      "url": "https://github.com/philsturgeon/awesome-earth#readme",
+      "description": "Find ways to resolve the climate crisis."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Naming",
+      "url": "https://github.com/gruhn/awesome-naming#readme",
+      "description": "Guides for naming things in computer science."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Web Archiving",
+      "url": "https://github.com/iipc/awesome-web-archiving#readme",
+      "description": "An effort to preserve the Web for future generations."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "WP-CLI",
+      "url": "https://github.com/schlessera/awesome-wp-cli#readme",
+      "description": "Command-line interface for WordPress."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Credit Modeling",
+      "url": "https://github.com/mourarthur/awesome-credit-modeling#readme",
+      "description": "Methods for classifying credit applicants into risk classes."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Ansible",
+      "url": "https://github.com/ansible-community/awesome-ansible#readme",
+      "description": "A Python-based, open-source IT configuration management and automation platform."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Biological Visualizations",
+      "url": "https://github.com/keller-mark/awesome-biological-visualizations#readme",
+      "description": "Interactive visualization of biological data on the web."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "QR Code",
+      "url": "https://github.com/make-github-pseudonymous-again/awesome-qr-code#readme",
+      "description": "A type of matrix barcode that can be used to store and share a small amount of information."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Veganism",
+      "url": "https://github.com/sdassow/awesome-veganism#readme",
+      "description": "Making the plant-based lifestyle easy and accessible."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Translations",
+      "url": "https://github.com/mbiesiad/awesome-translations#readme",
+      "description": "The transfer of the meaning of a text from one language to another."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Scriptable",
+      "url": "https://github.com/dersvenhesse/awesome-scriptable#readme",
+      "description": "An iOS app for automation in JavaScript."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "WebXR",
+      "url": "https://github.com/msub2/awesome-webxr#readme",
+      "description": "Enables immersive virtual reality and augmented reality content on the web."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Computational Geometry",
+      "url": "https://github.com/atkirtland/awesome-computational-geometry#readme",
+      "description": "Computational approaches for problems in geometry."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "OpenStreetMap",
+      "url": "https://github.com/osmlab/awesome-openstreetmap#readme",
+      "description": "An open data mapping project utilized by many apps and devices."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Computational Biology",
+      "url": "https://github.com/inoue0426/awesome-computational-biology#readme",
+      "description": "Computational approaches applied to problems in biology."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Read the Docs",
+      "url": "https://github.com/readthedocs-examples/awesome-read-the-docs#readme",
+      "description": "Example documentation projects to inspire and help bootstrap new documentation projects."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Quarto",
+      "url": "https://github.com/mcanouil/awesome-quarto#readme",
+      "description": "Scientific and technical open-source publishing system built on Pandoc."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Biological Image Analysis",
+      "url": "https://github.com/hallvaaw/awesome-biological-image-analysis#readme",
+      "description": "Interpreting biological phenomena using images."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "ChatGPT",
+      "url": "https://github.com/sindresorhus/awesome-chatgpt#readme",
+      "description": "Artificial intelligence chatbot developed by OpenAI."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Whisper",
+      "url": "https://github.com/sindresorhus/awesome-whisper#readme",
+      "description": "Open-source AI-powered speech recognition system developed by OpenAI."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Stock Trading",
+      "url": "https://github.com/shi-rudo/awesome-stock-trading#readme",
+      "description": "Purchase and sale of equities of publicly traded companies to generate profits."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Steam Deck",
+      "url": "https://github.com/airscripts/awesome-steam-deck#readme",
+      "description": "A handheld gaming computer developed by Valve."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Astrophotography",
+      "url": "https://github.com/lunohodov/awesome-astrophotography#readme",
+      "description": "Photography of astronomical objects, celestial events, or areas of the night sky."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "HPC",
+      "url": "https://github.com/dstdev/awesome-hpc#readme",
+      "description": "High Performance Computing."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Geocaching",
+      "url": "https://github.com/FoxFil/awesome-geocaching#readme",
+      "description": "Outdoor treasure-hunting activity that uses GPS-enabled devices."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Regex",
+      "url": "https://github.com/slevithan/awesome-regex#readme",
+      "description": "Specialized language for matching patterns in text."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Event-Driven Architecture",
+      "url": "https://github.com/lutzh/awesome-event-driven-architecture#readme",
+      "description": "A software architecture approach where services collaborate by publishing and subscribing to events."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Permacomputing",
+      "url": "https://github.com/idematos/awesome-permacomputing#readme",
+      "description": "Resilient and regenerative computing practices inspired by permaculture."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Standards",
+      "url": "https://github.com/donBarbos/awesome-standards#readme",
+      "description": "Proposals and standards that define and enhance software, languages, and related technologies."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Claude Code",
+      "url": "https://github.com/hesreallyhim/awesome-claude-code#readme",
+      "description": "Terminal-based AI coding assistant by Anthropic."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Gemini CLI",
+      "url": "https://github.com/Piebald-AI/awesome-gemini-cli#readme",
+      "description": "Terminal-based AI coding assistant by Google."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "SAP Commerce",
+      "url": "https://github.com/eminyagiz42/awesome-sap-commerce#readme",
+      "description": "An e-commerce platform built with Java, Spring MVC, and Angular."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Tech Ethics",
+      "url": "https://github.com/sampart/awesome-tech-ethics#readme",
+      "description": "Mitigating and avoiding the potential negative effects of technology on society."
+    },
+    {
+      "category": "Miscellaneous",
+      "category_zh": "杂项",
+      "subcategory": "",
+      "name": "Copilot Agents",
+      "url": "https://github.com/Code-and-Sorts/awesome-copilot-agents#readme",
+      "description": "AI pair programming assistant by GitHub that provides code suggestions and completions."
+    }
+  ]
+}
