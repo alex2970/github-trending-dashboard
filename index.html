@@ -45,6 +45,7 @@
   .card h3 a { color: var(--accent); text-decoration: none; word-break: break-all; }
   .card h3 a:hover { text-decoration: underline; }
   .card .desc { font-size: 14px; color: #333; flex: 1; }
+  .card .usage { font-size: 13px; color: #57606a; }
   .card .meta { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
   .card .meta .star { color: var(--star); }
   .card .meta .lang::before { content: "● "; font-size: 11px; }
@@ -61,10 +62,10 @@
 <header>
   <div class="wrap">
     <h1>🔥 GitHub 热门项目日报</h1>
-    <p>每天自动抓取 GitHub 上各分类的热门新项目，每类 10 个；下方另有本类 Star 最多的 10 个，点卡片标题直达仓库。</p>
+    <p>每天自动抓取 GitHub 上各分类的热门新项目，每类 10 个；下方另有本类 Star 最多的 10 个，点卡片标题直达仓库。每张卡片另有中文用途与灵感提议。</p>
     <div class="meta">
       <label>日期 <select id="dateSelect"></select></label>
-      <input id="search" type="search" placeholder="搜索项目名 / 简介 / 语言…">
+      <input id="search" type="search" placeholder="搜索项目名 / 简介 / 用途 / 语言…">
       <span class="updated" id="updated"></span>
     </div>
   </div>
