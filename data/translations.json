@@ -262,5 +262,6 @@
   "Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.": "免费的开源 KVM 软件，可在多台 Windows、macOS 和 Linux 计算机上共享一个键盘和鼠标。",
   "Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more.": "适用于 Windows 的免费开源 Git GUI 客户端，具有可视化提交历史记录、分支管理、SSH、Git LFS 等。",
   "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.": "🙃 一个令人愉快的、社区驱动的框架，用于管理您的 zsh 配置。由 2,600 多名贡献者构建，拥有数百个插件（git、rails、laravel、node、python、docker、kubectl、aws 等）、为您的终端增添趣味的主题，以及让您的命令行感觉像在家里一样的自动更新。",
-  "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.": "f*ck_data_brokers.py 是一个免费的开源 Python 脚本，它代表您向数据代理发送选择退出和删除请求。"
+  "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.": "f*ck_data_brokers.py 是一个免费的开源 Python 脚本，它代表您向数据代理发送选择退出和删除请求。",
+  "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.": "启动并运行 Inkling、Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma 和其他模型。"
 }

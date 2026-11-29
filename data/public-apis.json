@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-11-29 13:06 CST",
+  "fetched_at": "2026-11-29 13:29 CST",
   "source": "https://raw.githubusercontent.com/public-apis/public-apis/master/README.md",
-  "count": 2515,
+  "count": 2523,
   "categories": [
     {
       "name": "Animals",
@@ -46,7 +46,7 @@
     {
       "name": "Calendar",
       "name_zh": "日历",
-      "count": 27
+      "count": 28
     },
     {
       "name": "Cloud Storage & File Sharing",
@@ -71,7 +71,7 @@
     {
       "name": "Data Validation",
       "name_zh": "数据验证",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Development",
@@ -86,7 +86,7 @@
     {
       "name": "Documents & Productivity",
       "name_zh": "文档与效率",
-      "count": 69
+      "count": 70
     },
     {
       "name": "Email",
@@ -111,7 +111,7 @@
     {
       "name": "Finance",
       "name_zh": "金融",
-      "count": 121
+      "count": 122
     },
     {
       "name": "Food & Drink",
@@ -146,7 +146,7 @@
     {
       "name": "Machine Learning",
       "name_zh": "机器学习",
-      "count": 63
+      "count": 65
     },
     {
       "name": "Music",
@@ -161,7 +161,7 @@
     {
       "name": "Open Data",
       "name_zh": "开放数据",
-      "count": 99
+      "count": 100
     },
     {
       "name": "Open Source Projects",
@@ -211,7 +211,7 @@
     {
       "name": "Social",
       "name_zh": "社交",
-      "count": 64
+      "count": 65
     },
     {
       "name": "Sports & Fitness",
@@ -2483,6 +2483,16 @@
     {
       "category": "Calendar",
       "category_zh": "日历",
+      "name": "EventCompletion",
+      "description": "Source-verified dates for sports events, festivals and French school holidays",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://eventcompletion.com/agents"
+    },
+    {
+      "category": "Calendar",
+      "category_zh": "日历",
       "name": "Festivo Public Holidays",
       "description": "Fastest and most advanced public holiday and observance service on the market",
       "auth": "apiKey",
@@ -4519,6 +4529,16 @@
       "https": "No",
       "cors": "Unknown",
       "url": "http://www.purgomalum.com"
+    },
+    {
+      "category": "Data Validation",
+      "category_zh": "数据验证",
+      "name": "Qelka",
+      "description": "Validate phones, verify emails, analyze IPs, check IBAN, VAT, VIN and LEI; free tier",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://qelka.com/docs"
     },
     {
       "category": "Data Validation",
@@ -7993,6 +8013,16 @@
     {
       "category": "Documents & Productivity",
       "category_zh": "文档与效率",
+      "name": "TexToolsAI",
+      "description": "Convert Markdown to sanitized HTML",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Unknown",
+      "url": "https://texttoolsai.org"
+    },
+    {
+      "category": "Documents & Productivity",
+      "category_zh": "文档与效率",
       "name": "The Drive AI",
       "description": "Extract and analyze data from 107+ file types and URLs into structured JSON, with a free tier",
       "auth": "apiKey",
@@ -9829,6 +9859,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://intrinio.com/"
+    },
+    {
+      "category": "Finance",
+      "category_zh": "金融",
+      "name": "Investboard Public Calculators",
+      "description": "Compound interest, fund fees, rebalancing, and German investment tax calculations",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://investboard.com/calculators/api"
     },
     {
       "category": "Finance",
@@ -15683,6 +15723,16 @@
     {
       "category": "Machine Learning",
       "category_zh": "机器学习",
+      "name": "AdapterSpot",
+      "description": "Read power adapter labels from a photo: voltage, current, wattage, plug and polarity as JSON",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://adapterspot.com/en/api/"
+    },
+    {
+      "category": "Machine Learning",
+      "category_zh": "机器学习",
       "name": "AI Economics Tools",
       "description": "Token cost, LLM energy, agent-hour and Proof-Adjusted Autonomy calculators by Michał Piszczek",
       "auth": "No",
@@ -15939,6 +15989,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://rapidapi.com/user/inferdo"
+    },
+    {
+      "category": "Machine Learning",
+      "category_zh": "机器学习",
+      "name": "InferIndex",
+      "description": "LLM API prices by provider with conditions, price history and cost estimates",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://inferindex.dev/en/api"
     },
     {
       "category": "Machine Learning",
@@ -17209,6 +17269,16 @@
       "https": "Yes",
       "cors": "No",
       "url": "https://coworkingview.com/en/api"
+    },
+    {
+      "category": "Open Data",
+      "category_zh": "开放数据",
+      "name": "cropauth",
+      "description": "German and French plant protection product authorisations, with a dated daily change feed",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://cropauth-api.axolo6.workers.dev/"
     },
     {
       "category": "Open Data",
@@ -20709,6 +20779,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://github.com/4chan/4chan-API"
+    },
+    {
+      "category": "Social",
+      "category_zh": "社交",
+      "name": "Ampost",
+      "description": "Publish and schedule posts on 11 social networks from one API, with a free tier",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://ampost.io/docs"
     },
     {
       "category": "Social",
