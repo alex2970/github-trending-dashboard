@@ -144,13 +144,15 @@
   var VIEW_META = {
     awesome: {
       title: '📚 Awesome 清单',
-      desc: '清单的清单：各主题精选资源合集，点卡片标题直达对应的 awesome 清单。每天随源清单同步更新。',
-      file: 'data/awesome.json'
+      desc: '清单的清单：各主题精选资源合集，点卡片标题直达对应的 awesome 清单。配有中文名、中文介绍与用途说明，每天随源清单同步更新。',
+      file: 'data/awesome.json',
+      zhFile: 'data/awesome_zh.json'
     },
     apis: {
       title: '🔌 免费 API',
-      desc: '公开免费 API 大全：徽章说明是否需要 Key、是否支持 HTTPS 与跨域。每天随源清单同步更新。',
-      file: 'data/public-apis.json'
+      desc: '公开免费 API 大全：徽章说明是否需要 Key、是否支持 HTTPS 与跨域。配有中文名、中文介绍与用途说明，每天随源清单同步更新。',
+      file: 'data/public-apis.json',
+      zhFile: 'data/public_apis_zh.json'
     }
   };
 
@@ -176,9 +178,17 @@
     card.className = 'card';
     var where = esc(it.category_zh || it.category) +
       (it.subcategory ? ' / ' + esc(it.subcategory) : '');
+    // 中文名优先；有中文名时英文原名小字附注；中文介绍缺失时用英文原文
+    var title = it.name_zh || it.name;
+    var enName = (it.name_zh && it.name_zh !== it.name)
+      ? '<div style="font-size:12px;color:var(--muted);margin-top:2px">' + esc(it.name) + '</div>' : '';
+    var desc = it.desc_zh || it.description || '';
     card.innerHTML =
-      '<h3><a href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(it.name) + '</a></h3>' +
-      '<div class="desc">' + esc(it.description || '（暂无简介）') + '</div>' +
+      '<h3><a href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(title) + '</a></h3>' +
+      enName +
+      '<div class="desc">' + esc(desc || '（暂无简介）') + '</div>' +
+      // 用途缺失时整行不显示，不留空行
+      (it.usage_zh ? '<div class="usage">用途：' + esc(it.usage_zh) + '</div>' : '') +
       '<div class="meta"><span>📚 ' + where + '</span></div>';
     return card;
   }
@@ -186,9 +196,15 @@
   function apiCardEl(it) {
     var card = document.createElement('div');
     card.className = 'card';
+    var title = it.name_zh || it.name;
+    var enName = (it.name_zh && it.name_zh !== it.name)
+      ? '<div style="font-size:12px;color:var(--muted);margin-top:2px">' + esc(it.name) + '</div>' : '';
+    var desc = it.desc_zh || it.description || '';
     card.innerHTML =
-      '<h3><a href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(it.name) + '</a></h3>' +
-      '<div class="desc">' + esc(it.description || '（暂无简介）') + '</div>' +
+      '<h3><a href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(title) + '</a></h3>' +
+      enName +
+      '<div class="desc">' + esc(desc || '（暂无简介）') + '</div>' +
+      (it.usage_zh ? '<div class="usage">用途：' + esc(it.usage_zh) + '</div>' : '') +
       '<div class="badges">' + authBadge(it.auth) +
         flagBadge('HTTPS', it.https) + flagBadge('CORS', it.cors) + '</div>' +
       '<div class="meta"><span>🔌 ' + esc(it.category_zh || it.category) + '</span></div>';
@@ -201,7 +217,9 @@
 
   function matchList(it, q) {
     if (!q) return true;
-    var hay = (it.name + ' ' + (it.description || '') + ' ' +
+    var hay = (it.name + ' ' + (it.name_zh || '') + ' ' +
+      (it.description || '') + ' ' + (it.desc_zh || '') + ' ' +
+      (it.usage_zh || '') + ' ' +
       it.category + ' ' + (it.category_zh || '') + ' ' +
       (it.subcategory || '')).toLowerCase();
     return hay.indexOf(q) !== -1;
@@ -296,12 +314,29 @@
       renderList();
       return;
     }
-    var file = VIEW_META[currentView].file;
-    fetch(file).then(function (resp) {
-      if (!resp.ok) throw new Error('no data ' + file);
-      return resp.json();
-    }).then(function (data) {
-      if (currentView === 'awesome') awesomeData = data; else apisData = data;
+    var view = currentView;
+    var file = VIEW_META[view].file;
+    var zhFile = VIEW_META[view].zhFile;
+    // 清单数据与中文缓存一起拉；中文缓存缺失（如老部署）时不报错，
+    // 卡片自动回落到英文原名/英文简介、无用途行
+    Promise.all([
+      fetch(file).then(function (resp) {
+        if (!resp.ok) throw new Error('no data ' + file);
+        return resp.json();
+      }),
+      fetch(zhFile).then(function (resp) {
+        return resp.ok ? resp.json() : {};
+      }).catch(function () { return {}; })
+    ]).then(function (pair) {
+      var data = pair[0];
+      var zh = pair[1] || {};
+      data.items.forEach(function (it) {
+        var z = zh[it.url] || {};
+        it.name_zh = z.name_zh || '';
+        it.desc_zh = z.desc_zh || '';
+        it.usage_zh = z.usage_zh || '';
+      });
+      if (view === 'awesome') awesomeData = data; else apisData = data;
       listUpdatedEl.textContent = '数据更新于 ' + data.fetched_at + ' · 共 ' + data.count + ' 条';
       fillListCats();
       renderList();
