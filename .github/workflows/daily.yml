@@ -9,7 +9,6 @@ permissions:
   contents: write
   pages: write
   id-token: write
-  models: read
 
 concurrency:
   group: pages
@@ -31,16 +30,9 @@ jobs:
       - name: 抓取今日热门
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          LLM_API_BASE: https://models.github.ai/inference
-          LLM_API_KEY: ${{ secrets.GITHUB_TOKEN }}
-          LLM_MODEL: openai/gpt-4o-mini
         run: python3 scripts/fetch_trending.py
 
       - name: 抓取 Awesome 清单与免费 API
-        env:
-          LLM_API_BASE: https://models.github.ai/inference
-          LLM_API_KEY: ${{ secrets.GITHUB_TOKEN }}
-          LLM_MODEL: openai/gpt-4o-mini
         run: python3 scripts/fetch_lists.py
       - name: 提交数据
         run: |
