@@ -666,5 +666,9 @@
   "mist-8659/windows-mouse-keyboard-sharing-kvm": {
     "usage_zh": "适用于远程办公，简化多台电脑操作流程。",
     "inspiration_zh": "可以开发一个自动化脚本，自动切换不同电脑的焦点。"
+  },
+  "clipy-recorder/clipy": {
+    "usage_zh": "适合开发者录制屏幕讲解并分享给同事或 AI 代理处理。",
+    "inspiration_zh": "可做团队录屏知识库，让 AI 自动总结与检索录屏内容。"
   }
 }
