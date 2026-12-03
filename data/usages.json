@@ -670,5 +670,33 @@
   "clipy-recorder/clipy": {
     "usage_zh": "适合开发者录制屏幕讲解并分享给同事或 AI 代理处理。",
     "inspiration_zh": "可做团队录屏知识库，让 AI 自动总结与检索录屏内容。"
+  },
+  "Hut-hzf/ung220z-tool": {
+    "usage_zh": "光猫管理密码忘记时，用它在自己设备上一键提取凭据、迁移宽带配置。",
+    "inspiration_zh": "可做成宽带维护师傅的上门排障小工具，按厂商家族自动给出加固与迁移方案。"
+  },
+  "simplexai-labs/linger": {
+    "usage_zh": "适合想在自己电脑上离线运行个人 AI 助理、注重隐私的用户。",
+    "inspiration_zh": "可借鉴本地模型与框架协同设计思路，做离线优先的桌面小工具变现。"
+  },
+  "deepseek-ai/chat-demo": {
+    "usage_zh": "适合想快速搭一个 AI 聊天界面的开发者，开箱即用的前端演示",
+    "inspiration_zh": "套用它做个客服机器人或垂直领域问答站，接入自己的模型接口对外服务"
+  },
+  "indexable-inc/blaze": {
+    "usage_zh": "适合大型 Rust 项目的开发者，用增量编译大幅缩短日常构建等待时间。",
+    "inspiration_zh": "可借鉴其增量编译思路，为自研构建工具或 CI 流水线做提速优化。"
+  },
+  "margrop/wrong-notebook": {
+    "usage_zh": "适合学生和家长自托管错题本，拍照收录错题自动打标签并跟踪掌握度",
+    "inspiration_zh": "可套这个思路给K12机构做付费错题组卷小程序，或接入学校打印机变现"
+  },
+  "scottsturrock/open-suite": {
+    "usage_zh": "适合渗透测试和漏洞赏金猎人做 Web 拦截抓包与扫描",
+    "inspiration_zh": "可基于其插件机制做轻量安全检测工具，接 bug bounty 私活"
+  },
+  "concord-net/FlClash": {
+    "usage_zh": "适合需要在多平台科学上网的用户，手机电脑统一管理代理节点。",
+    "inspiration_zh": "可借鉴其 Flutter 跨端方案，做一款自己的多平台网络工具。"
   }
 }
