@@ -698,5 +698,13 @@
   "concord-net/FlClash": {
     "usage_zh": "适合需要在多平台科学上网的用户，手机电脑统一管理代理节点。",
     "inspiration_zh": "可借鉴其 Flutter 跨端方案，做一款自己的多平台网络工具。"
+  },
+  "QuixiAI/nvdriver": {
+    "usage_zh": "适合 Linux 用户与游戏玩家，用 Rust 管理显卡驱动相关配置。",
+    "inspiration_zh": "可借鉴思路做桌面端显卡驱动助手或装机工具，面向游戏玩家收费增值。"
+  },
+  "Goblinmine/homelab-diagram": {
+    "usage_zh": "适合家用服务器玩家在浏览器里绘制和管理家庭实验室的网络拓扑图",
+    "inspiration_zh": "可仿照它做一个机房或公司内网的拓扑管理工具，向运维团队提供付费版本"
   }
 }
