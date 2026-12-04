@@ -289,5 +289,11 @@
   "AI 智能错题本：拍照识题、解答、知识点标签、举一反三、组卷打印与掌握度跟踪，可自托管 / AI-powered self-hosted notebook for mistakes": "AI智能错题本：抢答识题、解答、知识点标签、举一反三、组卷打印与掌握度跟踪，可自助托管 / AI驱动的自托管笔记本错误",
   "Video as code: canvas scenes rendered with WebCodecs in headless Chrome, a review viewer, and agent skills that build the video from your references.": "视频即代码：在无头 Chrome 中使用 WebCodecs 渲染的画布场景、评论查看器以及根据您的参考构建视频的代理技能。",
   "Scene-aware storyboard for DeepSeek Harness: 9-16 numbered cells with timestamps + transcript + an audio envelope, packed into ONE image (384 tokens). Two tools: video_storyboard and video_zoom.": "DeepSeek Harness 的场景感知故事板：9-16 个编号单元，带有时间戳 + 文字记录 + 音频信封，打包到一张图像中（384 个标记）。两个工具：video_storyboard 和 video_zoom。",
-  "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.": "一款基于ClashMeta的多平台代理客户端，简单易用，开源无广告。"
+  "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.": "一款基于ClashMeta的多平台代理客户端，简单易用，开源无广告。",
+  "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.": "在 Windows 10/11 任务栏上显示无线鼠标、耳机、键盘和控制器的电池电量。轻量级托盘应用程序，无需供应商软件。支持 Logitech、Razer、SteelSeries、Corsair、HyperX、Glorious、PS4/PS5 DualSense、Xbox 和蓝牙设备。",
+  "Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.": "macOS、Windows 和 Linux 上的小型、快速容器，以及用于共享您正在运行的内容的免费公共链接。",
+  "🧺 🔥 💡 🚗 ⚡ 141 animated Lovelace cards for appliances & energy: washer, dryer, fridge, oven, boilers, heat pump, EV charger, Linky, battery, pumps, lights… Live status, power, energy & cost.": "🧺 🔥 💡 🚗 ⚡ 141 张动画 Lovelace 卡，用于电器和能源：洗衣机、烘干机、冰箱、烤箱、锅炉、热泵、电动汽车充电器、Linky、电池、泵、灯……实时状态、功率、能源和​​成本。",
+  "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.": "AutoGPT 为您提供一支由 AI 专家组成的团队，负责研究、内容、销售和运营。使用具有您自己的基础设施和模型访问权限的托管平台或自托管平台。",
+  "🎓 正贤学习平台｜小学 1-6 年级语文 · 数学 · 英语｜✏️ 离线练习 · 📝 模拟考试 · 📕 错题本 · 📊 学习统计 · 🈶 汉字笔顺 · 🎧 英语听力 · 🖨️ 线下组卷与 PDF 打印｜Electron + Vue 3 + SQLite": "🎓正贤学习平台｜小学1-6年级语文·数学·英语｜✏️离线练习·📝模拟考试·📕错题本·📊学习统计·🈶汉字笔顺·🎧英语听力·🖨️线下组卷与PDF打印｜Electron + Vue 3 + SQLite",
+  "A blazingly fast programmatic video engine, made for agents.": "专为代理商打造的速度极快的程序化视频引擎。"
 }
