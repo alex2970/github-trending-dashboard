@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04 10:58 CST",
+  "fetched_at": "2026-12-05 18:22 CST",
   "source": "https://raw.githubusercontent.com/public-apis/public-apis/master/README.md",
   "count": 2589,
   "categories": [
@@ -2538,7 +2538,7 @@
       "auth": "apiKey",
       "https": "Yes",
       "cors": "Unknown",
-      "url": "https://apilayer.com/marketplace/checkiday-api"
+      "url": "https://apilayer.com/developers/suite"
     },
     {
       "category": "Calendar",
@@ -8198,7 +8198,7 @@
       "auth": "apiKey",
       "https": "Yes",
       "cors": "Unknown",
-      "url": "https://apilayer.com/marketplace/image_enhancement-api"
+      "url": "https://apilayer.com/developers/suite"
     },
     {
       "category": "Documents & Productivity",
@@ -9548,7 +9548,7 @@
       "auth": "apiKey",
       "https": "Yes",
       "cors": "Unknown",
-      "url": "https://apilayer.com/marketplace/bank_data-api"
+      "url": "https://apilayer.com/developers/suite"
     },
     {
       "category": "Finance",
@@ -10508,7 +10508,7 @@
       "auth": "apiKey",
       "https": "Yes",
       "cors": "Unknown",
-      "url": "https://apilayer.com/marketplace/tax_data-api"
+      "url": "https://apilayer.com/developers/suite"
     },
     {
       "category": "Finance",
@@ -19228,7 +19228,7 @@
       "auth": "apiKey",
       "https": "Yes",
       "cors": "Unknown",
-      "url": "https://apilayer.com/marketplace/image_upload-api"
+      "url": "https://apilayer.com/developers/suite"
     },
     {
       "category": "Photography",
