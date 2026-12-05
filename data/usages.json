@@ -706,5 +706,9 @@
   "Goblinmine/homelab-diagram": {
     "usage_zh": "适合家用服务器玩家在浏览器里绘制和管理家庭实验室的网络拓扑图",
     "inspiration_zh": "可仿照它做一个机房或公司内网的拓扑管理工具，向运维团队提供付费版本"
+  },
+  "Significant-Gravitas/AutoGPT": {
+    "usage_zh": "适合想让 AI 自动搞定研究、写作、销售运营等任务的团队或个人。",
+    "inspiration_zh": "可以自建 AI 助理团队，自动跑内容生产或客户跟进，接单变现。"
   }
 }
