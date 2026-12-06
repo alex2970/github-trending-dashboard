@@ -306,5 +306,12 @@
   "A desktop app where AI agents decompile the games you own into C/C++ that rebuilds them byte for byte. ": "一款桌面应用程序，人工智能代理将您拥有的游戏反编译为 C/C++，然后逐字节重建它们。",
   "小马错题本 (PonyNote)：拍照识题、解答、知识点标签、举一反三、组卷打印与掌握度跟踪，可自托管 / AI-powered self-hosted wrong-question notebook": "小马错题本（PonyNote）：抢答识题、解答、知识点标签、举一反三、组卷打印与掌握度跟踪，可自托管 / AI驱动的自托管错题笔记本",
   "多端都能看的红果短剧客户端，免登录、免广告、免费，支持真人剧、漫剧、AI短剧等，给你一流的播放体验。支持Windows、MacOS和安卓、IOS多端播放": "多端看的红果短剧客户端，免登录、免广告、免费，支持真人剧、漫剧、AI短剧等，给你一流的播放体验。支持Windows、MacOS和安卓、IOS多端播放",
-  "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief": "编码特工的特工技能，根据开放简报制作具有同步图像和声音的短片和动作片"
+  "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief": "编码特工的特工技能，根据开放简报制作具有同步图像和声音的短片和动作片",
+  "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools": "对任何事物进行逆向工程，重新构想一切。 RE 从应用程序行为到本机二进制文件的任何内容。   不和谐：https://discord.gg/reatools",
+  "A local, visual context library for AI. Collect links, files and prompts/rules; reuse them with Desktop, ChatGPT and DeepSeek Harness. MCP + Chrome extension.": "用于人工智能的本地视觉上下文库。收集链接、文件和提示/规则；将它们与 Desktop、ChatGPT 和 DeepSeek Harness 重复使用。 MCP + Chrome 扩展。",
+  "Recycle your old phone. An OS in Rust on mainline Linux and postmarketOS for phones and tablets that stopped getting updates.": "回收你的旧手机。主线 Linux 上的 Rust 操作系统以及适用于手机和平板电脑的 postmarketOS 已停止获取更新。",
+  "AI clipping for long videos and live streams: captioned 9:16 clips for Shorts, Reels and TikTok. Self-hosted with your own AI key, or the full version at peakcut.live.": "适用于长视频和直播的 AI 剪辑：Shorts、Reels 和 TikTok 的带字幕的 9:16 剪辑。使用您自己的 AI 密钥自行托管，或在peakcut.live 上获取完整版本。",
+  "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.": "一种代理技能，可将一行请求转化为逐步的视觉解释：根据运行模型检查的图形、解释它的声音以及预测和练习的读者。",
+  "多端都能看的水果短剧客户端，免登录、免广告，支持真人剧、漫剧等，给你一流的播放体验。支持Windows、MacOS和安卓、IOS多端播放": "多端看的水果短剧客户端，免登录、免广告，支持真人剧、漫剧等，给你一流的播放体验。支持Windows、MacOS和安卓、IOS多端播放",
+  "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.": "开源、人工智能原生屏幕录像机。录制您的屏幕并讲话； Claude Code、Codex 和 Cursor 等人工智能代理可以获取文字记录、关键时刻和屏幕截图。"
 }

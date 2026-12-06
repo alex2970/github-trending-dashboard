@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-05 18:22 CST",
+  "fetched_at": "2026-12-06 18:03 CST",
   "source": "https://raw.githubusercontent.com/public-apis/public-apis/master/README.md",
-  "count": 2589,
+  "count": 2615,
   "categories": [
     {
       "name": "Animals",
@@ -31,7 +31,7 @@
     {
       "name": "Blockchain",
       "name_zh": "区块链",
-      "count": 21
+      "count": 22
     },
     {
       "name": "Books",
@@ -41,7 +41,7 @@
     {
       "name": "Business",
       "name_zh": "商业",
-      "count": 60
+      "count": 62
     },
     {
       "name": "Calendar",
@@ -61,7 +61,7 @@
     {
       "name": "Cryptocurrency",
       "name_zh": "加密货币",
-      "count": 117
+      "count": 118
     },
     {
       "name": "Currency Exchange",
@@ -76,7 +76,7 @@
     {
       "name": "Development",
       "name_zh": "开发",
-      "count": 262
+      "count": 265
     },
     {
       "name": "Dictionaries",
@@ -86,7 +86,7 @@
     {
       "name": "Documents & Productivity",
       "name_zh": "文档与效率",
-      "count": 71
+      "count": 72
     },
     {
       "name": "Email",
@@ -111,12 +111,12 @@
     {
       "name": "Finance",
       "name_zh": "金融",
-      "count": 128
+      "count": 129
     },
     {
       "name": "Food & Drink",
       "name_zh": "美食饮品",
-      "count": 38
+      "count": 39
     },
     {
       "name": "Games & Comics",
@@ -126,7 +126,7 @@
     {
       "name": "Geocoding",
       "name_zh": "地理编码",
-      "count": 126
+      "count": 128
     },
     {
       "name": "Government",
@@ -136,17 +136,17 @@
     {
       "name": "Health",
       "name_zh": "健康",
-      "count": 54
+      "count": 55
     },
     {
       "name": "Jobs",
       "name_zh": "招聘",
-      "count": 48
+      "count": 49
     },
     {
       "name": "Machine Learning",
       "name_zh": "机器学习",
-      "count": 68
+      "count": 70
     },
     {
       "name": "Music",
@@ -161,7 +161,7 @@
     {
       "name": "Open Data",
       "name_zh": "开放数据",
-      "count": 104
+      "count": 106
     },
     {
       "name": "Open Source Projects",
@@ -171,7 +171,7 @@
     {
       "name": "Patent",
       "name_zh": "专利",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Personality",
@@ -201,7 +201,7 @@
     {
       "name": "Security",
       "name_zh": "安全",
-      "count": 73
+      "count": 75
     },
     {
       "name": "Shopping",
@@ -211,12 +211,12 @@
     {
       "name": "Social",
       "name_zh": "社交",
-      "count": 68
+      "count": 70
     },
     {
       "name": "Sports & Fitness",
       "name_zh": "运动健身",
-      "count": 81
+      "count": 82
     },
     {
       "name": "Test Data",
@@ -226,7 +226,7 @@
     {
       "name": "Text Analysis",
       "name_zh": "文本分析",
-      "count": 20
+      "count": 21
     },
     {
       "name": "Tracking",
@@ -256,7 +256,7 @@
     {
       "name": "Weather",
       "name_zh": "天气",
-      "count": 48
+      "count": 49
     }
   ],
   "items": [
@@ -1443,6 +1443,16 @@
     {
       "category": "Blockchain",
       "category_zh": "区块链",
+      "name": "FreeRPC",
+      "description": "Free keyless RPC endpoints for Ethereum, Bitcoin, Solana and many other blockchains",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://freerpc.com"
+    },
+    {
+      "category": "Blockchain",
+      "category_zh": "区块链",
       "name": "Get Started with Web3",
       "description": "Bilingual Web3 lessons, glossary search and role-based learning paths",
       "auth": "No",
@@ -1973,12 +1983,32 @@
     {
       "category": "Business",
       "category_zh": "商业",
+      "name": "Deedz",
+      "description": "French company, director and trademark autocomplete with SIREN, SIRET, VAT number and activity",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://www.deedz.fr/developpeurs"
+    },
+    {
+      "category": "Business",
+      "category_zh": "商业",
       "name": "Domainsdb.info",
       "description": "Registered Domain Names Search",
       "auth": "No",
       "https": "Yes",
       "cors": "No",
       "url": "https://domainsdb.info/"
+    },
+    {
+      "category": "Business",
+      "category_zh": "商业",
+      "name": "EInvoice Engine",
+      "description": "Validate, parse, convert and create EU e-invoices (XRechnung, ZUGFeRD, Peppol, KSeF), free sandbox",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://einvoiceengine.com/docs/quickstart"
     },
     {
       "category": "Business",
@@ -3359,6 +3389,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://docs.pro.coinbase.com/#api"
+    },
+    {
+      "category": "Cryptocurrency",
+      "category_zh": "加密货币",
+      "name": "Coinbell",
+      "description": "Live USDT P2P rates in 28 currencies, crypto prices, funding, liquidations and whale transfers",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://coinbell.org/developers"
     },
     {
       "category": "Cryptocurrency",
@@ -5173,6 +5213,16 @@
     {
       "category": "Development",
       "category_zh": "开发",
+      "name": "Cloudbrowser",
+      "description": "Manage persistent Chrome browsers for agents with CDP connections, pause and fork",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://cloudbrowser.tv/docs/api"
+    },
+    {
+      "category": "Development",
+      "category_zh": "开发",
       "name": "Cloudflare",
       "description": "Manage DNS, CDN, Workers and other services; documented with an official OpenAPI 3.0 spec",
       "auth": "apiKey",
@@ -6573,6 +6623,16 @@
     {
       "category": "Development",
       "category_zh": "开发",
+      "name": "QRCode Alligator",
+      "description": "Create dynamic QR codes and short links, change destinations after printing, read scan statistics",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://qrcode-alligator.com/developers?utm_source=public-apis&utm_medium=dev_directory&utm_campaign=listings"
+    },
+    {
+      "category": "Development",
+      "category_zh": "开发",
       "name": "Qrcode Monkey",
       "description": "Integrate custom and unique looking QR codes into your system or workflow",
       "auth": "No",
@@ -7359,6 +7419,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://rahakit.com/what-is-my-ip/"
+    },
+    {
+      "category": "Development",
+      "category_zh": "开发",
+      "name": "WhatsDownNow",
+      "description": "Live status for 280 apps, AI APIs and cloud services from official status pages plus HTTP checks",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://whatsdownnow.com/developers"
     },
     {
       "category": "Development",
@@ -8249,6 +8319,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://wakatime.com/developers"
+    },
+    {
+      "category": "Documents & Productivity",
+      "category_zh": "文档与效率",
+      "name": "Webcite",
+      "description": "Parse documents to Markdown with OCR and verify claims against sources with citations",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://webcite.co/api-docs"
     },
     {
       "category": "Documents & Productivity",
@@ -10413,6 +10493,16 @@
     {
       "category": "Finance",
       "category_zh": "金融",
+      "name": "SLDX",
+      "description": "Brazilian B3 stock quotes, dividends, fundamentals, FIIs, investment funds and exchange rates",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://api.sldx.com.br/docs/"
+    },
+    {
+      "category": "Finance",
+      "category_zh": "金融",
       "name": "SmartAPI",
       "description": "Gain access to set of <SmartAPI> and create end-to-end broking services",
       "auth": "apiKey",
@@ -10769,6 +10859,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://chompthis.com/api/"
+    },
+    {
+      "category": "Food & Drink",
+      "category_zh": "美食饮品",
+      "name": "ClipParse",
+      "description": "Recipes with ingredients, quantities and steps from short-form videos (TikTok, Instagram)",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://docs.clipparse.com/"
     },
     {
       "category": "Food & Drink",
@@ -12693,6 +12793,16 @@
     {
       "category": "Geocoding",
       "category_zh": "地理编码",
+      "name": "GeoIPHub",
+      "description": "IP geolocation, ASN, VPN/proxy/Tor detection, threat flags and a rules-based 0-100 fraud score",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://help.geoiphub.com/docs/api?utm_source=public-apis&utm_medium=directory&utm_campaign=listings"
+    },
+    {
+      "category": "Geocoding",
+      "category_zh": "地理编码",
       "name": "GeoJS",
       "description": "IP geolocation with ChatOps integration",
       "auth": "No",
@@ -13569,6 +13679,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://what3words.com"
+    },
+    {
+      "category": "Geocoding",
+      "category_zh": "地理编码",
+      "name": "Which District India",
+      "description": "Indian PIN codes to post offices, district and state; towns and villages to districts",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://which-district-india.at01.io/api/"
     },
     {
       "category": "Geocoding",
@@ -15613,6 +15733,16 @@
     {
       "category": "Health",
       "category_zh": "健康",
+      "name": "TRTcompare",
+      "description": "US online testosterone (TRT) clinic cash prices, first-year costs and public records",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://trtcompare.co/data"
+    },
+    {
+      "category": "Health",
+      "category_zh": "健康",
       "name": "Urgences Québec",
       "description": "Hourly emergency room occupancy, stretcher counts and wait times for every hospital in Quebec, Canada",
       "auth": "No",
@@ -15819,6 +15949,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://docs.talroo.com/api/search"
+    },
+    {
+      "category": "Jobs",
+      "category_zh": "招聘",
+      "name": "JobsGlitch",
+      "description": "Over a million live jobs from employers' own hiring systems, filterable by skills, pay and seniority",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://jobsglitch.com/developer"
     },
     {
       "category": "Jobs",
@@ -16169,6 +16309,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://audexum.com/docs"
+    },
+    {
+      "category": "Machine Learning",
+      "category_zh": "机器学习",
+      "name": "Autelica Capture QA",
+      "description": "Scores multi-camera robot-learning video per second as usable or unusable, with a free tier",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://app.autelica.com/check/docs/api"
     },
     {
       "category": "Machine Learning",
@@ -16709,6 +16859,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://tanvo.ai/developers/api"
+    },
+    {
+      "category": "Machine Learning",
+      "category_zh": "机器学习",
+      "name": "TeamoRouter",
+      "description": "One API key for Claude, GPT, Gemini, DeepSeek and more via OpenAI and Anthropic-compatible APIs",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://teamorouter.com/docs"
     },
     {
       "category": "Machine Learning",
@@ -18163,6 +18323,16 @@
     {
       "category": "Open Data",
       "category_zh": "开放数据",
+      "name": "PetrolCast",
+      "description": "Official fuel prices by country, with history, forecasts and their accuracy record",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Unknown",
+      "url": "https://petrolcast.com/developers"
+    },
+    {
+      "category": "Open Data",
+      "category_zh": "开放数据",
       "name": "ProductGuru",
       "description": "Consumer product-safety recall notices from 11 government registers, looked up by barcode (EAN/GTIN)",
       "auth": "No",
@@ -18289,6 +18459,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://statorigin.org/docs/api"
+    },
+    {
+      "category": "Open Data",
+      "category_zh": "开放数据",
+      "name": "STK",
+      "description": "Which laws give each customer-service action to a person, per jurisdiction; signed, CC BY 4.0",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://stk-evidence.com/docs#rules"
     },
     {
       "category": "Open Data",
@@ -18629,6 +18809,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://developers.epo.org/"
+    },
+    {
+      "category": "Patent",
+      "category_zh": "专利",
+      "name": "NameCheck",
+      "description": "Free US trademark search and YouTube handle check, no key required",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://getnamecheck.xyz/api/"
     },
     {
       "category": "Patent",
@@ -20283,6 +20473,16 @@
     {
       "category": "Security",
       "category_zh": "安全",
+      "name": "CheckLeaked",
+      "description": "Data-breach search by email, username, phone or domain, plus free k-anonymity password checks",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://checkleaked.cc/developers"
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
       "name": "CISA Known Exploited Vulnerabilities",
       "description": "CISA KEV catalog of actively exploited CVEs as JSON, filterable by vendor, with CWE and due dates",
       "auth": "apiKey",
@@ -20599,6 +20799,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://www.loginradius.com/docs/"
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "name": "MandateGuard",
+      "description": "Spending-policy layer for AI agents with signed mandate receipts",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Unknown",
+      "url": "https://mandateguard.getingeniousai.com/openapi.json"
     },
     {
       "category": "Security",
@@ -21533,12 +21743,32 @@
     {
       "category": "Social",
       "category_zh": "社交",
+      "name": "Groundsocial",
+      "description": "Public posts, comments, profiles and search from 77 social and web platforms as JSON",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://groundsocial.dev/docs"
+    },
+    {
+      "category": "Social",
+      "category_zh": "社交",
       "name": "HackerNews",
       "description": "Social news for CS and entrepreneurship",
       "auth": "No",
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://github.com/HackerNews/API"
+    },
+    {
+      "category": "Social",
+      "category_zh": "社交",
+      "name": "Handles",
+      "description": "Public social data from X, Instagram, TikTok, YouTube, Telegram, Bluesky, Twitch, Kick and LinkedIn",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://handlesapi.com/docs"
     },
     {
       "category": "Social",
@@ -22339,6 +22569,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://kickoffapi.com"
+    },
+    {
+      "category": "Sports & Fitness",
+      "category_zh": "运动健身",
+      "name": "Korean League Standings",
+      "description": "Standings for KBO baseball, K League football, KBL/WKBL basketball and V-League volleyball",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://thesportswave.net/developers"
     },
     {
       "category": "Sports & Fitness",
@@ -23359,6 +23599,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://www.meaningcloud.com/developer/sentiment-analysis"
+    },
+    {
+      "category": "Text Analysis",
+      "category_zh": "文本分析",
+      "name": "SlopCheck",
+      "description": "Score an X (Twitter) post for slop: engagement bait and filler. 50 calls a day, no key",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://slopcheck.io/developers"
     },
     {
       "category": "Text Analysis",
@@ -25879,6 +26129,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://api.met.no/weatherapi/documentation"
+    },
+    {
+      "category": "Weather",
+      "category_zh": "天气",
+      "name": "Meteosource",
+      "description": "Weather forecasts, alerts, 20 years of history and air quality for any location",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://www.meteosource.com"
     },
     {
       "category": "Weather",
