@@ -710,5 +710,45 @@
   "Significant-Gravitas/AutoGPT": {
     "usage_zh": "适合想让 AI 自动搞定研究、写作、销售运营等任务的团队或个人。",
     "inspiration_zh": "可以自建 AI 助理团队，自动跑内容生产或客户跟进，接单变现。"
+  },
+  "pithings/unkernel": {
+    "usage_zh": "浏览器秒级启动真 Linux shell，适合教学与内核实验。",
+    "inspiration_zh": "做网页 Linux 沙盒或内核演示站，引流后挂广告变现。"
+  },
+  "OpenTodoApp/OpenTodo": {
+    "usage_zh": "适合注重数据隐私的个人或小团队自建待办服务，支持看板与 GTD 管理",
+    "inspiration_zh": "可包托管服务向小团队收费部署，或做专注隐私的付费同步方案"
+  },
+  "govijr/terminal-mac": {
+    "usage_zh": "在终端快速启动和操控 macOS 图形应用的 Mac 效率工具。",
+    "inspiration_zh": "把常用 GUI 操作封装成终端命令的小工具，或集成自动化脚本售卖。"
+  },
+  "wquguru/cicada": {
+    "usage_zh": "给跨国会议和外语直播加实时字幕与同传，适合远程团队和听障用户。",
+    "inspiration_zh": "基于字幕转写做付费行业会议纪要服务，或给主播做双语文幕工具变现。"
+  },
+  "alesha-pro/llm.asm": {
+    "usage_zh": "适合裸机 x86-64 跑大模型与 GPU 内核推理的黑客。",
+    "inspiration_zh": "仿其思路做无系统推理盒，旧显卡改嵌入式 AI 一体机售卖。"
+  },
+  "132465798a/zx-study": {
+    "usage_zh": "适合小学生家长，离线给孩子练语数英、错题重做、打印纸质试卷",
+    "inspiration_zh": "可套此模式做本地化的题库练习工具，面向细分学科或考级人群收会员费"
+  },
+  "staryone/motlab": {
+    "usage_zh": "适合动画师和开发者用代码在无头 Chrome 里批量渲染动态图形视频",
+    "inspiration_zh": "可搭一套 AI 自动生成短视频流水线，接单做片头动画或营销动效变现"
+  },
+  "Sxuan-Coder/open-apex-drama": {
+    "usage_zh": "追短剧党在手机电脑上看剧的免广告播放器，多端同步收藏更方便",
+    "inspiration_zh": "套这个播放器思路接入其他免费短剧资源，做成细分内容站引流变现"
+  },
+  "0xS4N4TG/kinetograph": {
+    "usage_zh": "开发者可用 TypeScript 代码让 AI 代理批量生成短视频",
+    "inspiration_zh": "可做电商带货自动出片工具，让代理按脚本批量生成营销短视频接单变现。"
+  },
+  "JamesDimachkie/make-the-film": {
+    "usage_zh": "给编程智能体用户，按开放简报自动生成音画同步短片流程。",
+    "inspiration_zh": "封装为短视频工作室，智能体按客户简报批量产出宣传片接单变现。"
   }
 }
