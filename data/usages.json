@@ -750,5 +750,21 @@
   "JamesDimachkie/make-the-film": {
     "usage_zh": "给编程智能体用户，按开放简报自动生成音画同步短片流程。",
     "inspiration_zh": "封装为短视频工作室，智能体按客户简报批量产出宣传片接单变现。"
+  },
+  "nvdriver/nvdriver": {
+    "usage_zh": "适合需要在 Rust 里对接 NVIDIA GPU 能力的开发者使用",
+    "inspiration_zh": "可借鉴它封装自己的 GPU 状态管理或监控小工具"
+  },
+  "krisgfx9/Wireless-Device-Battery-Monitor": {
+    "usage_zh": "在 Windows 上统一查看多品牌无线外设电量",
+    "inspiration_zh": "借鉴其多厂商 HID 兼容思路，做耳机手柄电量监控"
+  },
+  "rinbayconra1977/mit-institute-free-ai-api": {
+    "usage_zh": "个人开发者用一个 OpenAI 端点调多种模型做原型验证",
+    "inspiration_zh": "做多模型对比工具：同一提示词并发各家，挑最优响应接入"
+  },
+  "actionow-ai/vvv": {
+    "usage_zh": "适合想用 AI 代理批量生成婚礼等纪念视频的用户，一次做模板反复套用。",
+    "inspiration_zh": "可仿此思路做生日、毕业、宣传片等模板库，在代理间复用接单变现。"
   }
 }
