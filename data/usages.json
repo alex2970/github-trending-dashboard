@@ -766,5 +766,61 @@
   "actionow-ai/vvv": {
     "usage_zh": "适合想用 AI 代理批量生成婚礼等纪念视频的用户，一次做模板反复套用。",
     "inspiration_zh": "可仿此思路做生日、毕业、宣传片等模板库，在代理间复用接单变现。"
+  },
+  "gelenmedya/rustyfiles": {
+    "usage_zh": "Windows/macOS 双窗格文件管理器，高效管理大量文件。",
+    "inspiration_zh": "借鉴 Rust 高性能思路，做冻结不卡顿的批量整理归档工具。"
+  },
+  "SaarthurR/atticus-mac": {
+    "usage_zh": "语音控制 Mac、免配 API 密钥，按快捷键说话即用，适合效率用户。",
+    "inspiration_zh": "借鉴本地记忆与快捷键唤醒，做语音触发的菜单栏自动化小工具。"
+  },
+  "INK-Q/agy-fast": {
+    "usage_zh": "适合 Antigravity 开发者，装上即省 token 与流量。",
+    "inspiration_zh": "借鉴非侵入式插件思路，做省 token 插件变现。"
+  },
+  "FortoGraphy/prism-download-manager": {
+    "usage_zh": "适合用多线程下载器替代 IDM 的用户，跨平台加速大文件与视频下载。",
+    "inspiration_zh": "可借鉴其分段下载与断点恢复思路，做 NAS 或内网的下载加速小工具。"
+  },
+  "biolend83/tubehaus": {
+    "usage_zh": "自建免登录私人 YouTube 客户端，可在电视手机看视频。",
+    "inspiration_zh": "借 docker compose＋多端应用，做私人媒体免登录客户端。"
+  },
+  "haziqahmedqasmi/PeakCut": {
+    "usage_zh": "自动把长视频切成带字幕竖屏短片，分发抖音、Shorts",
+    "inspiration_zh": "自部署切片服务，帮商家、播客批量做短视频变现"
+  },
+  "pierridotite/mobile-agent-testers": {
+    "usage_zh": "移动团队在 CI 免费并行跑 AI 测试，自动查兼容、翻译、布局问题",
+    "inspiration_zh": "可改为付费 App 定时巡检服务，或低价真机自动化测试工具"
+  },
+  "n-delic/decompdecomp": {
+    "usage_zh": "适合研究自有游戏机制的开发者，反编译游戏为可读 C/C++ 源码。",
+    "inspiration_zh": "可用于老游戏移植、Mod 工具与怀旧复刻的自动化方案。"
+  },
+  "Aaryan1524/Visualize": {
+    "usage_zh": "输入一行文字即可生成带语音讲解的分步动画，适合学算法与几何。",
+    "inspiration_zh": "可仿做教学短视频生成器，题目或知识点自动转成动画讲解出售。"
+  },
+  "SAOS-3624/dsh-video-storyboard": {
+    "usage_zh": "DeepSeek Harness压音频字幕成故事板供模型分析",
+    "inspiration_zh": "可做短视频切片工具：按时间戳定位高光，批量产出二创素材。"
+  },
+  "failsafe-security/artex": {
+    "usage_zh": "适合安全团队自动化渗透测试 Web 应用与 API，验证真实漏洞。",
+    "inspiration_zh": "借鉴其多代理协作与 OAST 验证思路，做漏洞自动验证工具变现。"
+  },
+  "chu0119/Pojun": {
+    "usage_zh": "适合红队在授权渗透测试中多 Agent 推进漏洞验证与取证。",
+    "inspiration_zh": "借鉴多 Agent 协同与留痕思路，做自动漏洞复测与举证工具。"
+  },
+  "jmanico/grim-prompter": {
+    "usage_zh": "帮助安全团队在接入 AI 编码代理前对仓库做威胁建模。",
+    "inspiration_zh": "可借鉴其证据溯源思路，开发付费的 AI 代理安全审计工具。"
+  },
+  "lordbasex/LordOS": {
+    "usage_zh": "适合想定制 Linux 桌面与注重隐私的开发者作日常安全系统。",
+    "inspiration_zh": "借鉴其 C 语言 Wayland 合成器思路，做轻量桌面或安全发行版。"
   }
 }
