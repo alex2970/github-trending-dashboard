@@ -323,5 +323,9 @@
   "Autonomous multi-agent AI pentester that proves real exploits — the leading audited, source-built English edition of ARTEX with OAST, Repeater & browser tools.": "自主多代理 AI 渗透测试仪，证明了真正的漏洞——领先的经过审计、源码构建的 ARTEX 英文版，带有 OAST、Repeater 和浏览器工具。",
   "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.": "在别人之前找到漏洞。您的代码和 AI 代理的安全审查者：110 条规则 · 9 种语言 · 15 种锁定文件格式 · MCP 服务器、Claude Code 插件和 GitHub Action。 100% 生锈。",
   "HyScribe: Drop-in WordPress Rust replacement": "HyScribe：嵌入式 WordPress Rust 替代品",
-  "AI 自主渗透测试 · 红队作战平台 | 多 Agent 自主推进 · 漏洞情报运营 · 后渗透与 C2 | LLM 三通道轮询 | 全程证据留痕 | 原百度攻防赛冠军项目独立演进版": "AI自主渗透测试·红队作战平台| 多Agent自主推进·漏洞情报运营·后渗透与C2 |法学硕士三通道轮询| 全部证据留痕| 译百度攻防赛冠军项目独立演进版"
+  "AI 自主渗透测试 · 红队作战平台 | 多 Agent 自主推进 · 漏洞情报运营 · 后渗透与 C2 | LLM 三通道轮询 | 全程证据留痕 | 原百度攻防赛冠军项目独立演进版": "AI自主渗透测试·红队作战平台| 多Agent自主推进·漏洞情报运营·后渗透与C2 |法学硕士三通道轮询| 全部证据留痕| 译百度攻防赛冠军项目独立演进版",
+  "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.": "一种将决策留给模型的代理工具：一个 bash 工具、一个约 200 字的提示、模型自行管理的上下文以及用于上下文、成本和时间的计量表。预设工作流程有助于较弱的模型，但会阻碍前沿模型的发展；对于前沿模型，Freehand 比主流线束更好、更便宜、更快。",
+  "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册Typst源码与高清PDF，CC BY-NC-SA 4.0）",
+  "Free and open-source web security testing suite: intercepting proxy, Repeater, Intruder, Collaborator and a built-in ZAP scanner. Linux, macOS and Windows. AGPL-3.0.": "免费开源 Web 安全测试套件：拦截代理、Repeater、Intruder、Collaborator 和内置 ZAP 扫描仪。 Linux、macOS 和 Windows。 AGPL-3.0。",
+  "人间防骗指南：470 篇骗局拆解，覆盖刷单、杀猪盘、AI 换脸、养老诈骗等 16 类；附真实案例报道、生活自查清单、PDF/EPUB/Anki 下载，还有 12 局防骗小游戏": "人间防骗指南：470篇骗局拆解，覆盖刷单、杀猪盘、AI换脸、养老诈骗等16类；附真实案例报道、生活自查清单、PDF/EPUB/Anki下载，还有12个局防骗小游戏"
 }
