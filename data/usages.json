@@ -822,5 +822,25 @@
   "lordbasex/LordOS": {
     "usage_zh": "适合想定制 Linux 桌面与注重隐私的开发者作日常安全系统。",
     "inspiration_zh": "借鉴其 C 语言 Wayland 合成器思路，做轻量桌面或安全发行版。"
+  },
+  "cheipstudio-cmyk/cheip-os": {
+    "usage_zh": "适合想把闲置旧手机或平板刷成 Linux 继续用的人。",
+    "inspiration_zh": "把吃灰旧手机改成家庭监控、小服务器或专用设备，省下买新设备的钱。"
+  },
+  "sybil-solutions/inference-optimisation-skill": {
+    "usage_zh": "适合自部署本地 LLM 的开发者，诊断优化解码与预填充速度。",
+    "inspiration_zh": "可做 GPU 服务器调优咨询，帮企业压榨硬件性能降成本。"
+  },
+  "aporiafox/AI-Xue": {
+    "usage_zh": "高中信息技术教师可直接用高清 PDF 上课，学生可预习。",
+    "inspiration_zh": "可照 Typst 源码改写 AI 校本教材或付费讲义。"
+  },
+  "arpanjot-coding/AVault": {
+    "usage_zh": "安卓12-16免Root录通话，AES-256加密带生物锁。",
+    "inspiration_zh": "仿Shizuku免Root做录音工具或加密语音备忘付费应用。"
+  },
+  "QERSSD/HowToAvoidScams": {
+    "usage_zh": "给长辈印发防骗自查清单，或用 Anki 卡组每日过骗局套路",
+    "inspiration_zh": "做微信小程序每日推真实骗局案例，或把470篇拆解做方言语音版下乡宣传"
   }
 }
