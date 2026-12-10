@@ -842,5 +842,25 @@
   "QERSSD/HowToAvoidScams": {
     "usage_zh": "给长辈印发防骗自查清单，或用 Anki 卡组每日过骗局套路",
     "inspiration_zh": "做微信小程序每日推真实骗局案例，或把470篇拆解做方言语音版下乡宣传"
+  },
+  "wrong-nebula/sculta": {
+    "usage_zh": "想让AI经CLI/MCP自动B-rep建模、导GLTF/3MF者。",
+    "inspiration_zh": "接MCP让Claude对话生成CAD模型，一键出3D打印STL小工具。"
+  },
+  "4lwayz/portwatch-vi": {
+    "usage_zh": "面向 GTA 玩家，每日追踪 GTA VI 的 PC 运行进展。",
+    "inspiration_zh": "仿做游戏移植进度站，聚合社区动态，日更引流变现。"
+  },
+  "HKUDS/Game-Anything": {
+    "usage_zh": "适合教育者和家长，用浏览器小游戏帮孩子学英语、数学等知识",
+    "inspiration_zh": "可做个按学科生成闯关游戏的网站，卖给培训机构或家长做付费题库"
+  },
+  "open-web-security/open-suite": {
+    "usage_zh": "渗透测试与挖洞者的免费 Burp 替代，跨三系统拦截代理加漏扫。",
+    "inspiration_zh": "可加 Web 界面做团队漏洞报告平台，或按次收费为中小企业扫描。"
+  },
+  "erkamyaman/safe-anything": {
+    "usage_zh": "适合开发者在提交代码或让 AI 代理跑任务前，自动扫描漏洞和依赖风险。",
+    "inspiration_zh": "可以做成企业内代码安全门禁服务，接入 CI 收费审计，或卖给中小团队。"
   }
 }
