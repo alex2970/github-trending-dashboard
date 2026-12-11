@@ -862,5 +862,17 @@
   "erkamyaman/safe-anything": {
     "usage_zh": "适合开发者在提交代码或让 AI 代理跑任务前，自动扫描漏洞和依赖风险。",
     "inspiration_zh": "可以做成企业内代码安全门禁服务，接入 CI 收费审计，或卖给中小团队。"
+  },
+  "ayghri/i-have-adhd": {
+    "usage_zh": "适合嫌 Claude Code 回答啰嗦的人，装上让 AI 直给结论。",
+    "inspiration_zh": "可仿做自定义输出规范插件，让编码代理按习惯精简答复，发布成技能包。"
+  },
+  "ALittlePandaMan/mijia-desktop": {
+    "usage_zh": "适合家里有米家智能设备的Windows用户，在电脑上控设备、看摄像头。",
+    "inspiration_zh": "可借鉴其MCP接入思路，把自家设备做成AI助手可控的桌面小组件。"
+  },
+  "hyscaler/HyScribe": {
+    "usage_zh": "给 WordPress 站提速、不动内容，装上即用",
+    "inspiration_zh": "照此思路用 Rust 重写其他 PHP 老系统，卖提速托管"
   }
 }
