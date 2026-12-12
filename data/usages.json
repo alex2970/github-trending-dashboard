@@ -874,5 +874,29 @@
   "hyscaler/HyScribe": {
     "usage_zh": "给 WordPress 站提速、不动内容，装上即用",
     "inspiration_zh": "照此思路用 Rust 重写其他 PHP 老系统，卖提速托管"
+  },
+  "larpcity/larp": {
+    "usage_zh": "适合想组织沉浸式角色扮演活动的团队与爱好者搭建自己的 Larp 平台。",
+    "inspiration_zh": "可借鉴其玩法搭一个剧本杀或沉浸式活动的付费社区平台。"
+  },
+  "tiann/iDroid": {
+    "usage_zh": "适合想在安卓上运行 iOS 应用的开发者与尝鲜用户。",
+    "inspiration_zh": "可做安卓 iOS 兼容盒子或小工具，向双生态互通用户收费。"
+  },
+  "erkamyaman/sleepytoken": {
+    "usage_zh": "适合重度使用 Claude 订阅的开发者，睡前挂机自动用完当月额度。",
+    "inspiration_zh": "仿做闲置套利工具，把团队用不完的 AI 额度转成内容产出服务。"
+  },
+  "jackson-cmd/claude-multi-desktop": {
+    "usage_zh": "Mac 上多 Claude 帐号一键隔离登录，免频繁切换",
+    "inspiration_zh": "借鉴其 shell 多实例隔离思路，做多帐号付费脚本或 brew 工具"
+  },
+  "51bodila/all-uncensored-ai": {
+    "usage_zh": "一键装好 Ollama 模型，本地或手机私有部署离线 AI 助手。",
+    "inspiration_zh": "可作本地大模型一键安装器，或 NAS、旧电脑私有 AI 盒子服务。"
+  },
+  "dboudreau00/Reverse-Engineering-Textbook-Labs": {
+    "usage_zh": "适合想入门二进制逆向的学生，在虚拟机里跟着教材做配套实验练习。",
+    "inspiration_zh": "可仿照其实验结构做中文逆向入门教程，或整理成付费训练营的练手题库。"
   }
 }
