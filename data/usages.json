@@ -898,5 +898,25 @@
   "dboudreau00/Reverse-Engineering-Textbook-Labs": {
     "usage_zh": "适合想入门二进制逆向的学生，在虚拟机里跟着教材做配套实验练习。",
     "inspiration_zh": "可仿照其实验结构做中文逆向入门教程，或整理成付费训练营的练手题库。"
+  },
+  "KettuAI/Kettu": {
+    "usage_zh": "一个窗口统一管理并切换 40 多种 AI 编码代理",
+    "inspiration_zh": "借鉴其多代理并排交互，做聚合 AI 助手的统一工作台"
+  },
+  "Rover1218/PixelPerch": {
+    "usage_zh": "给 Win11 换顶栏，顶部动态岛看音乐、日历、剪贴板",
+    "inspiration_zh": "用 Direct2D 做玻璃质感任务栏组件，做付费美化插件"
+  },
+  "0xProbabillity/house-control-android": {
+    "usage_zh": "适合有智能灯、空调和 Hue 的家庭，用平板实时 3D 控制全屋。",
+    "inspiration_zh": "旧平板可改造成挂墙全屋 3D 控制面板，或做智能家居改造服务变现。"
+  },
+  "N1nEmAn/sapper-v2": {
+    "usage_zh": "适合安全团队用来自动化渗透测试，8小时无人值守跑完授权红队评估任务。",
+    "inspiration_zh": "可借鉴其多智能体军团架构，做自动化代码审计或漏洞赏金扫描工具接单变现。"
+  },
+  "Aenvo/MuseLink": {
+    "usage_zh": "适合 Muse 用户在无官方账号凭据下安全地将设备连接到三大桌面系统。",
+    "inspiration_zh": "可借鉴其令牌授权加沙盒执行思路，做远程审批式本地文件管理工具。"
   }
 }
