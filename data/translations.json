@@ -351,5 +351,10 @@
   "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.": "适用于 Windows 11 的动态岛和玻璃底座（任务栏替代品）：音乐、日历、文件架、剪贴板等。一个小文件，用 Rust 编写。",
   "Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers ": "macOS、Windows 和 Linux 上的小型、快速容器，以及用于共享容器内容的免费公共链接",
   "House Control on Android phones and tablets: your home as a live 3D model — lights, ACs and scenes via Smart Life, Home Assistant and Philips Hue. No Mac needed.": "Android 手机和平板电脑上的房屋控制：您的家作为实时 3D 模型 — 通过 Smart Life、Home Assistant 和 Philips Hue 控制灯光、空调和场景。无需 Mac。",
-  "The first fruit of the Nüwa tree — an autonomous AI pentest legion (634-team champion, 8h unattended, 1B tokens beat 4.5B). Not just a tool: evolvable by design. Grow your own fruit on the Nüwa Foundation (Create/Language/History).": "女娲树的第一个果实——自主AI渗透测试军团（634队冠军，8小时无人值守，1B代币击败4.5B）。不仅仅是一个工具：通过设计可以进化。在女娲基金会（创造/语言/历史）种植你自己的水果。"
+  "The first fruit of the Nüwa tree — an autonomous AI pentest legion (634-team champion, 8h unattended, 1B tokens beat 4.5B). Not just a tool: evolvable by design. Grow your own fruit on the Nüwa Foundation (Create/Language/History).": "女娲树的第一个果实——自主AI渗透测试军团（634队冠军，8小时无人值守，1B代币击败4.5B）。不仅仅是一个工具：通过设计可以进化。在女娲基金会（创造/语言/历史）种植你自己的水果。",
+  "LarpCity main repository.": "LarpCity 主存储库。",
+  "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.": "修复那 5% 的缓慢问题。给它一个感觉很慢的命令：它分析运行，尝试在私有副本中进行更改，并通过差异和内存成本证明节省的时间。 CLI、MCP 服务器和编码代理插件。",
+  "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9": "VODKA — skuza 的高性能 Windows D3D12 Xbox 系列兼容性层和桌面启动器。社区：https://fluxer.gg/KWtkSeP9",
+  "Blazing fast mail. No bloat. A native email client written in Rust.": "邮件速度极快。没有浮肿。用 Rust 编写的本机电子邮件客户端。",
+  "Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.": "Claude Code 的自主渗透测试平台。 71 个 MCP 工具、双图架构、多实例协调、Web UI、记录代理和证据捕获。"
 }
