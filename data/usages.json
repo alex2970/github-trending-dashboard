@@ -918,5 +918,17 @@
   "Aenvo/MuseLink": {
     "usage_zh": "适合 Muse 用户在无官方账号凭据下安全地将设备连接到三大桌面系统。",
     "inspiration_zh": "可借鉴其令牌授权加沙盒执行思路，做远程审批式本地文件管理工具。"
+  },
+  "microsoft/FreeHand": {
+    "usage_zh": "为前沿模型搭极简 CLI 编码代理，只需 bash 工具加短提示词",
+    "inspiration_zh": "照此思路做自管上下文的轻量 agent 工具，接自家模型按量收费"
+  },
+  "skuza-oss/vodka": {
+    "usage_zh": "用 D3D12 兼容层在 PC 上运行 Xbox Series 游戏。",
+    "inspiration_zh": "借鉴兼容层思路，做老游戏转译启动器，面向怀旧玩家。"
+  },
+  "sresarehumantoo/ARTEX-CC": {
+    "usage_zh": "Claude Code 自动化渗透测试并留存证据，面向安全与红队。",
+    "inspiration_zh": "借鉴其 MCP 编排思路，做企业安全巡检自动扫描工具。"
   }
 }
