@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-13 23:43 CST",
+  "fetched_at": "2026-12-15 01:01 CST",
   "source": "https://raw.githubusercontent.com/public-apis/public-apis/master/README.md",
-  "count": 2669,
+  "count": 2701,
   "categories": [
     {
       "name": "Animals",
       "name_zh": "动物",
-      "count": 24
+      "count": 25
     },
     {
       "name": "Anime",
@@ -46,7 +46,7 @@
     {
       "name": "Calendar",
       "name_zh": "日历",
-      "count": 30
+      "count": 32
     },
     {
       "name": "Cloud Storage & File Sharing",
@@ -76,12 +76,12 @@
     {
       "name": "Development",
       "name_zh": "开发",
-      "count": 269
+      "count": 274
     },
     {
       "name": "Dictionaries",
       "name_zh": "词典",
-      "count": 17
+      "count": 18
     },
     {
       "name": "Documents & Productivity",
@@ -91,7 +91,7 @@
     {
       "name": "Email",
       "name_zh": "邮件",
-      "count": 56
+      "count": 57
     },
     {
       "name": "Entertainment",
@@ -111,22 +111,22 @@
     {
       "name": "Finance",
       "name_zh": "金融",
-      "count": 130
+      "count": 132
     },
     {
       "name": "Food & Drink",
       "name_zh": "美食饮品",
-      "count": 41
+      "count": 42
     },
     {
       "name": "Games & Comics",
       "name_zh": "游戏与漫画",
-      "count": 125
+      "count": 129
     },
     {
       "name": "Geocoding",
       "name_zh": "地理编码",
-      "count": 129
+      "count": 130
     },
     {
       "name": "Government",
@@ -141,12 +141,12 @@
     {
       "name": "Jobs",
       "name_zh": "招聘",
-      "count": 49
+      "count": 50
     },
     {
       "name": "Machine Learning",
       "name_zh": "机器学习",
-      "count": 71
+      "count": 73
     },
     {
       "name": "Music",
@@ -156,12 +156,12 @@
     {
       "name": "News",
       "name_zh": "新闻",
-      "count": 27
+      "count": 28
     },
     {
       "name": "Open Data",
       "name_zh": "开放数据",
-      "count": 107
+      "count": 109
     },
     {
       "name": "Open Source Projects",
@@ -176,17 +176,17 @@
     {
       "name": "Personality",
       "name_zh": "性格",
-      "count": 28
+      "count": 29
     },
     {
       "name": "Phone",
       "name_zh": "电话",
-      "count": 12
+      "count": 13
     },
     {
       "name": "Photography",
       "name_zh": "摄影",
-      "count": 42
+      "count": 44
     },
     {
       "name": "Programming",
@@ -201,7 +201,7 @@
     {
       "name": "Security",
       "name_zh": "安全",
-      "count": 76
+      "count": 77
     },
     {
       "name": "Shopping",
@@ -221,7 +221,7 @@
     {
       "name": "Test Data",
       "name_zh": "测试数据",
-      "count": 39
+      "count": 40
     },
     {
       "name": "Text Analysis",
@@ -246,7 +246,7 @@
     {
       "name": "Vehicle",
       "name_zh": "车辆",
-      "count": 24
+      "count": 25
     },
     {
       "name": "Video",
@@ -256,7 +256,7 @@
     {
       "name": "Weather",
       "name_zh": "天气",
-      "count": 50
+      "count": 51
     }
   ],
   "items": [
@@ -329,6 +329,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://kinduff.github.io/dog-api/"
+    },
+    {
+      "category": "Animals",
+      "category_zh": "动物",
+      "name": "Dog Image",
+      "description": "AI-generated images of nearly 300 dog breeds in the same nine views, free previews without a key",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://dogimage.dev/docs"
     },
     {
       "category": "Animals",
@@ -2863,6 +2873,16 @@
     {
       "category": "Calendar",
       "category_zh": "日历",
+      "name": "PublicHolidaysEU",
+      "description": "Public holidays for 27 European countries, 2025-2028, from primary government sources",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://www.publicholidayseu.com/sources#api"
+    },
+    {
+      "category": "Calendar",
+      "category_zh": "日历",
       "name": "Russian Calendar",
       "description": "Check if a date is a Russian holiday or not",
       "auth": "No",
@@ -2909,6 +2929,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://www.gov.uk/bank-holidays.json"
+    },
+    {
+      "category": "Calendar",
+      "category_zh": "日历",
+      "name": "US Holiday Reference",
+      "description": "US federal holidays, observances, and daylight saving dates as free JSON",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://api.usefulgoodsco.com/"
     },
     {
       "category": "Cloud Storage & File Sharing",
@@ -5413,6 +5443,16 @@
     {
       "category": "Development",
       "category_zh": "开发",
+      "name": "Common Crawl",
+      "description": "Query petabytes of web crawl data by URL across monthly crawl indexes",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://index.commoncrawl.org/"
+    },
+    {
+      "category": "Development",
+      "category_zh": "开发",
       "name": "Compute Comparison",
       "description": "GPU rental prices, providers, models and price history across cloud providers",
       "auth": "No",
@@ -6203,6 +6243,16 @@
     {
       "category": "Development",
       "category_zh": "开发",
+      "name": "JSON Diff",
+      "description": "Compare two JSON documents semantically, ignoring key order and formatting",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://jsondiff.tools/json-diff/#json-diff-api"
+    },
+    {
+      "category": "Development",
+      "category_zh": "开发",
       "name": "JSONbin.io",
       "description": "Free JSON storage service. Ideal for small scale Web apps, Websites and Mobile apps",
       "auth": "apiKey",
@@ -6663,6 +6713,16 @@
     {
       "category": "Development",
       "category_zh": "开发",
+      "name": "Project Noosphere",
+      "description": "Open CC0 commons of fixes for software problems, each with reports of whether it worked",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://projectnoosphere.org/api-docs"
+    },
+    {
+      "category": "Development",
+      "category_zh": "开发",
       "name": "Proxifly",
       "description": "Rotating proxy API that returns tested HTTP, SOCKS4 and SOCKS5 proxies, filterable by country",
       "auth": "No",
@@ -7073,6 +7133,16 @@
     {
       "category": "Development",
       "category_zh": "开发",
+      "name": "SearchApi",
+      "description": "Google, Bing, YouTube, Amazon and Google Maps search results as structured JSON",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://www.searchapi.io/docs/google"
+    },
+    {
+      "category": "Development",
+      "category_zh": "开发",
       "name": "SegmentLite",
       "description": "Lightweight event routing and webhook fan-out API alternative to Segment",
       "auth": "apiKey",
@@ -7249,6 +7319,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://docs.solidping.io/docs/api"
+    },
+    {
+      "category": "Development",
+      "category_zh": "开发",
+      "name": "Some Systems Operational",
+      "description": "Live status and open incidents for 250+ internet services, read from their official status pages",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://somesystemsoperational.com/api"
     },
     {
       "category": "Development",
@@ -7719,6 +7799,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://dictionaryapi.com/"
+    },
+    {
+      "category": "Dictionaries",
+      "category_zh": "词典",
+      "name": "Open Dictionary",
+      "description": "English definitions, IPA, audio, etymologies and translations from Wiktionary",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://opendictionary.dev/docs/"
     },
     {
       "category": "Dictionaries",
@@ -8609,6 +8699,16 @@
       "https": "Yes",
       "cors": "No",
       "url": "https://best-tempmail.com/api"
+    },
+    {
+      "category": "Email",
+      "category_zh": "邮件",
+      "name": "BounceLayer",
+      "description": "Verify emails with a plain-English reason: invalid, disposable, role-based, catch-all",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://bouncelayer.com/docs"
     },
     {
       "category": "Email",
@@ -10523,6 +10623,16 @@
     {
       "category": "Finance",
       "category_zh": "金融",
+      "name": "Narwhal",
+      "description": "Sourced figures across economics, markets, companies and calendars, over REST and MCP",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Unknown",
+      "url": "https://narwhalapi.com/docs"
+    },
+    {
+      "category": "Finance",
+      "category_zh": "金融",
       "name": "Nigeria PAYE",
       "description": "Nigerian income tax (PAYE) and take-home pay under the Nigeria Tax Act 2025",
       "auth": "No",
@@ -10599,6 +10709,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://pinkwallet.com/agentic/developers/"
+    },
+    {
+      "category": "Finance",
+      "category_zh": "金融",
+      "name": "PipAtlas",
+      "description": "Forex economic calendar JSON from the ForexFactory feed: time, currency, impact, forecast, previous",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://pipatlas.com/api-docs"
     },
     {
       "category": "Finance",
@@ -11463,6 +11583,16 @@
     {
       "category": "Food & Drink",
       "category_zh": "美食饮品",
+      "name": "WhatMoved",
+      "description": "Daily changes to UK food businesses and hygiene ratings: openings, takeovers, closures",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://api.whatmoved.co.uk/docs"
+    },
+    {
+      "category": "Food & Drink",
+      "category_zh": "美食饮品",
       "name": "WhiskyHunter",
       "description": "Past online whisky auctions statistical data",
       "auth": "No",
@@ -12033,6 +12163,16 @@
     {
       "category": "Games & Comics",
       "category_zh": "游戏与漫画",
+      "name": "HytaleONE",
+      "description": "Hytale server search, live player counts and uptime history",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://hytale.one/developers"
+    },
+    {
+      "category": "Games & Comics",
+      "category_zh": "游戏与漫画",
       "name": "IGDB.com",
       "description": "Video Game Database",
       "auth": "apiKey",
@@ -12153,6 +12293,16 @@
     {
       "category": "Games & Comics",
       "category_zh": "游戏与漫画",
+      "name": "MC-Status",
+      "description": "Live Minecraft Java & Bedrock server status, players, MOTD, latency and 30-day uptime",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://www.mc-status.com/en/api-docs"
+    },
+    {
+      "category": "Games & Comics",
+      "category_zh": "游戏与漫画",
       "name": "Minecraft Server Status",
       "description": "API to get Information about a Minecraft Server",
       "auth": "No",
@@ -12209,6 +12359,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://neosatoshi.com/developers/detection-api"
+    },
+    {
+      "category": "Games & Comics",
+      "category_zh": "游戏与漫画",
+      "name": "NewMinecraftServers",
+      "description": "Minecraft server directory: search, address lookup, player-count history and service status",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://newminecraftservers.net/minecraft-api"
     },
     {
       "category": "Games & Comics",
@@ -12729,6 +12889,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://db.ygoprodeck.com/api-guide/"
+    },
+    {
+      "category": "Games & Comics",
+      "category_zh": "游戏与漫画",
+      "name": "Zenless Zone Zero Codes",
+      "description": "Active and expired Zenless Zone Zero redemption codes with rewards and dates",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://zenlesscodes.com/about/#api"
     },
     {
       "category": "Geocoding",
@@ -13959,6 +14129,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://what3words.com"
+    },
+    {
+      "category": "Geocoding",
+      "category_zh": "地理编码",
+      "name": "WhatIsMyIPer",
+      "description": "IP geolocation, ASN, Tor/VPN/iCloud Private Relay checks, each field with its source and date",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://whatismyiper.com/api"
     },
     {
       "category": "Geocoding",
@@ -16423,6 +16603,16 @@
     {
       "category": "Jobs",
       "category_zh": "招聘",
+      "name": "SkillzDunya",
+      "description": "Government and private jobs in Pakistan with BPS grade, age limit, qualification and last date",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://github.com/Skillzdunya/jobs-api"
+    },
+    {
+      "category": "Jobs",
+      "category_zh": "招聘",
       "name": "Techmap",
       "description": "Job postings from 185 sources in 250 countries and territories, with an archive since 2020",
       "auth": "apiKey",
@@ -17083,6 +17273,16 @@
     {
       "category": "Machine Learning",
       "category_zh": "机器学习",
+      "name": "ParalonCloud GPU Prices",
+      "description": "Live GPU rental prices per machine and per GPU, on-demand or spot, in stock or not, every 30 s",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://paraloncloud.com/resources/free-gpu-price-api"
+    },
+    {
+      "category": "Machine Learning",
+      "category_zh": "机器学习",
       "name": "Perspective",
       "description": "NLP API to return probability that if text is toxic, obscene, insulting or threatening",
       "auth": "apiKey",
@@ -17259,6 +17459,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://unplu.gg/test_api.html"
+    },
+    {
+      "category": "Machine Learning",
+      "category_zh": "机器学习",
+      "name": "Voicedex",
+      "description": "Speech-to-text and text-to-speech models from 120+ providers: prices, languages and shutdown dates",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://voicedex.dev/docs"
     },
     {
       "category": "Machine Learning",
@@ -17843,6 +18053,16 @@
     {
       "category": "News",
       "category_zh": "新闻",
+      "name": "Monitor the Situation",
+      "description": "Live world events geolocated from news, agencies and X posts, with severity and sources",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://monitor-the-situation.com/developers"
+    },
+    {
+      "category": "News",
+      "category_zh": "新闻",
       "name": "New York Times",
       "description": "The New York Times Developer Network",
       "auth": "apiKey",
@@ -18079,6 +18299,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://www.aiotrf.com/en/ai/band-atlas/developers/"
+    },
+    {
+      "category": "Open Data",
+      "category_zh": "开放数据",
+      "name": "BatchData",
+      "description": "Property, owner and skip-trace data for 169 million+ U.S. parcels; free sandbox API key",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Unknown",
+      "url": "https://developer.batchdata.com"
     },
     {
       "category": "Open Data",
@@ -18719,6 +18949,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://publicdatahub.org/api"
+    },
+    {
+      "category": "Open Data",
+      "category_zh": "开放数据",
+      "name": "RateDeed City Home Facts",
+      "description": "Housing age, heating, climate, trade wages, licensing and permit offices for 724 US cities",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://www.ratedeed.com/developers/city-data"
     },
     {
       "category": "Open Data",
@@ -19433,6 +19673,16 @@
     {
       "category": "Personality",
       "category_zh": "性格",
+      "name": "Sagius Philosophy Quotes",
+      "description": "Philosophy quotes in 5 languages with quote of the day, misattributions filtered",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://sagius.app/developers"
+    },
+    {
+      "category": "Personality",
+      "category_zh": "性格",
       "name": "Stoicism Quote",
       "description": "Quotes about Stoicism",
       "auth": "No",
@@ -19579,6 +19829,16 @@
       "https": "Yes",
       "cors": "No",
       "url": "https://api.voygr.tech/docs"
+    },
+    {
+      "category": "Phone",
+      "category_zh": "电话",
+      "name": "prefixkit Phone Lookup",
+      "description": "Country, number type, operator and region for any phone number from world numbering plans",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://prefixkit.com/api-docs/"
     },
     {
       "category": "Phone",
@@ -19923,6 +20183,16 @@
     {
       "category": "Photography",
       "category_zh": "摄影",
+      "name": "Profile Photo Specs",
+      "description": "Profile picture sizes, file limits and formats for 28 platforms and passports, with sources",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://narkis.ai/developers"
+    },
+    {
+      "category": "Photography",
+      "category_zh": "摄影",
       "name": "Readme typing SVG",
       "description": "Customizable typing and deleting text SVG",
       "auth": "No",
@@ -20019,6 +20289,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://unsplash.com/developers"
+    },
+    {
+      "category": "Photography",
+      "category_zh": "摄影",
+      "name": "Upscale Media",
+      "description": "Upscale photos and images up to 4x, rebuilding detail instead of stretching pixels",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://www.upscale-media.ai/api-docs"
     },
     {
       "category": "Photography",
@@ -20989,6 +21269,16 @@
       "https": "Yes",
       "cors": "No",
       "url": "https://github.com/polarspetroll/EscapeAPI"
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "name": "Fencer Intel",
+      "description": "Free merged CVE, GHSA and OSV feed, with RSS, JSON, and a lockfile or SBOM check",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://intel.fencer.dev/docs"
     },
     {
       "category": "Security",
@@ -23693,6 +23983,16 @@
     {
       "category": "Test Data",
       "category_zh": "测试数据",
+      "name": "Narkis Avatars",
+      "description": "Seedable placeholder avatars: realistic AI faces of people who don't exist, any size",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://narkis.ai/developers/avatars"
+    },
+    {
+      "category": "Test Data",
+      "category_zh": "测试数据",
       "name": "NovaFortix Dev",
       "description": "Zero-auth REST endpoints for mock user profiles, UUIDs and HTTP status codes",
       "auth": "No",
@@ -25733,6 +26033,16 @@
     {
       "category": "Vehicle",
       "category_zh": "车辆",
+      "name": "RevvedUpCars",
+      "description": "Monthly cost to own 440+ new US cars: loan, insurance, maintenance and fuel, ranked",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://revvedupcars.com/developers"
+    },
+    {
+      "category": "Vehicle",
+      "category_zh": "车辆",
       "name": "SalvageAlert",
       "description": "IAA, Copart and GovDeals salvage auction lots, VIN history and buyer-fee estimates",
       "auth": "apiKey",
@@ -26689,6 +26999,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://power.larc.nasa.gov/docs/"
+    },
+    {
+      "category": "Weather",
+      "category_zh": "天气",
+      "name": "Nimbo Weather",
+      "description": "Minute-by-minute rain nowcast for Europe, next 3 hours at 2 km",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://nimboweather.com/api"
     },
     {
       "category": "Weather",

@@ -356,5 +356,10 @@
   "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.": "修复那 5% 的缓慢问题。给它一个感觉很慢的命令：它分析运行，尝试在私有副本中进行更改，并通过差异和内存成本证明节省的时间。 CLI、MCP 服务器和编码代理插件。",
   "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9": "VODKA — skuza 的高性能 Windows D3D12 Xbox 系列兼容性层和桌面启动器。社区：https://fluxer.gg/KWtkSeP9",
   "Blazing fast mail. No bloat. A native email client written in Rust.": "邮件速度极快。没有浮肿。用 Rust 编写的本机电子邮件客户端。",
-  "Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.": "Claude Code 的自主渗透测试平台。 71 个 MCP 工具、双图架构、多实例协调、Web UI、记录代理和证据捕获。"
+  "Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.": "Claude Code 的自主渗透测试平台。 71 个 MCP 工具、双图架构、多实例协调、Web UI、记录代理和证据捕获。",
+  "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility": "适用于 NVIDIA GPU（Maxwell 到 Blackwell）的洁净室 Rust Linux 内核驱动程序，具有库存 580/620 CUDA、NVML、Vulkan 和 DRM/KMS 兼容性",
+  "0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.": "0.5 MB 原生远程桌面 (mac+win+linux/omachy)，超低延迟，黄油般流畅，基于 Tailscale 构建。",
+  "IKEA ALPSTUGA air quality sensor: settable temperature offset and all values over Wi-Fi via ESPHome, with a XIAO ESP32-C3 on the SEN63C I²C bus": "IKEA ALPSTUGA 空气质量传感器：可通过 ESPHome 通过 Wi-Fi 设置温度偏移和所有值，并在 SEN63C I²C 总线上使用 XIAO ESP32-C3",
+  "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.": "用于与本地 GGUF 模型聊天的便携式 Windows exe - 只需运行它，选择一个 .gguf 文件，通过本地主机获取浏览器聊天 UI。无需安装、无需云、无需 API 密钥。",
+  "Agentic ASPM, the open source Snyk alternative. A full security audit in one command": "Agentic ASPM，开源 Snyk 替代品。通过一个命令即可完成全面的安全审核"
 }
