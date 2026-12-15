@@ -361,5 +361,15 @@
   "0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.": "0.5 MB 原生远程桌面 (mac+win+linux/omachy)，超低延迟，黄油般流畅，基于 Tailscale 构建。",
   "IKEA ALPSTUGA air quality sensor: settable temperature offset and all values over Wi-Fi via ESPHome, with a XIAO ESP32-C3 on the SEN63C I²C bus": "IKEA ALPSTUGA 空气质量传感器：可通过 ESPHome 通过 Wi-Fi 设置温度偏移和所有值，并在 SEN63C I²C 总线上使用 XIAO ESP32-C3",
   "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.": "用于与本地 GGUF 模型聊天的便携式 Windows exe - 只需运行它，选择一个 .gguf 文件，通过本地主机获取浏览器聊天 UI。无需安装、无需云、无需 API 密钥。",
-  "Agentic ASPM, the open source Snyk alternative. A full security audit in one command": "Agentic ASPM，开源 Snyk 替代品。通过一个命令即可完成全面的安全审核"
+  "Agentic ASPM, the open source Snyk alternative. A full security audit in one command": "Agentic ASPM，开源 Snyk 替代品。通过一个命令即可完成全面的安全审核",
+  "Visual Studio Code, rebuilt in Rust": "Visual Studio Code，用 Rust 重建",
+  "Run multiple Claude Desktop accounts at the same time on Mac: separate sign-ins, one shared Claude Code setup, sessions that message across accounts, and a free menu bar item with live usage per account, account switching and one-click Claude updates. brew install jackson-cmd/tap/claude-multi-desktop": "在 Mac 上同时运行多个 Claude Desktop 帐户：单独登录、一个共享的 Claude Code 设置、跨帐户发送消息的会话以及每个帐户实时使用情况的免费菜单栏项目、帐户切换和一键式 Claude 更新。 brew install jackson-cmd/tap/claude-multi-desktop",
+  "Open Factory Spec is an open, declarative specification for building software factories.": "Open Factory Spec 是用于构建软件工厂的开放式声明性规范。",
+  "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 166 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 520k-app MCP.": "适用于 AI 代理的开源独立移动应用程序堆栈：300 多种 iOS UI 样式、100 个 60fps SwiftUI/Expo 动作、166 个付费专区、1,000 个 ASO 店面、814 个视频广告、预检 CLI 和 520k 应用程序 MCP。",
+  "Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents light up as they happen. Local only, in 8 languages.": "Claude Code 的地块地图：聊天旁边的实时地图，显示代理正在做什么。工具调用、模型步骤、挂钩、技能和子代理会在发生时亮起。仅本地化，支持 8 种语言。",
+  "Review code changes (without reviewing code)": "检查代码更改（不检查代码）",
+  "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.": "最快的远程桌面。 0.5 MB 本机主机（macOS · Windows · Omarchy），超低延迟，流畅，通过 Tailscale 和 LAN。",
+  "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.": "OpenAI Skydive 的排名第一的开源替代方案。说话，咔哒一声。适用于 macOS 的语音 + 屏幕代理，适用于任何型号。",
+  "Agent Zero Lite - the most efficient AI agent.": "Agent Zero Lite - 最高效的 AI 代理。",
+  "The best Rust port of Hermes Agent that runs without Python or Node.js": "Hermes Agent 的最佳 Rust 端口，无需 Python 或 Node.js 即可运行"
 }
