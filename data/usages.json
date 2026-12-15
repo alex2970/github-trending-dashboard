@@ -930,5 +930,13 @@
   "sresarehumantoo/ARTEX-CC": {
     "usage_zh": "Claude Code 自动化渗透测试并留存证据，面向安全与红队。",
     "inspiration_zh": "借鉴其 MCP 编排思路，做企业安全巡检自动扫描工具。"
+  },
+  "imxieyi/Kernarium": {
+    "usage_zh": "旧 iPhone 变 Linux/Android 实验机，折腾党专属",
+    "inspiration_zh": "可做 iOS 口袋开发板跑命令行，或作越狱沙盒模拟器卖点"
+  },
+  "tuct/alpstuga-esphome": {
+    "usage_zh": "IKEA ALPSTUGA 刷固件，Wi-Fi 读CO2校准",
+    "inspiration_zh": "XIAO ESP32-C3+SEN63C自制监测器接HA新风"
   }
 }
