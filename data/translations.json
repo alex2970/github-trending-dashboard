@@ -371,5 +371,6 @@
   "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.": "最快的远程桌面。 0.5 MB 本机主机（macOS · Windows · Omarchy），超低延迟，流畅，通过 Tailscale 和 LAN。",
   "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.": "OpenAI Skydive 的排名第一的开源替代方案。说话，咔哒一声。适用于 macOS 的语音 + 屏幕代理，适用于任何型号。",
   "Agent Zero Lite - the most efficient AI agent.": "Agent Zero Lite - 最高效的 AI 代理。",
-  "The best Rust port of Hermes Agent that runs without Python or Node.js": "Hermes Agent 的最佳 Rust 端口，无需 Python 或 Node.js 即可运行"
+  "The best Rust port of Hermes Agent that runs without Python or Node.js": "Hermes Agent 的最佳 Rust 端口，无需 Python 或 Node.js 即可运行",
+  "Open-source whiteboard AI tutor: it draws while it explains and the student can interrupt, like the on-screen drawings in OpenAI's Skydive, as an open protocol for teaching. Claude, Gemini & DeepSeek compared across 288 runs and 64 blind-reviewed boards.": "开源白板人工智能导师：它一边解释一边画画，学生可以打断，就像 OpenAI 的 Skydive 中的屏幕绘图一样，作为一种开放的教学协议。 Claude、Gemini 和 DeepSeek 对 288 次运行和 64 个盲审板进行了比较。"
 }
