@@ -938,5 +938,29 @@
   "tuct/alpstuga-esphome": {
     "usage_zh": "IKEA ALPSTUGA 刷固件，Wi-Fi 读CO2校准",
     "inspiration_zh": "XIAO ESP32-C3+SEN63C自制监测器接HA新风"
+  },
+  "StashDock/StashDock": {
+    "usage_zh": "集中管理常用链接、文件与提示词，AI 用户随取随用。",
+    "inspiration_zh": "可照做团队提示词库，或接 MCP 做收费 AI 上下文管理工具。"
+  },
+  "nimbra-mail/desktop": {
+    "usage_zh": "为多账号重度 Gmail 用户提供的桌面端快速收发邮件工具。",
+    "inspiration_zh": "借鉴 Rust＋GPUI 原生界面方案，做轻量极速的桌面付费订阅工具。"
+  },
+  "warpdotdev/open-factory-spec": {
+    "usage_zh": "适合想标准化 AI 编码智能体流水线的团队，用声明式规范定义软件工厂。",
+    "inspiration_zh": "可基于它做配置化的智能体构建平台，向团队提供工厂模板服务。"
+  },
+  "githubnext/projections": {
+    "usage_zh": "适合团队提交前快速可视化架构变更，不逐行看代码也能把关设计。",
+    "inspiration_zh": "可仿它做一个 PR 架构图生成器，按变更自动出图卖给中小团队。"
+  },
+  "agent0ai/a0lite": {
+    "usage_zh": "适合想在本地跑轻量 AI 代理、自动完成开发任务的程序员使用。",
+    "inspiration_zh": "可以拿它改造成自动写脚本、跑日常运维的小助手，或打包成付费代理服务。"
+  },
+  "MANMAY01-bug/local-llm-chat-ui": {
+    "usage_zh": "Windows 离线本地大模型聊天，双击 exe 即用，免安装联网。",
+    "inspiration_zh": "可打包为内网知识问答工具售予无外网单位，或作便携 AI 客服包。"
   }
 }
