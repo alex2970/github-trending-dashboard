@@ -962,5 +962,13 @@
   "MANMAY01-bug/local-llm-chat-ui": {
     "usage_zh": "Windows 离线本地大模型聊天，双击 exe 即用，免安装联网。",
     "inspiration_zh": "可打包为内网知识问答工具售予无外网单位，或作便携 AI 客服包。"
+  },
+  "walidboulanouar/freefall": {
+    "usage_zh": "适合 macOS 用户用语音指挥电脑自动操作屏幕，兼容任意大模型。",
+    "inspiration_zh": "可套壳做成客服自动填单或长辈语音助手，按次订阅收费。"
+  },
+  "rokartur/rscode": {
+    "usage_zh": "适合嫌 VS Code 太重、想省内存的 Rust 开发者尝鲜。",
+    "inspiration_zh": "可基于它定制自己的轻量编辑器，或借鉴其重构思路改造大型应用。"
   }
 }
