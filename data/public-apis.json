@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-17 16:11 CST",
+  "fetched_at": "2026-12-18 15:54 CST",
   "source": "https://raw.githubusercontent.com/public-apis/public-apis/master/README.md",
-  "count": 2701,
+  "count": 2729,
   "categories": [
     {
       "name": "Animals",
       "name_zh": "动物",
-      "count": 25
+      "count": 26
     },
     {
       "name": "Anime",
@@ -21,7 +21,7 @@
     {
       "name": "Art & Design",
       "name_zh": "艺术与设计",
-      "count": 39
+      "count": 40
     },
     {
       "name": "Authentication & Authorization",
@@ -36,12 +36,12 @@
     {
       "name": "Books",
       "name_zh": "书籍",
-      "count": 37
+      "count": 43
     },
     {
       "name": "Business",
       "name_zh": "商业",
-      "count": 64
+      "count": 65
     },
     {
       "name": "Calendar",
@@ -51,7 +51,7 @@
     {
       "name": "Cloud Storage & File Sharing",
       "name_zh": "云存储与文件共享",
-      "count": 20
+      "count": 21
     },
     {
       "name": "Continuous Integration",
@@ -76,7 +76,7 @@
     {
       "name": "Development",
       "name_zh": "开发",
-      "count": 274
+      "count": 275
     },
     {
       "name": "Dictionaries",
@@ -86,7 +86,7 @@
     {
       "name": "Documents & Productivity",
       "name_zh": "文档与效率",
-      "count": 73
+      "count": 74
     },
     {
       "name": "Email",
@@ -111,7 +111,7 @@
     {
       "name": "Finance",
       "name_zh": "金融",
-      "count": 132
+      "count": 134
     },
     {
       "name": "Food & Drink",
@@ -121,12 +121,12 @@
     {
       "name": "Games & Comics",
       "name_zh": "游戏与漫画",
-      "count": 129
+      "count": 131
     },
     {
       "name": "Geocoding",
       "name_zh": "地理编码",
-      "count": 130
+      "count": 131
     },
     {
       "name": "Government",
@@ -146,7 +146,7 @@
     {
       "name": "Machine Learning",
       "name_zh": "机器学习",
-      "count": 73
+      "count": 75
     },
     {
       "name": "Music",
@@ -161,7 +161,7 @@
     {
       "name": "Open Data",
       "name_zh": "开放数据",
-      "count": 109
+      "count": 112
     },
     {
       "name": "Open Source Projects",
@@ -196,12 +196,12 @@
     {
       "name": "Science & Math",
       "name_zh": "科学与数学",
-      "count": 64
+      "count": 65
     },
     {
       "name": "Security",
       "name_zh": "安全",
-      "count": 77
+      "count": 78
     },
     {
       "name": "Shopping",
@@ -211,12 +211,12 @@
     {
       "name": "Social",
       "name_zh": "社交",
-      "count": 71
+      "count": 72
     },
     {
       "name": "Sports & Fitness",
       "name_zh": "运动健身",
-      "count": 85
+      "count": 86
     },
     {
       "name": "Test Data",
@@ -236,7 +236,7 @@
     {
       "name": "Transportation",
       "name_zh": "交通",
-      "count": 109
+      "count": 110
     },
     {
       "name": "URL Shorteners",
@@ -246,7 +246,7 @@
     {
       "name": "Vehicle",
       "name_zh": "车辆",
-      "count": 25
+      "count": 26
     },
     {
       "name": "Video",
@@ -419,6 +419,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://github.com/movebank/movebank-api-doc"
+    },
+    {
+      "category": "Animals",
+      "category_zh": "动物",
+      "name": "Pet Import Guide",
+      "description": "Pet import rules for 350 routes, checked against official sources",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://petimportguide.com/api/"
     },
     {
       "category": "Animals",
@@ -1133,6 +1143,16 @@
     {
       "category": "Art & Design",
       "category_zh": "艺术与设计",
+      "name": "Internet Aesthetics",
+      "description": "168 named visual styles with palettes, fonts, rules and credited references to real websites",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://internetaesthetics.com/agents/#files"
+    },
+    {
+      "category": "Art & Design",
+      "category_zh": "艺术与设计",
       "name": "JamFrame",
       "description": "Fill your design templates with data to render images, carousels, PDFs and MP4 videos",
       "auth": "apiKey",
@@ -1643,6 +1663,16 @@
     {
       "category": "Books",
       "category_zh": "书籍",
+      "name": "Atharvaveda",
+      "description": "Shaunaka Samhita in Sanskrit by kanda, sukta and mantra",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://vedicscriptures.github.io/docs/atharvaveda/"
+    },
+    {
+      "category": "Books",
+      "category_zh": "书籍",
       "name": "Bayan",
       "description": "Arabic Islamic encyclopedia: hadith with grades and takhrij, Quran with tafsir, narrators",
       "auth": "No",
@@ -1903,6 +1933,16 @@
     {
       "category": "Books",
       "category_zh": "书籍",
+      "name": "Ramayana",
+      "description": "Verses of Valmiki's Ramayana with Sanskrit text, transliteration and translations",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://bitwisebro.github.io/ramayana-api/"
+    },
+    {
+      "category": "Books",
+      "category_zh": "书籍",
       "name": "Readark",
       "description": "Dark romance books with spice and darkness ratings, subgenres, tropes and authors",
       "auth": "No",
@@ -1913,12 +1953,32 @@
     {
       "category": "Books",
       "category_zh": "书籍",
+      "name": "Rigveda",
+      "description": "Accented Sanskrit hymns by mandala, sukta and mantra",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://vedicscriptures.github.io/docs/rigveda/"
+    },
+    {
+      "category": "Books",
+      "category_zh": "书籍",
       "name": "Runyankole Bible",
       "description": "Free REST API for the Runyankore-Rukiga Bible — 66 books, 31106 verses",
       "auth": "No",
       "https": "Yes",
       "cors": "Yes",
       "url": "https://runyankole-bible-api.vercel.app"
+    },
+    {
+      "category": "Books",
+      "category_zh": "书籍",
+      "name": "Samaveda",
+      "description": "Kauthuma Samhita in Sanskrit with Sama accents and continuous mantra numbering",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://vedicscriptures.github.io/docs/samaveda/"
     },
     {
       "category": "Books",
@@ -1953,6 +2013,16 @@
     {
       "category": "Books",
       "category_zh": "书籍",
+      "name": "Upanishads",
+      "description": "Isha, Kena and Katha Upanishads in Sanskrit with numbered mantras and invocations",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://vedicscriptures.github.io/docs/upanishads/"
+    },
+    {
+      "category": "Books",
+      "category_zh": "书籍",
       "name": "Urantia Papers",
       "description": "Full-text + semantic search across the Urantia Papers, with audio narration, entities, translations",
       "auth": "No",
@@ -1979,6 +2049,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://wolnelektury.pl/api/"
+    },
+    {
+      "category": "Books",
+      "category_zh": "书籍",
+      "name": "Yajurveda",
+      "description": "Madhyandina Vajasaneyi Samhita in Sanskrit by adhyaya and mantra",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://vedicscriptures.github.io/docs/yajurveda/"
     },
     {
       "category": "Business",
@@ -2249,6 +2329,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://kontragentpro.ru/api/v2/docs"
+    },
+    {
+      "category": "Business",
+      "category_zh": "商业",
+      "name": "Lansary",
+      "description": "Company intelligence on 328,886 companies in 29 sectors: dossiers, events, contracts, screening",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://lansary.com/agents/"
     },
     {
       "category": "Business",
@@ -3039,6 +3129,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://gyazo.com/api/docs"
+    },
+    {
+      "category": "Cloud Storage & File Sharing",
+      "category_zh": "云存储与文件共享",
+      "name": "imagg.cc",
+      "description": "Image hosting with direct image links and a free API key",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://imagg.cc/api/"
     },
     {
       "category": "Cloud Storage & File Sharing",
@@ -7213,6 +7313,16 @@
     {
       "category": "Development",
       "category_zh": "开发",
+      "name": "SerpWiz",
+      "description": "Google Search and Google Maps results as JSON, up to 200 places per Maps query",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://serpwiz.com/docs"
+    },
+    {
+      "category": "Development",
+      "category_zh": "开发",
       "name": "Shareglint",
       "description": "Open Graph and social images from HTML/CSS templates, page screenshots, GIF and MP4; free tier",
       "auth": "apiKey",
@@ -8613,6 +8723,16 @@
     {
       "category": "Documents & Productivity",
       "category_zh": "文档与效率",
+      "name": "Yople",
+      "description": "Retrieve workflow steps, responsible roles and approval gates as JSON",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://yople.org/agents"
+    },
+    {
+      "category": "Documents & Productivity",
+      "category_zh": "文档与效率",
       "name": "Zube",
       "description": "Full stack project management",
       "auth": "OAuth",
@@ -9943,6 +10063,16 @@
     {
       "category": "Finance",
       "category_zh": "金融",
+      "name": "AwardClaw",
+      "description": "US credit card welcome offer history, live transfer bonuses, bonuses since 2016, transfer partners",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://www.awardclaw.com/mcp"
+    },
+    {
+      "category": "Finance",
+      "category_zh": "金融",
       "name": "Banco do Brasil",
       "description": "All Banco do Brasil financial transaction APIs",
       "auth": "OAuth",
@@ -9989,6 +10119,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://www.billplz.com/api"
+    },
+    {
+      "category": "Finance",
+      "category_zh": "金融",
+      "name": "BinAPI24",
+      "description": "BIN lookup: issuing bank, country, brand, card type and prepaid flag from the first 6 to 8 digits",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://binapi24.com/"
     },
     {
       "category": "Finance",
@@ -11643,6 +11783,16 @@
     {
       "category": "Games & Comics",
       "category_zh": "游戏与漫画",
+      "name": "API Skins",
+      "description": "CS2 skin prices across marketplaces, buy orders, sales, item data, inventories and a 3D skin viewer",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://apiskins.com/api-docs"
+    },
+    {
+      "category": "Games & Comics",
+      "category_zh": "游戏与漫画",
       "name": "Astroworld",
       "description": "Free Minecraft data: mobs, biomes, items, enchantments, structures, commands, versions, achievements, trades",
       "auth": "No",
@@ -11709,6 +11859,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://www.bugsnaxapi.com/"
+    },
+    {
+      "category": "Games & Comics",
+      "category_zh": "游戏与漫画",
+      "name": "CagePixel",
+      "description": "Daily and practice puzzle library: Killer Sudoku, Jigsaw Sudoku and Nonogram, with solutions",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://cagepixel.com/api/"
     },
     {
       "category": "Games & Comics",
@@ -13699,6 +13859,16 @@
       "https": "Yes",
       "cors": "No",
       "url": "https://developer.mapquest.com/"
+    },
+    {
+      "category": "Geocoding",
+      "category_zh": "地理编码",
+      "name": "Mapricot",
+      "description": "Geocoding, places, routing, and IP geolocation, with 250,000 free requests every 30 days",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://mapricot.com/docs/"
     },
     {
       "category": "Geocoding",
@@ -17133,6 +17303,16 @@
     {
       "category": "Machine Learning",
       "category_zh": "机器学习",
+      "name": "LLM Latency Tracker",
+      "description": "Measured latency, time to first token and uptime of 40+ AI inference APIs, by region",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://llmlatency.dev/data"
+    },
+    {
+      "category": "Machine Learning",
+      "category_zh": "机器学习",
       "name": "LLMTR",
       "description": "OpenAI-compatible gateway to many LLM providers, including some free models",
       "auth": "apiKey",
@@ -17479,6 +17659,16 @@
       "https": "Yes",
       "cors": "No",
       "url": "https://voxell.ai/docs/#forge"
+    },
+    {
+      "category": "Machine Learning",
+      "category_zh": "机器学习",
+      "name": "WantPrompt",
+      "description": "110 free AI prompts, 13 AI tools, 16 dev utilities via agent API and MCP",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://wantprompt.com"
     },
     {
       "category": "Machine Learning",
@@ -18293,6 +18483,16 @@
     {
       "category": "Open Data",
       "category_zh": "开放数据",
+      "name": "AustinsDomain",
+      "description": "Read-only JSON feeds for AI agents: live TV listings, AI service status, site changes",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://austinsdomain.com/api/v1/"
+    },
+    {
+      "category": "Open Data",
+      "category_zh": "开放数据",
       "name": "Band Atlas",
       "description": "Cellular IoT bands, 2G/3G sunsets and device compatibility for 46 countries",
       "auth": "No",
@@ -18943,6 +19143,16 @@
     {
       "category": "Open Data",
       "category_zh": "开放数据",
+      "name": "Prosto Tools",
+      "description": "Live internet and service outage status in Russia",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://tools.prostoi.net/en/api"
+    },
+    {
+      "category": "Open Data",
+      "category_zh": "开放数据",
       "name": "PublicDataHub",
       "description": "US public schools, hospitals and federal agency budgets as JSON/CSV, with provenance",
       "auth": "No",
@@ -18989,6 +19199,16 @@
       "https": "Yes",
       "cors": "No",
       "url": "https://api.registrum.co.uk/docs"
+    },
+    {
+      "category": "Open Data",
+      "category_zh": "开放数据",
+      "name": "repairinfo",
+      "description": "Repairability class, update years and spare parts of phones, laptops and appliances from EU EPREL",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://www.repairinfo.app/en/data-and-api/"
     },
     {
       "category": "Open Data",
@@ -20473,6 +20693,16 @@
     {
       "category": "Science & Math",
       "category_zh": "科学与数学",
+      "name": "CosmoDex",
+      "description": "Galaxies, star systems, planets and moons with sizes, distances, atmospheres and sources",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://cosmodex.nuttakul-sv.workers.dev/"
+    },
+    {
+      "category": "Science & Math",
+      "category_zh": "科学与数学",
       "name": "CycleCalcs",
       "description": "Interpreted astronomy: sun and moon times, moon phases, planets, eclipses, seasons",
       "auth": "No",
@@ -21629,6 +21859,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://sealedrose.com/verify-video"
+    },
+    {
+      "category": "Security",
+      "category_zh": "安全",
+      "name": "SecureXcel",
+      "description": "DMARC, SPF, MX, MTA-STS, TLS-RPT, BIMI, security.txt and TLS certificate checks for a domain",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://securexcel.com/api"
     },
     {
       "category": "Security",
@@ -22893,6 +23133,16 @@
     {
       "category": "Social",
       "category_zh": "社交",
+      "name": "UseNadia",
+      "description": "Schedule and publish posts to Instagram, Facebook, TikTok, YouTube, Pinterest, LinkedIn, X and more",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://usenadia.com/docs/public-api/introduction"
+    },
+    {
+      "category": "Social",
+      "category_zh": "社交",
       "name": "vk",
       "description": "Read and write vk data",
       "auth": "OAuth",
@@ -23219,6 +23469,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://football-api.yuvron.online/reference"
+    },
+    {
+      "category": "Sports & Fitness",
+      "category_zh": "运动健身",
+      "name": "Football Odds",
+      "description": "Real-time 1X2, Asian handicap and totals odds from 10 bookmaker feeds, with value bets and arbitrage",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://footballoddsapi.com/#docs"
     },
     {
       "category": "Sports & Fitness",
@@ -25133,6 +25393,16 @@
     {
       "category": "Transportation",
       "category_zh": "交通",
+      "name": "The Dwell",
+      "description": "US port congestion: vessels waiting, container and rail dwell, port volumes and imports",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://the-dwell.com/api"
+    },
+    {
+      "category": "Transportation",
+      "category_zh": "交通",
       "name": "TieredTravel",
       "description": "Daily travel costs at budget, mid-range and luxury for 100 cities, plus walking routes",
       "auth": "No",
@@ -25969,6 +26239,16 @@
       "https": "Yes",
       "cors": "No",
       "url": "https://developer.mercedes-benz.com/apis"
+    },
+    {
+      "category": "Vehicle",
+      "category_zh": "车辆",
+      "name": "Motor Yearbook",
+      "description": "Free US vehicle data: recalls, owner complaints, crash ratings, fuel economy and EV charging costs",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://motoryearbook.com/developers"
     },
     {
       "category": "Vehicle",
