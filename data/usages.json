@@ -970,5 +970,17 @@
   "rokartur/rscode": {
     "usage_zh": "适合嫌 VS Code 太重、想省内存的 Rust 开发者尝鲜。",
     "inspiration_zh": "可基于它定制自己的轻量编辑器，或借鉴其重构思路改造大型应用。"
+  },
+  "LewisOrton/tailremote": {
+    "usage_zh": "适合在局域网或 Tailscale 内低延迟远控自己电脑的人。",
+    "inspiration_zh": "可作家用主机轻量远控入口，或打包成远程协助小工具给运维接单。"
+  },
+  "trycarlos/carlos": {
+    "usage_zh": "适合想在旧安卓手机上跑轻量系统、把网页应用当原生 App 用的用户。",
+    "inspiration_zh": "可把闲置手机刷成网页应用终端，做个二手手机改造或垂直场景定制系统售卖。"
+  },
+  "CybeDefend/cybedefend": {
+    "usage_zh": "研发团队可在 CI 一键扫描依赖漏洞并获修复建议",
+    "inspiration_zh": "借鉴其审计思路，做仓库定时安全巡检工具或托管服务"
   }
 }
