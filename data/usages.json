@@ -982,5 +982,21 @@
   "CybeDefend/cybedefend": {
     "usage_zh": "研发团队可在 CI 一键扫描依赖漏洞并获修复建议",
     "inspiration_zh": "借鉴其审计思路，做仓库定时安全巡检工具或托管服务"
+  },
+  "TixXin/Fuyu": {
+    "usage_zh": "为同时用多个聊天工具的桌面用户，把消息提醒集中到刘海动态岛。",
+    "inspiration_zh": "借鉴刘海动态岛思路，做桌面消息聚合挂件或企业审批提醒工具。"
+  },
+  "saadkamal/opensky": {
+    "usage_zh": "适合想用语音或文字命令操控电脑的开发者与效率用户，跨平台可用。",
+    "inspiration_zh": "可基于它做定制语音助手，替客户搭自动化桌面代理服务变现。"
+  },
+  "NBrangerF/China-Textbook-New": {
+    "usage_zh": "按年级学科版本快速下载一至九年级教材PDF，助力备课预习打印。",
+    "inspiration_zh": "可做学科组合PDF教辅站，或打包年级合集的离线学习App。"
+  },
+  "Alejandros17487/ai-jailbreaks": {
+    "usage_zh": "适合 AI 安全研究和红队测试人员，用于检测大模型系统提示的防护强度。",
+    "inspiration_zh": "可做一个模型防护评测小工具，批量跑越狱用例并输出安全评分报告。"
   }
 }
