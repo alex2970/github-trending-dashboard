@@ -998,5 +998,25 @@
   "Alejandros17487/ai-jailbreaks": {
     "usage_zh": "适合 AI 安全研究和红队测试人员，用于检测大模型系统提示的防护强度。",
     "inspiration_zh": "可做一个模型防护评测小工具，批量跑越狱用例并输出安全评分报告。"
+  },
+  "alexeyw/lot-map": {
+    "usage_zh": "为Claude Code用户提供实时面板，直观展示代理每步动作。",
+    "inspiration_zh": "可套用此思路为其他AI代理做监控面板，售卖或开源涨星。"
+  },
+  "allswebtech/hoprig": {
+    "usage_zh": "适合想让 AI 编程助手常驻服务器或手机上远程管理项目的人",
+    "inspiration_zh": "可搭团队统一的 AI 编码中控台，或做代管部署的付费服务"
+  },
+  "lynote-ai/ai-study-agent": {
+    "usage_zh": "适合给学习类AI助手加权限管控，防止学生索要答案或篡改记录",
+    "inspiration_zh": "可借鉴表驱动权限思路，给自己的Agent技能做越权请求测试集"
+  },
+  "zuhairhalawa/AdvisoryGuard": {
+    "usage_zh": "适合安全团队在发布 OSV/CVSS 公告前校验元数据，防误改丢数据。",
+    "inspiration_zh": "可借鉴其 diff 校验思路，做各类配置或文档发布前的防呆检查小工具。"
+  },
+  "Exploit-Garbage/Plumb": {
+    "usage_zh": "适合授权环境下对自托管闭源软件做 0day 挖掘与 RCE 验证。",
+    "inspiration_zh": "借鉴其多代理架构，做私有服务自动化渗透与赏金挖掘工具。"
   }
 }
