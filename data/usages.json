@@ -1018,5 +1018,9 @@
   "Exploit-Garbage/Plumb": {
     "usage_zh": "适合授权环境下对自托管闭源软件做 0day 挖掘与 RCE 验证。",
     "inspiration_zh": "借鉴其多代理架构，做私有服务自动化渗透与赏金挖掘工具。"
+  },
+  "Ebony-Vinyl/dsh-our-free-model": {
+    "usage_zh": "想在AI客户端免费用Kimi、DeepSeek等模型的开发者",
+    "inspiration_zh": "借路由网关思路做多模型聚合工具，统一管理免费额度省API开支"
   }
 }
