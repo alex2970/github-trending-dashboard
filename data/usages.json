@@ -1022,5 +1022,45 @@
   "Ebony-Vinyl/dsh-our-free-model": {
     "usage_zh": "想在AI客户端免费用Kimi、DeepSeek等模型的开发者",
     "inspiration_zh": "借路由网关思路做多模型聚合工具，统一管理免费额度省API开支"
+  },
+  "jackwener/Kaze": {
+    "usage_zh": "适合 macOS 用户浏览网页，AI 代理在标签页内协助任务。",
+    "inspiration_zh": "借鉴其内嵌代理思路，为自家 Web 工具加标签页 AI 助手收费。"
+  },
+  "stencil-hq/tern": {
+    "usage_zh": "适合远程开发与 AI 编程的开发者，一终端管理本地与云端工作区。",
+    "inspiration_zh": "借鉴GPU渲染与远程会话，做团队自托管web终端按席位收费。"
+  },
+  "chen9965/shift": {
+    "usage_zh": "适合需要在多分支并行尝试不同修法、靠测试对比择优的编码团队",
+    "inspiration_zh": "可改造为接单跑批量修复任务的自动补丁竞赛服务，按结果收费"
+  },
+  "lymvista/DeskDive": {
+    "usage_zh": "适合需要在桌面上低延迟截屏并接入本地或云端大模型的用户。",
+    "inspiration_zh": "可做桌面操作助手，自动识别截屏内容并调用 MCP 工具完成任务。"
+  },
+  "elvin-li/xiaomihub": {
+    "usage_zh": "适合为小米智能家居部署低功耗备网关，断电自动接管。",
+    "inspiration_zh": "刷进闲置主机或 ESP32 做全屋本地控制盒子，卖给玩家。"
+  },
+  "emrealtindag/ai-path": {
+    "usage_zh": "适合想不依赖框架、亲手实现视觉与控制算法的 AI 学习者",
+    "inspiration_zh": "可仿照它做零依赖的教学型小车巡线或目标追踪小工具"
+  },
+  "givemotion/givemotion": {
+    "usage_zh": "适合 Claude Code 开发者的动态图形动画 MP4 生成工具",
+    "inspiration_zh": "做命令行短视频工具，为自媒体批量定制动画变现"
+  },
+  "clipy-recorder/codex-screen-recorder": {
+    "usage_zh": "调试时给 Codex 录屏看现场，让 AI 亲自盯着屏幕帮你排查",
+    "inspiration_zh": "给 AI 编程助手加录屏观察通道，做收费的远程 AI 代看服务"
+  },
+  "yungSNAT/reformed-agent": {
+    "usage_zh": "适合在无 Python 环境设备部署 Agent 的开发者",
+    "inspiration_zh": "可借鉴其思路把 Agent 工具链打包成单二进制发行版"
+  },
+  "zuhairhalawa/idorbite": {
+    "usage_zh": "Node/TS 后端接口授权自检，审计排查漏鉴权 API。",
+    "inspiration_zh": "接入 CI 提交即扫 IDOR，向中小团队提供付费安全报告。"
   }
 }
