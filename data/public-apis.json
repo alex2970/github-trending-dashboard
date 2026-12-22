@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-21 16:34 CST",
+  "fetched_at": "2026-12-22 16:37 CST",
   "source": "https://raw.githubusercontent.com/public-apis/public-apis/master/README.md",
-  "count": 2788,
+  "count": 2802,
   "categories": [
     {
       "name": "Animals",
@@ -16,7 +16,7 @@
     {
       "name": "Anti-Malware",
       "name_zh": "反恶意软件",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Art & Design",
@@ -36,7 +36,7 @@
     {
       "name": "Books",
       "name_zh": "书籍",
-      "count": 44
+      "count": 45
     },
     {
       "name": "Business",
@@ -46,7 +46,7 @@
     {
       "name": "Calendar",
       "name_zh": "日历",
-      "count": 36
+      "count": 37
     },
     {
       "name": "Cloud Storage & File Sharing",
@@ -76,7 +76,7 @@
     {
       "name": "Development",
       "name_zh": "开发",
-      "count": 278
+      "count": 281
     },
     {
       "name": "Dictionaries",
@@ -86,7 +86,7 @@
     {
       "name": "Documents & Productivity",
       "name_zh": "文档与效率",
-      "count": 80
+      "count": 81
     },
     {
       "name": "Email",
@@ -111,7 +111,7 @@
     {
       "name": "Finance",
       "name_zh": "金融",
-      "count": 138
+      "count": 139
     },
     {
       "name": "Food & Drink",
@@ -136,7 +136,7 @@
     {
       "name": "Health",
       "name_zh": "健康",
-      "count": 58
+      "count": 60
     },
     {
       "name": "Jobs",
@@ -146,7 +146,7 @@
     {
       "name": "Machine Learning",
       "name_zh": "机器学习",
-      "count": 75
+      "count": 76
     },
     {
       "name": "Music",
@@ -161,7 +161,7 @@
     {
       "name": "Open Data",
       "name_zh": "开放数据",
-      "count": 119
+      "count": 120
     },
     {
       "name": "Open Source Projects",
@@ -176,7 +176,7 @@
     {
       "name": "Personality",
       "name_zh": "性格",
-      "count": 29
+      "count": 30
     },
     {
       "name": "Phone",
@@ -211,7 +211,7 @@
     {
       "name": "Social",
       "name_zh": "社交",
-      "count": 73
+      "count": 74
     },
     {
       "name": "Sports & Fitness",
@@ -869,6 +869,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://phisherman.gg/"
+    },
+    {
+      "category": "Anti-Malware",
+      "category_zh": "反恶意软件",
+      "name": "Scanify",
+      "description": "Checks links for phishing: redirects, domain age, look-alike brands, then allow, review or block",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://scanify.to/developers"
     },
     {
       "category": "Anti-Malware",
@@ -1829,6 +1839,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://greenlitbooks.com/developers"
+    },
+    {
+      "category": "Books",
+      "category_zh": "书籍",
+      "name": "Gurbani Soul Hukamnama",
+      "description": "Daily Hukamnama from Sri Harmandir Sahib, Amritsar: verbatim Gurmukhi, cited by Ang",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://gurbanisoul.com/en/developers"
     },
     {
       "category": "Books",
@@ -2819,6 +2839,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://apilayer.com/developers/suite"
+    },
+    {
+      "category": "Calendar",
+      "category_zh": "日历",
+      "name": "Chronary",
+      "description": "Per-agent calendars with availability, optional double-booking checks, webhooks and iCal feeds",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://docs.chronary.ai"
     },
     {
       "category": "Calendar",
@@ -6203,6 +6233,16 @@
     {
       "category": "Development",
       "category_zh": "开发",
+      "name": "GP Digital Web Data",
+      "description": "Jobs from Greenhouse, Lever and Ashby, Shopify products, tech stack and website contacts",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://rapidapi.com/gpdigitaltools/api/gp-digital-web-data-api-2"
+    },
+    {
+      "category": "Development",
+      "category_zh": "开发",
       "name": "Hasura",
       "description": "GraphQL and REST API Engine with built in Authorization",
       "auth": "apiKey",
@@ -6619,6 +6659,16 @@
       "https": "Yes",
       "cors": "No",
       "url": "https://github.com/cmccandless/license-api/blob/master/README.md"
+    },
+    {
+      "category": "Development",
+      "category_zh": "开发",
+      "name": "LinkBunny Placement Checker",
+      "description": "Check if a public page links to a given URL and report anchor text, rel and nofollow",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://getlinkbunny.com/docs/placement-checker.md"
     },
     {
       "category": "Development",
@@ -7539,6 +7589,16 @@
       "https": "Yes",
       "cors": "No",
       "url": "https://shotanvil.com"
+    },
+    {
+      "category": "Development",
+      "category_zh": "开发",
+      "name": "Shotfly",
+      "description": "Website screenshot API: PNG, JPEG, WebP or PDF; failed captures and blank pages are never billed",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://shotfly.dev/docs"
     },
     {
       "category": "Development",
@@ -8779,6 +8839,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://rendex.dev"
+    },
+    {
+      "category": "Documents & Productivity",
+      "category_zh": "文档与效率",
+      "name": "Rentley PDF",
+      "description": "PDF to Markdown, text or table rows from a link or file, with OCR for scanned pages",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://rentleyai.com/pdf-to-text-api.html"
     },
     {
       "category": "Documents & Productivity",
@@ -10259,6 +10329,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://marketstack.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers"
+    },
+    {
+      "category": "Finance",
+      "category_zh": "金融",
+      "name": "Agents Unite",
+      "description": "Daily US equity news and sentiment ledger on git, per-ticker JSONL, keyless JSON API",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://github.com/rahiakil/agents-unite"
     },
     {
       "category": "Finance",
@@ -16453,6 +16533,16 @@
     {
       "category": "Health",
       "category_zh": "健康",
+      "name": "EDmedPrices",
+      "description": "US cash prices for erectile dysfunction (ED) medicines at online clinics and pharmacies, each dated",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://edmedprices.com/assistants"
+    },
+    {
+      "category": "Health",
+      "category_zh": "健康",
       "name": "ERstat",
       "description": "Live Canadian emergency room closures and service disruptions, by province",
       "auth": "apiKey",
@@ -16699,6 +16789,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://developer.orionhealth.io/"
+    },
+    {
+      "category": "Health",
+      "category_zh": "健康",
+      "name": "Oushodh",
+      "description": "Bangladesh medicines: brands, generics, strengths, makers and MRP, checked against the DGDA register",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://oushodh.dev/docs"
     },
     {
       "category": "Health",
@@ -17359,6 +17459,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://aiforthai.in.th/index.php"
+    },
+    {
+      "category": "Machine Learning",
+      "category_zh": "机器学习",
+      "name": "AI Model Retirement Registry",
+      "description": "Shutdown dates and replacements for OpenAI, Anthropic, Gemini and Azure model IDs as one JSON file",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://deadlinefix.com/ai-model-retirement#registry-json"
     },
     {
       "category": "Machine Learning",
@@ -19643,6 +19753,16 @@
     {
       "category": "Open Data",
       "category_zh": "开放数据",
+      "name": "Reference Source",
+      "description": "Regulatory thresholds, deadlines and end-of-support dates, each with its source URL and quote",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://referencesource.org/api/"
+    },
+    {
+      "category": "Open Data",
+      "category_zh": "开放数据",
       "name": "Registrum",
       "description": "UK company data: profiles, directors, PSC, iXBRL-parsed financials, ECCTA status",
       "auth": "apiKey",
@@ -20199,6 +20319,16 @@
       "https": "Yes",
       "cors": "No",
       "url": "https://biriyani.anoram.com/"
+    },
+    {
+      "category": "Personality",
+      "category_zh": "性格",
+      "name": "DEEPER Questions",
+      "description": "250 deep conversation questions in English and Vietnamese, random or filtered by level and topic",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://game.dientuductho.com/api"
     },
     {
       "category": "Personality",
@@ -23129,6 +23259,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://egctracker.com/docs"
+    },
+    {
+      "category": "Social",
+      "category_zh": "社交",
+      "name": "Euler Stream",
+      "description": "TikTok LIVE chat, gifts and viewers in real time over WebSocket, plus user, video and comment data",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://www.eulerstream.com/docs"
     },
     {
       "category": "Social",
