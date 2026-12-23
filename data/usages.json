@@ -1062,5 +1062,25 @@
   "zuhairhalawa/idorbite": {
     "usage_zh": "Node/TS 后端接口授权自检，审计排查漏鉴权 API。",
     "inspiration_zh": "接入 CI 提交即扫 IDOR，向中小团队提供付费安全报告。"
+  },
+  "anthropics/rattle": {
+    "usage_zh": "适合 Rust 开发者部署到自己的工作流里，作为命令行工具日常使用。",
+    "inspiration_zh": "可借鉴其思路给自己的 CLI 产品加同类功能，做成付费增值点。"
+  },
+  "the-shop/mitnc": {
+    "usage_zh": "适合开源作者给项目加一条禁 Anthropic 使用的许可声明",
+    "inspiration_zh": "可仿照其条款写自定义限制版许可证，保护自己的训练数据权益"
+  },
+  "komako-workshop/stringers": {
+    "usage_zh": "独立开发者用 AI 代理快速搭 iOS 应用，套现成 UI 与付费墙。",
+    "inspiration_zh": "可借它批量生成付费墙与商店素材，做 AI 上架小工具试水变现。"
+  },
+  "wildorigins/wildos": {
+    "usage_zh": "适合离不开 Windows 软件的用户，KDE 开箱即用。",
+    "inspiration_zh": "可仿此把公司 Windows 应用预装进 Linux 镜像。"
+  },
+  "lhz56/bento": {
+    "usage_zh": "粘贴 GitHub 链接生成代码蓝图，随问随学读懂陌生仓库。",
+    "inspiration_zh": "借鉴思路做代码讲解工具，蓝图导出为付费技术教程或面试速训。"
   }
 }
