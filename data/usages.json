@@ -1082,5 +1082,29 @@
   "lhz56/bento": {
     "usage_zh": "粘贴 GitHub 链接生成代码蓝图，随问随学读懂陌生仓库。",
     "inspiration_zh": "借鉴思路做代码讲解工具，蓝图导出为付费技术教程或面试速训。"
+  },
+  "qybaihe/botark": {
+    "usage_zh": "适合同时订阅多个 AI 服务的用户，在桌面端统一管理和使用各家代理。",
+    "inspiration_zh": "可仿照它做一个聚合常用 AI 助手的桌面工具，统一入口和快捷切换。"
+  },
+  "rustyardorg/rustyard": {
+    "usage_zh": "为 Rust 桌面应用提供商店、CLI、API 一体发布。",
+    "inspiration_zh": "借 MCP 思路，给工具链做 AI 代理自动安装更新的商店。"
+  },
+  "Cam396/ProjectMalum": {
+    "usage_zh": "想在树莓派5裸机跑macOS、玩Xcode和Metal的人",
+    "inspiration_zh": "树莓派5变身低成本便携macOS机，跑Xcode当备用机"
+  },
+  "Zen-Labs-Corp/hatamoto": {
+    "usage_zh": "适合自建博客/企业站的开发者，Go 自托管，插件签名更安全。",
+    "inspiration_zh": "快速搭付费会员站或企业官网，用内置 AI 分析变现。"
+  },
+  "mannietech15/system-design-mastery": {
+    "usage_zh": "后端面试者用可运行 Python 代码吃透限流、Raft 等概念",
+    "inspiration_zh": "仿照做中文面试刷题工具，配 Anki 卡片与小程序，走知识付费"
+  },
+  "boraiks/circuitplan.com": {
+    "usage_zh": "适合电子爱好者和学生，把电路原理图拍照后按步骤在面包板上搭建实物。",
+    "inspiration_zh": "可接入电路识别模型做成拍照识图教学工具，面向创客教育机构收费。"
   }
 }
