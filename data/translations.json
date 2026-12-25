@@ -431,5 +431,13 @@
   "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.": "适用于 Linux、macOS 和 Windows 的 OpenAI Skydive (~14-17 MB) 的原生 Rust 替代品。 <6 毫秒捕获、即时接管、零遥测、DeepSeek/Ollama/任何型号 + MCP。",
   "Run macOS 27 on a Raspberry Pi 5. No virtual machine. Real GPU graphics with Metal, Wi-Fi, Safari and even Xcode.": "在 Raspberry Pi 5 上运行 macOS 27。无虚拟机。具有 Metal、Wi-Fi、Safari 甚至 Xcode 的真实 GPU 图形。",
   "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.": "适用于 Windows 和 Android 的您自己的语音 AI 助手，只需 0 美元。与它交谈，或者让 Pilot 为您使用您的电脑或手机。在任何有风险的事情之前先询问。免费 AI 密钥或完全离线。开源，基于斯坦福大学的 OpenJarvis 构建。",
-  "Snap your schematic. Build it on a breadboard, step by step.": "拍下你的原理图。一步步在面包板上构建它。"
+  "Snap your schematic. Build it on a breadboard, step by step.": "拍下你的原理图。一步步在面包板上构建它。",
+  "A stupidly fast language for building anything.": "一种用于构建任何东西的快速语言。",
+  "🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows & Web": "🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）|适用于 macOS、Windows 和 Web 的实时 3D 桌面 AI 宠物",
+  "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.": "与编码代理合作的软件团队的项目管理。板子在你的仓库中是 Markdown 的；人们使用 CLI 和网络板，代理使用 MCP。",
+  "Open-source AI screen recorder and Loom alternative for Mac, Windows and Linux. Record your screen and talk: AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.": "适用于 Mac、Windows 和 Linux 的开源 AI 屏幕录像机和 Loom 替代品。录制您的屏幕并讲话：Claude Code、Codex 和 Cursor 等 AI 代理可以获取文字记录、关键时刻和屏幕截图。",
+  "World Machine is a terrain generation tool used by environment artists and game studios, combining procedural erosion with a node-based workflow for building detailed landscapes on Windows.": "World Machine 是环境艺术家和游戏工作室使用的地形生成工具，它将程序侵蚀与基于节点的工作流程相结合，用于在 Windows 上构建详细的景观。",
+  "Screen recorder for Claude Code: record your screen, talk, and Claude reads what you said, clicked and showed. Record button, /record and /watch. Open source.": "Claude Code 屏幕录像机：录制您的屏幕、谈话，Claude 读取您所说、点击和显示的内容。录制按钮、/录制和/观看。开源。",
+  "Let Claude watch YouTube videos: /watch a YouTube video, Loom link or MP4 in Claude Code, Codex or Cursor and get answers with timestamps. Open source, no account.": "让 Claude 观看 YouTube 视频：/在 Claude Code、Codex 或 Cursor 中观看 YouTube 视频、Loom 链接或 MP4，并获得带有时间戳的答案。开源，无需账号。",
+  "Pomfort Silverstack is on-set data management software for DITs that copies, verifies, and organizes camera footage during film production.": "Pomfort Silverstack 是一款适用于 DIT 的现场数据管理软件，可在电影制作过程中复制、验证和组织摄像机镜头。"
 }
