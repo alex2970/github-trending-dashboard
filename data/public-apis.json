@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-25 16:44 CST",
+  "fetched_at": "2026-12-26 16:19 CST",
   "source": "https://raw.githubusercontent.com/public-apis/public-apis/master/README.md",
-  "count": 2802,
+  "count": 2824,
   "categories": [
     {
       "name": "Animals",
       "name_zh": "动物",
-      "count": 26
+      "count": 27
     },
     {
       "name": "Anime",
@@ -41,7 +41,7 @@
     {
       "name": "Business",
       "name_zh": "商业",
-      "count": 69
+      "count": 70
     },
     {
       "name": "Calendar",
@@ -61,7 +61,7 @@
     {
       "name": "Cryptocurrency",
       "name_zh": "加密货币",
-      "count": 127
+      "count": 132
     },
     {
       "name": "Currency Exchange",
@@ -76,7 +76,7 @@
     {
       "name": "Development",
       "name_zh": "开发",
-      "count": 281
+      "count": 282
     },
     {
       "name": "Dictionaries",
@@ -91,7 +91,7 @@
     {
       "name": "Email",
       "name_zh": "邮件",
-      "count": 57
+      "count": 58
     },
     {
       "name": "Entertainment",
@@ -111,17 +111,17 @@
     {
       "name": "Finance",
       "name_zh": "金融",
-      "count": 139
+      "count": 140
     },
     {
       "name": "Food & Drink",
       "name_zh": "美食饮品",
-      "count": 44
+      "count": 45
     },
     {
       "name": "Games & Comics",
       "name_zh": "游戏与漫画",
-      "count": 132
+      "count": 133
     },
     {
       "name": "Geocoding",
@@ -131,7 +131,7 @@
     {
       "name": "Government",
       "name_zh": "政府",
-      "count": 152
+      "count": 153
     },
     {
       "name": "Health",
@@ -161,7 +161,7 @@
     {
       "name": "Open Data",
       "name_zh": "开放数据",
-      "count": 120
+      "count": 122
     },
     {
       "name": "Open Source Projects",
@@ -196,7 +196,7 @@
     {
       "name": "Science & Math",
       "name_zh": "科学与数学",
-      "count": 65
+      "count": 66
     },
     {
       "name": "Security",
@@ -216,17 +216,17 @@
     {
       "name": "Sports & Fitness",
       "name_zh": "运动健身",
-      "count": 87
+      "count": 88
     },
     {
       "name": "Test Data",
       "name_zh": "测试数据",
-      "count": 40
+      "count": 41
     },
     {
       "name": "Text Analysis",
       "name_zh": "文本分析",
-      "count": 22
+      "count": 23
     },
     {
       "name": "Tracking",
@@ -236,7 +236,7 @@
     {
       "name": "Transportation",
       "name_zh": "交通",
-      "count": 112
+      "count": 113
     },
     {
       "name": "URL Shorteners",
@@ -251,12 +251,12 @@
     {
       "name": "Video",
       "name_zh": "视频",
-      "count": 68
+      "count": 69
     },
     {
       "name": "Weather",
       "name_zh": "天气",
-      "count": 51
+      "count": 52
     }
   ],
   "items": [
@@ -429,6 +429,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://petimportguide.com/api/"
+    },
+    {
+      "category": "Animals",
+      "category_zh": "动物",
+      "name": "Petlium",
+      "description": "Animal species, breeds, coat colors and scientific names in multiple languages",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://petlium.dev/docs/api"
     },
     {
       "category": "Animals",
@@ -2283,6 +2293,16 @@
     {
       "category": "Business",
       "category_zh": "商业",
+      "name": "Gainflow",
+      "description": "Company logos by domain with a publishable token and a configurable fallback",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://docs.gainflow.ai/guides/company-logo-api"
+    },
+    {
+      "category": "Business",
+      "category_zh": "商业",
       "name": "GlobalEntity",
       "description": "Official company data from 56 European business registers as normalized JSON",
       "auth": "apiKey",
@@ -3553,6 +3573,16 @@
     {
       "category": "Cryptocurrency",
       "category_zh": "加密货币",
+      "name": "Bitcoin Holding Difficulty",
+      "description": "Live 0-100 score of how hard it is to hold bitcoin, from 22 on-chain and market factors",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://hollandparkcap.com/holding-difficulty-index"
+    },
+    {
+      "category": "Cryptocurrency",
+      "category_zh": "加密货币",
       "name": "BitcoinYield",
       "description": "Live yields on BTC, ETH and stablecoins across DeFi and CeFi, with an A-D risk grade per offer",
       "auth": "No",
@@ -3599,6 +3629,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://www.bitmex.com/app/apiOverview"
+    },
+    {
+      "category": "Cryptocurrency",
+      "category_zh": "加密货币",
+      "name": "Bitpont Public Market Data",
+      "description": "DeFi lending reserves, yield maturities and perpetual markets across blockchains",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://www.bitpont.com/developers/free-access/"
     },
     {
       "category": "Cryptocurrency",
@@ -3719,6 +3759,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://www.bybit.com/docs/v5/introduction"
+    },
+    {
+      "category": "Cryptocurrency",
+      "category_zh": "加密货币",
+      "name": "CapTicker",
+      "description": "Crypto prices from 13 exchanges, why coins moved, whale positions, liquidation levels, ETF flows",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://capticker.com/developers"
     },
     {
       "category": "Cryptocurrency",
@@ -4503,6 +4553,16 @@
     {
       "category": "Cryptocurrency",
       "category_zh": "加密货币",
+      "name": "SleuthXBT",
+      "description": "Onchain answers in plain English: token safety, wallet funding trails, Hyperliquid positions",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://sleuthxbt.com/docs"
+    },
+    {
+      "category": "Cryptocurrency",
+      "category_zh": "加密货币",
       "name": "SoChain",
       "description": "Bitcoin, Litecoin, Dogecoin and Zcash addresses, transactions, blocks and fees",
       "auth": "No",
@@ -4589,6 +4649,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://app.theriver.markets/docs?s=public-apis"
+    },
+    {
+      "category": "Cryptocurrency",
+      "category_zh": "加密货币",
+      "name": "TraderMarketCap",
+      "description": "Prices, market caps and volume for 600+ coins, each market with its public source URL",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://tradermarketcap.com/api"
     },
     {
       "category": "Cryptocurrency",
@@ -5649,6 +5719,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://chartbytes.meridian-digital.pro"
+    },
+    {
+      "category": "Development",
+      "category_zh": "开发",
+      "name": "Chartsly",
+      "description": "Chart images and embeds from data, and images from templates with named layers",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://chartsly.com/docs"
     },
     {
       "category": "Development",
@@ -9263,6 +9343,16 @@
     {
       "category": "Email",
       "category_zh": "邮件",
+      "name": "Emailit",
+      "description": "EU-hosted transactional email API, inbound email, webhooks and DMARC (3,000 free/mo)",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Unknown",
+      "url": "https://emailit.com/docs/api-reference/"
+    },
+    {
+      "category": "Email",
+      "category_zh": "邮件",
       "name": "EVA",
       "description": "Validate email addresses",
       "auth": "No",
@@ -11353,6 +11443,16 @@
     {
       "category": "Finance",
       "category_zh": "金融",
+      "name": "Sheru Wealth",
+      "description": "Fundamentals, ratios, shareholding and filings for 2,650 NSE (India) companies as free JSON",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://www.sheruwealth.com/api-docs"
+    },
+    {
+      "category": "Finance",
+      "category_zh": "金融",
       "name": "SLDX",
       "description": "Brazilian B3 stock quotes, dividends, fundamentals, FIIs, investment funds and exchange rates",
       "auth": "apiKey",
@@ -11729,6 +11829,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://calorieninjas.com/api"
+    },
+    {
+      "category": "Food & Drink",
+      "category_zh": "美食饮品",
+      "name": "Cannonball",
+      "description": "Daily prices and history at 15 Australian and New Zealand supermarket, liquor and hardware chains",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://cannonballdata.com/docs"
     },
     {
       "category": "Food & Drink",
@@ -13199,6 +13309,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://serverroam.com/developers/api"
+    },
+    {
+      "category": "Games & Comics",
+      "category_zh": "游戏与漫画",
+      "name": "SlotAudit",
+      "description": "Slot RTP as studios state it, counted demo rounds, and the RTP licensed casinos state",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://slotaudit.com/data"
     },
     {
       "category": "Games & Comics",
@@ -15459,6 +15579,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://keyset.cloud/kurtaxe/api/"
+    },
+    {
+      "category": "Government",
+      "category_zh": "政府",
+      "name": "Label Clerk",
+      "description": "18 public U.S. FDA food ingredient and food-contact inventories with parsed GRAS response letters",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://labelclerk.com/docs/"
     },
     {
       "category": "Government",
@@ -19563,6 +19693,16 @@
     {
       "category": "Open Data",
       "category_zh": "开放数据",
+      "name": "North Korea Hub",
+      "description": "North Korea access rules by nationality, checked against official sources",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://northkoreahub.com/data/api/"
+    },
+    {
+      "category": "Open Data",
+      "category_zh": "开放数据",
       "name": "Onyx Bazaar",
       "description": "Free public leaderboard of x402 paid HTTP services indexed from Coinbase CDP discovery API",
       "auth": "No",
@@ -19639,6 +19779,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://panafricadata.com"
+    },
+    {
+      "category": "Open Data",
+      "category_zh": "开放数据",
+      "name": "ParcelPermit",
+      "description": "Public US municipal building permit lookups and filing histories across 20 major metros",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://parcelpermit.com/docs"
     },
     {
       "category": "Open Data",
@@ -21259,6 +21409,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://astroletra.com/datos/api/"
+    },
+    {
+      "category": "Science & Math",
+      "category_zh": "科学与数学",
+      "name": "AuroraOval",
+      "description": "Live NOAA SWPC solar wind, Kp index and aurora cloud-cover forecasts for 500+ viewing hubs",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://auroraoval.com/docs"
     },
     {
       "category": "Science & Math",
@@ -24123,6 +24283,16 @@
     {
       "category": "Sports & Fitness",
       "category_zh": "运动健身",
+      "name": "Fine Print NBA",
+      "description": "NBA injury impact: who plays more when a player is out, stats without a teammate, projected minutes",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://fineprintanalytics.com/api"
+    },
+    {
+      "category": "Sports & Fitness",
+      "category_zh": "运动健身",
       "name": "Fitbit",
       "description": "Fitbit Information",
       "auth": "OAuth",
@@ -24833,6 +25003,16 @@
     {
       "category": "Test Data",
       "category_zh": "测试数据",
+      "name": "FakeXLab",
+      "description": "Fictional identity and address records for testing",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://fakexlab.com/fake-data-api/"
+    },
+    {
+      "category": "Test Data",
+      "category_zh": "测试数据",
       "name": "flaky",
       "description": "Fake REST API with chaos controls: force any status code, add latency, or a failure rate",
       "auth": "No",
@@ -25289,6 +25469,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://libretranslate.com/docs"
+    },
+    {
+      "category": "Text Analysis",
+      "category_zh": "文本分析",
+      "name": "LocRank",
+      "description": "Check Chinese text for Mainland terms and simplified glyphs that read wrong in Taiwan",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Unknown",
+      "url": "https://locrank.com/api/"
     },
     {
       "category": "Text Analysis",
@@ -25869,6 +26059,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "http://api-docs.izi.travel/"
+    },
+    {
+      "category": "Transportation",
+      "category_zh": "交通",
+      "name": "Ktemia",
+      "description": "Flight, hotel and car rental prices from 100+ airlines and booking sites, with booking links",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://www.ktemia.com/docs/api/"
     },
     {
       "category": "Transportation",
@@ -27213,6 +27413,16 @@
     {
       "category": "Video",
       "category_zh": "视频",
+      "name": "filmstills",
+      "description": "Search real film stills by description, image or line of dialogue, and get clips of the shots",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://filmstills.io/docs/api"
+    },
+    {
+      "category": "Video",
+      "category_zh": "视频",
       "name": "Final Space",
       "description": "Final Space API",
       "auth": "No",
@@ -27839,6 +28049,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://www.aviationweather.gov/dataserver"
+    },
+    {
+      "category": "Weather",
+      "category_zh": "天气",
+      "name": "BaroWatch",
+      "description": "Barometric pressure-drop velocity forecasts (96-hour) for migraine risk and fishing outlooks",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://barowatch.com/docs"
     },
     {
       "category": "Weather",
