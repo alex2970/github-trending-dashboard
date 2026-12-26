@@ -1106,5 +1106,17 @@
   "boraiks/circuitplan.com": {
     "usage_zh": "适合电子爱好者和学生，把电路原理图拍照后按步骤在面包板上搭建实物。",
     "inspiration_zh": "可接入电路识别模型做成拍照识图教学工具，面向创客教育机构收费。"
+  },
+  "anomalyco/blood": {
+    "usage_zh": "适合用带精化类型的系统语言写编译器、CLI 或底层工具的程序员。",
+    "inspiration_zh": "借鉴精化类型，给 DSL 或脚本语言加编译期约束，做成付费工具。"
+  },
+  "galinabell/world-machine": {
+    "usage_zh": "适合游戏开发者与环境艺术家，用节点流程配合程序侵蚀快速生成真实感地形。",
+    "inspiration_zh": "可做在线地形生成服务或卖节点资产包，面向独立游戏团队按素材收费。"
+  },
+  "Danicet1993/pomfort-silverstack": {
+    "usage_zh": "适合剧组 DIT 在拍摄现场用它整理、校验和备份各机位的素材。",
+    "inspiration_zh": "可借鉴其校验备份思路，给个人做一条素材拷贝核验的自动化小工具。"
   }
 }
