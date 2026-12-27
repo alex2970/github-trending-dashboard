@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-26 16:19 CST",
+  "fetched_at": "2026-12-27 16:24 CST",
   "source": "https://raw.githubusercontent.com/public-apis/public-apis/master/README.md",
-  "count": 2824,
+  "count": 2859,
   "categories": [
     {
       "name": "Animals",
       "name_zh": "动物",
-      "count": 27
+      "count": 28
     },
     {
       "name": "Anime",
@@ -26,12 +26,12 @@
     {
       "name": "Authentication & Authorization",
       "name_zh": "认证与授权",
-      "count": 8
+      "count": 9
     },
     {
       "name": "Blockchain",
       "name_zh": "区块链",
-      "count": 23
+      "count": 25
     },
     {
       "name": "Books",
@@ -46,7 +46,7 @@
     {
       "name": "Calendar",
       "name_zh": "日历",
-      "count": 37
+      "count": 38
     },
     {
       "name": "Cloud Storage & File Sharing",
@@ -61,7 +61,7 @@
     {
       "name": "Cryptocurrency",
       "name_zh": "加密货币",
-      "count": 132
+      "count": 135
     },
     {
       "name": "Currency Exchange",
@@ -76,7 +76,7 @@
     {
       "name": "Development",
       "name_zh": "开发",
-      "count": 282
+      "count": 286
     },
     {
       "name": "Dictionaries",
@@ -91,7 +91,7 @@
     {
       "name": "Email",
       "name_zh": "邮件",
-      "count": 58
+      "count": 59
     },
     {
       "name": "Entertainment",
@@ -111,7 +111,7 @@
     {
       "name": "Finance",
       "name_zh": "金融",
-      "count": 140
+      "count": 143
     },
     {
       "name": "Food & Drink",
@@ -126,27 +126,27 @@
     {
       "name": "Geocoding",
       "name_zh": "地理编码",
-      "count": 132
+      "count": 134
     },
     {
       "name": "Government",
       "name_zh": "政府",
-      "count": 153
+      "count": 154
     },
     {
       "name": "Health",
       "name_zh": "健康",
-      "count": 60
+      "count": 61
     },
     {
       "name": "Jobs",
       "name_zh": "招聘",
-      "count": 52
+      "count": 53
     },
     {
       "name": "Machine Learning",
       "name_zh": "机器学习",
-      "count": 76
+      "count": 78
     },
     {
       "name": "Music",
@@ -161,7 +161,7 @@
     {
       "name": "Open Data",
       "name_zh": "开放数据",
-      "count": 122
+      "count": 124
     },
     {
       "name": "Open Source Projects",
@@ -176,7 +176,7 @@
     {
       "name": "Personality",
       "name_zh": "性格",
-      "count": 30
+      "count": 31
     },
     {
       "name": "Phone",
@@ -196,7 +196,7 @@
     {
       "name": "Science & Math",
       "name_zh": "科学与数学",
-      "count": 66
+      "count": 69
     },
     {
       "name": "Security",
@@ -206,7 +206,7 @@
     {
       "name": "Shopping",
       "name_zh": "购物",
-      "count": 46
+      "count": 48
     },
     {
       "name": "Social",
@@ -216,7 +216,7 @@
     {
       "name": "Sports & Fitness",
       "name_zh": "运动健身",
-      "count": 88
+      "count": 91
     },
     {
       "name": "Test Data",
@@ -236,7 +236,7 @@
     {
       "name": "Transportation",
       "name_zh": "交通",
-      "count": 113
+      "count": 114
     },
     {
       "name": "URL Shorteners",
@@ -389,6 +389,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://http.dog/"
+    },
+    {
+      "category": "Animals",
+      "category_zh": "动物",
+      "name": "Iiinu Dog Breeds",
+      "description": "Data on 1,000+ dog breeds in English and Japanese, via GraphQL",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://github.com/doocts/iiinu-dog-breeds-api/blob/main/docs/api.md"
     },
     {
       "category": "Animals",
@@ -1413,6 +1423,16 @@
     {
       "category": "Authentication & Authorization",
       "category_zh": "认证与授权",
+      "name": "Studid",
+      "description": "Verify students and staff through their university login (SAML/eduGAIN), no account needed",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://studid.io/docs"
+    },
+    {
+      "category": "Authentication & Authorization",
+      "category_zh": "认证与授权",
       "name": "Stytch",
       "description": "User infrastructure for modern applications",
       "auth": "apiKey",
@@ -1439,6 +1459,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://graphql.bitquery.io/ide"
+    },
+    {
+      "category": "Blockchain",
+      "category_zh": "区块链",
+      "name": "Bitview",
+      "description": "Bitcoin on-chain metrics, blocks, mempool, fees and mining",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://bitview.space/api/"
     },
     {
       "category": "Blockchain",
@@ -1659,6 +1689,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://docs.watchdata.io"
+    },
+    {
+      "category": "Blockchain",
+      "category_zh": "区块链",
+      "name": "ZecBlock",
+      "description": "Zcash blocks, transactions, addresses, mempool and shielded pool balances",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://zecblock.com/docs"
     },
     {
       "category": "Books",
@@ -2956,8 +2996,8 @@
       "name": "Hebrew Calendar",
       "description": "Convert between Gregorian and Hebrew, fetch Shabbat and Holiday times, etc",
       "auth": "No",
-      "https": "No",
-      "cors": "Unknown",
+      "https": "Yes",
+      "cors": "Yes",
       "url": "https://www.hebcal.com/home/developer-apis"
     },
     {
@@ -2999,6 +3039,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://www.intellibookai.com/docs"
+    },
+    {
+      "category": "Calendar",
+      "category_zh": "日历",
+      "name": "k7labs Date Maths",
+      "description": "ISO week numbers, business days that skip public holidays, and holiday lists",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://k7labs.dev/dates/"
     },
     {
       "category": "Calendar",
@@ -3733,6 +3783,16 @@
     {
       "category": "Cryptocurrency",
       "category_zh": "加密货币",
+      "name": "BTCMox",
+      "description": "Bitcoin fee estimates, order book slippage and perpetual funding calculations",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://www.btcmox.com/api-documentation/#public-research-api"
+    },
+    {
+      "category": "Cryptocurrency",
+      "category_zh": "加密货币",
       "name": "btcnode.uk",
       "description": "Bitcoin blockchain data, fees, mempool, SEC insider trades, Reddit sentiment. x402 micropayments for paid endpoints.",
       "auth": "No",
@@ -4019,6 +4079,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://cryptocycleindex.com/data/"
+    },
+    {
+      "category": "Cryptocurrency",
+      "category_zh": "加密货币",
+      "name": "Crypto Papi",
+      "description": "Crypto prices since 2011 in 170+ fiat currencies at central-bank rates, with OHLCV and conversion",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://cryptopapi.dev/en/docs"
     },
     {
       "category": "Cryptocurrency",
@@ -4599,6 +4669,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://sololuck.io/api"
+    },
+    {
+      "category": "Cryptocurrency",
+      "category_zh": "加密货币",
+      "name": "SomeNano",
+      "description": "Free public Nano (XNO) node RPC: account balances, history, blocks and network status",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://node.somenano.com"
     },
     {
       "category": "Cryptocurrency",
@@ -6089,6 +6169,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://bettip.co.za/fair-draw/api/"
+    },
+    {
+      "category": "Development",
+      "category_zh": "开发",
+      "name": "Fileion",
+      "description": "Software versions, official download sources and SHA-256 hashes, plus free tools, Q&A and articles",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://developers.fileion.com/api"
     },
     {
       "category": "Development",
@@ -7993,6 +8083,16 @@
     {
       "category": "Development",
       "category_zh": "开发",
+      "name": "uaid",
+      "description": "Browser, system, device or crawler from a user agent, and whether a crawler is genuine",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://ua.tn3w.dev/docs"
+    },
+    {
+      "category": "Development",
+      "category_zh": "开发",
       "name": "unfurlr",
       "description": "Link-preview metadata for any URL: title, Open Graph, Twitter tags, favicon, oEmbed",
       "auth": "apiKey",
@@ -8073,6 +8173,16 @@
     {
       "category": "Development",
       "category_zh": "开发",
+      "name": "Web checks",
+      "description": "Free website checks: AI visibility, security, accessibility, design and speed, with fix guides",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://webchecks.app/integrations/api"
+    },
+    {
+      "category": "Development",
+      "category_zh": "开发",
       "name": "Web Metadata & Contact Extractor",
       "description": "Extract SEO metadata, contact emails, social links, and tech stack (<200ms)",
       "auth": "apiKey",
@@ -8129,6 +8239,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://whatsdownnow.com/developers"
+    },
+    {
+      "category": "Development",
+      "category_zh": "开发",
+      "name": "Wuqiongzhiwai llms.txt Validator",
+      "description": "Validate llms.txt drafts, detect soft-404 and missing files",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Unknown",
+      "url": "https://gate.wuqiongzhiwai.com/llms-check"
     },
     {
       "category": "Development",
@@ -9299,6 +9419,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://email-spam-tester.com/api-docs/"
+    },
+    {
+      "category": "Email",
+      "category_zh": "邮件",
+      "name": "EmailDomainCheck",
+      "description": "Disposable email domain check against four open blocklists, domain only",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://emaildomaincheck.com/email-api"
     },
     {
       "category": "Email",
@@ -10713,6 +10843,16 @@
     {
       "category": "Finance",
       "category_zh": "金融",
+      "name": "Divr",
+      "description": "Dividends, dividend calendar and prices of listed companies in Spain, US, UK and the euro zone",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://api.divr.es/docs"
+    },
+    {
+      "category": "Finance",
+      "category_zh": "金融",
       "name": "Drillr",
       "description": "Fundamentals, filings, earnings, ownership and events for US, China and Japan equities",
       "auth": "apiKey",
@@ -10939,6 +11079,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://fxnewsbias.com/developers"
+    },
+    {
+      "category": "Finance",
+      "category_zh": "金融",
+      "name": "GoldPrice Earth",
+      "description": "Live gold price in 199 countries with import duty, VAT and dealer premium",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://goldprice.earth/api"
     },
     {
       "category": "Finance",
@@ -11369,6 +11519,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://portfoliooptimizer.io/"
+    },
+    {
+      "category": "Finance",
+      "category_zh": "金融",
+      "name": "PSX Lens",
+      "description": "Pakistan Stock Exchange quotes, dividends, financials and company announcements",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://api.psxlens.com/docs"
     },
     {
       "category": "Finance",
@@ -14263,6 +14423,16 @@
     {
       "category": "Geocoding",
       "category_zh": "地理编码",
+      "name": "iplore",
+      "description": "IP location, network, VPN, proxy, Tor and risk, plus domains, companies and reverse DNS",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://ip.tn3w.dev/docs"
+    },
+    {
+      "category": "Geocoding",
+      "category_zh": "地理编码",
       "name": "IPSnapshot",
       "description": "IP geolocation, ASN and ISP, plus VPN, datacenter and Tor detection for IPv4 and IPv6",
       "auth": "No",
@@ -14529,6 +14699,16 @@
       "https": "No",
       "cors": "Unknown",
       "url": "http://wiki.openstreetmap.org/wiki/API"
+    },
+    {
+      "category": "Geocoding",
+      "category_zh": "地理编码",
+      "name": "OpenTopography Catalog",
+      "description": "Find lidar point clouds and raster elevation datasets within a geographic bounding box",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://portal.opentopography.org/apidocs/"
     },
     {
       "category": "Geocoding",
@@ -15569,6 +15749,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://data.ibb.gov.tr"
+    },
+    {
+      "category": "Government",
+      "category_zh": "政府",
+      "name": "Koubo Radar",
+      "description": "Japanese municipal public procurement notices (open sample, no key)",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://koubo-radar-ivory.vercel.app/agents/"
     },
     {
       "category": "Government",
@@ -17033,6 +17223,16 @@
     {
       "category": "Health",
       "category_zh": "健康",
+      "name": "VerifiedDose",
+      "description": "US GLP-1 telehealth prices, each with the date we read it on the provider's own page",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://verifieddose.com/data/"
+    },
+    {
+      "category": "Health",
+      "category_zh": "健康",
       "name": "WIMSTA Formula Registry",
       "description": "Source-verified body-composition and energy formulas (BMI, body fat, BMR) as JSON",
       "auth": "No",
@@ -17159,6 +17359,16 @@
       "https": "Yes",
       "cors": "No",
       "url": "https://dabloons.net/llms.txt"
+    },
+    {
+      "category": "Jobs",
+      "category_zh": "招聘",
+      "name": "DealMahal",
+      "description": "Who is hiring and what jobs pay, from employers' own job boards; free MCP server",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://dealmahal.com/api"
     },
     {
       "category": "Jobs",
@@ -17569,6 +17779,16 @@
       "https": "Yes",
       "cors": "No",
       "url": "https://adapterspot.com/en/api/"
+    },
+    {
+      "category": "Machine Learning",
+      "category_zh": "机器学习",
+      "name": "Agnost AI",
+      "description": "Capture AI agent conversations and traces, then query evals, datasets, experiments and tool errors",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://docs.agnost.ai/developer-resources"
     },
     {
       "category": "Machine Learning",
@@ -18009,6 +18229,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://bytebrujo.github.io/modelfax/"
+    },
+    {
+      "category": "Machine Learning",
+      "category_zh": "机器学习",
+      "name": "Moderator Labs",
+      "description": "Says if anyone in a real or AI-generated photo looks under 18, with an age per face; free tier",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://moderatorlabs.com/docs"
     },
     {
       "category": "Machine Learning",
@@ -19253,6 +19483,16 @@
     {
       "category": "Open Data",
       "category_zh": "开放数据",
+      "name": "Cellect Data",
+      "description": "US municipal property tax rates, rents, building permits and zoning limits from public records",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://www.cellect.ai/data/api"
+    },
+    {
+      "category": "Open Data",
+      "category_zh": "开放数据",
       "name": "CityAlert",
       "description": "Live public-safety incidents: crime, fire, disaster, weather and news from 650+ official feeds",
       "auth": "No",
@@ -19539,6 +19779,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://kvartiry-phuket.com/otkrytye-dannye/#english"
+    },
+    {
+      "category": "Open Data",
+      "category_zh": "开放数据",
+      "name": "La Grande Carte",
+      "description": "French cadastral parcels and communes: property sales, energy ratings, natural risks, census data",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://lagrandecarte.fr/api-doc"
     },
     {
       "category": "Open Data",
@@ -20603,6 +20853,16 @@
     {
       "category": "Personality",
       "category_zh": "性格",
+      "name": "Presagiora",
+      "description": "Astrology: natal charts, transits, solar returns and synastry, readings in English and Spanish",
+      "auth": "X-Mashape-Key",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://www.presagiora.com/en/developers"
+    },
+    {
+      "category": "Personality",
+      "category_zh": "性格",
       "name": "Programming Quotes",
       "description": "Programming Quotes API for open source projects",
       "auth": "No",
@@ -21523,12 +21783,32 @@
     {
       "category": "Science & Math",
       "category_zh": "科学与数学",
+      "name": "FeuTex",
+      "description": "Convert units of measurement and look up supported conversion pairs",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://feutex.com/developers/api-reference/"
+    },
+    {
+      "category": "Science & Math",
+      "category_zh": "科学与数学",
       "name": "GBIF",
       "description": "Global Biodiversity Information Facility",
       "auth": "No",
       "https": "Yes",
       "cors": "Yes",
       "url": "https://www.gbif.org/developer/summary"
+    },
+    {
+      "category": "Science & Math",
+      "category_zh": "科学与数学",
+      "name": "Harvard Dataverse",
+      "description": "Search public research datasets, files and collections in Harvard Dataverse",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://guides.dataverse.org/en/latest/api/search.html"
     },
     {
       "category": "Science & Math",
@@ -21819,6 +22099,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://orbitalwiki.com/developers"
+    },
+    {
+      "category": "Science & Math",
+      "category_zh": "科学与数学",
+      "name": "Paleobiology Database",
+      "description": "Search fossil occurrences, collections and taxonomic records by location and geological age",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://paleobiodb.org/data1.2/"
     },
     {
       "category": "Science & Math",
@@ -22843,6 +23133,16 @@
     {
       "category": "Shopping",
       "category_zh": "购物",
+      "name": "Arkhas Feen",
+      "description": "Egyptian electronics and appliance prices across 100+ stores, cheapest store first, dated",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://arkhasfeen.com/api/v1/openapi.json"
+    },
+    {
+      "category": "Shopping",
+      "category_zh": "购物",
       "name": "Barcode Lookup",
       "description": "Product name, brand, ingredients, Nutri-Score and nutrition for 4.3M EAN, UPC and GTIN barcodes",
       "auth": "apiKey",
@@ -22899,6 +23199,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://checkedpromo.com/feed/"
+    },
+    {
+      "category": "Shopping",
+      "category_zh": "购物",
+      "name": "Commercelogica",
+      "description": "E-commerce software plans, prices and US marketplace seller fees",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://commercelogica.com/api/"
     },
     {
       "category": "Shopping",
@@ -24033,6 +24343,16 @@
     {
       "category": "Sports & Fitness",
       "category_zh": "运动健身",
+      "name": "1club",
+      "description": "Search sports clubs, gyms and studios, and find bookable court times with exact prices",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://docs.1club.ai/api-reference/marketplace-api"
+    },
+    {
+      "category": "Sports & Fitness",
+      "category_zh": "运动健身",
       "name": "5DollarFootball",
       "description": "Football fixtures, results, standings and historical odds with corner and card lines",
       "auth": "apiKey",
@@ -24209,6 +24529,16 @@
       "https": "Yes",
       "cors": "Unknown",
       "url": "https://collegefootballdata.com"
+    },
+    {
+      "category": "Sports & Fitness",
+      "category_zh": "运动健身",
+      "name": "CrossFit Results",
+      "description": "CrossFit Open since 2011, the Games, athlete careers, workout scores and affiliate gyms",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://crossfitapi.com/docs"
     },
     {
       "category": "Sports & Fitness",
@@ -24519,6 +24849,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://oddsbench.xyz/api/"
+    },
+    {
+      "category": "Sports & Fitness",
+      "category_zh": "运动健身",
+      "name": "OddsGrid",
+      "description": "Football odds, live and pre-match, with closing prices, history and match stats",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://oddsgrid.dev/docs/"
     },
     {
       "category": "Sports & Fitness",
@@ -26159,6 +26499,16 @@
       "https": "Yes",
       "cors": "Yes",
       "url": "https://openvan.camp/docs"
+    },
+    {
+      "category": "Transportation",
+      "category_zh": "交通",
+      "name": "PlaneTrack",
+      "description": "Live and historical aircraft positions, flight history and US flight status from ADS-B and FAA data",
+      "auth": "apiKey",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://planetrack.ai/docs.html"
     },
     {
       "category": "Transportation",
