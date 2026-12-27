@@ -1118,5 +1118,13 @@
   "Danicet1993/pomfort-silverstack": {
     "usage_zh": "适合剧组 DIT 在拍摄现场用它整理、校验和备份各机位的素材。",
     "inspiration_zh": "可借鉴其校验备份思路，给个人做一条素材拷贝核验的自动化小工具。"
+  },
+  "jonathanmuller/NoModem": {
+    "usage_zh": "ESP32 无 SIM 卡直连网络收发数据，适合低成本远程监控原型。",
+    "inspiration_zh": "自制仅接收基站扫描盒，绘制 LTE 信号地图或做免卡传感节点。"
+  },
+  "tamnd/math3-handbook": {
+    "usage_zh": "适合自学者系统学数学，从算数到前沿研究，含完整证明和练习解答。",
+    "inspiration_zh": "可做 Lean 验证的证明题练习平台，服务考研自学者。"
   }
 }
