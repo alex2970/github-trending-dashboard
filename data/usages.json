@@ -1126,5 +1126,21 @@
   "tamnd/math3-handbook": {
     "usage_zh": "适合自学者系统学数学，从算数到前沿研究，含完整证明和练习解答。",
     "inspiration_zh": "可做 Lean 验证的证明题练习平台，服务考研自学者。"
+  },
+  "grigorydesai328/goodhertz-wow-control": {
+    "usage_zh": "为 Windows 音频制作与混音添加磁带哇音颤振效果。",
+    "inspiration_zh": "借鉴其 Rust 插件架构开发复古磁带音效工具，淘宝闲鱼售卖。"
+  },
+  "NVlabs/nanolize": {
+    "usage_zh": "把代码运行过程转成视频，适合开发者和技术博主做编程演示内容",
+    "inspiration_zh": "给编程课程批量生成代码讲解视频，做成教程账号涨粉变现"
+  },
+  "fangt74/vmix": {
+    "usage_zh": "适合广播和活动制作团队在 Windows 上做多机位直播切换与推流。",
+    "inspiration_zh": "可给婚庆、展会团队搭低成本多机位导播台，按场次收费做直播服务。"
+  },
+  "franciscoonline6/hashicorp-vault": {
+    "usage_zh": "适合安全与平台工程团队在 Windows 桌面集中管理密钥与敏感凭证",
+    "inspiration_zh": "可借鉴其思路为中小团队做一款桌面端动态密钥分发与审计小工具"
   }
 }
