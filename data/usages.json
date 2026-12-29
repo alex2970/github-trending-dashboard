@@ -1142,5 +1142,29 @@
   "franciscoonline6/hashicorp-vault": {
     "usage_zh": "适合安全与平台工程团队在 Windows 桌面集中管理密钥与敏感凭证",
     "inspiration_zh": "可借鉴其思路为中小团队做一款桌面端动态密钥分发与审计小工具"
+  },
+  "GreyBuildStone693/kile": {
+    "usage_zh": "Windows 上写 LaTeX 论文，实时预览 PDF。",
+    "inspiration_zh": "可借鉴做带实时预览的轻量 Markdown 写作工具。"
+  },
+  "devsmallbuild/notch": {
+    "usage_zh": "在笔记本刘海区显示音乐通知等实时状态，把顶部变成活动中心。",
+    "inspiration_zh": "借鉴刘海交互，给 Windows 工具加顶部小组件，做成付费美化软件。"
+  },
+  "cjia703/napa": {
+    "usage_zh": "适合家庭藏酒客和小酒庄在 Windows 上记录藏酒与品鉴笔记。",
+    "inspiration_zh": "可仿照它做个收藏品库存管理小工具，面向收藏圈收费。"
+  },
+  "tiwariphilip52/sidefx-houdini-education": {
+    "usage_zh": "适合学 3D 特效动画的师生，在 Windows 练节点建模与模拟。",
+    "inspiration_zh": "可做 Houdini 中文入门教程或付费网课，面向影视特效学员。"
+  },
+  "craftkernelsouth/hopper-disassembler": {
+    "usage_zh": "适合安全研究人员和逆向工程初学者，用于分析二进制文件、调试汇编代码",
+    "inspiration_zh": "可基于它做二进制漏洞分析服务或逆向辅助插件，接安全审计的活"
+  },
+  "Hidayat-claudia/teleport": {
+    "usage_zh": "适合大量服务器的运维团队，用证书管控 SSH 并审计会话。",
+    "inspiration_zh": "可自建跳板机替代裸 SSH 端口，作带审计的内网统一运维入口。"
   }
 }
