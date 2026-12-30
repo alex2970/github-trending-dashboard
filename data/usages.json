@@ -1166,5 +1166,29 @@
   "Hidayat-claudia/teleport": {
     "usage_zh": "适合大量服务器的运维团队，用证书管控 SSH 并审计会话。",
     "inspiration_zh": "可自建跳板机替代裸 SSH 端口，作带审计的内网统一运维入口。"
+  },
+  "fursonek/smooth": {
+    "usage_zh": "想让 Win11 任务栏更顺手的用户：替换系统栏、快速启动、切窗口。",
+    "inspiration_zh": "可仿此用 Rust 开发自定义桌面面板或切窗工具，作付费美化插件卖。"
+  },
+  "ConnorAILaurent/PawMuse": {
+    "usage_zh": "macOS/Windows 键鼠同步桌宠 40 款，附轻记便签",
+    "inspiration_zh": "借鉴活体桌宠与悬浮坞交互，做 AI 陪伴提醒工具或付费桌宠模板"
+  },
+  "doganlei76/ventuz": {
+    "usage_zh": "适合广电包装和活动视觉团队，用节点拖拽快速搭交互式3D直播图形。",
+    "inspiration_zh": "可模仿节点式合成思路，做一款轻量的直播字幕与图形编排小工具。"
+  },
+  "codeWithNitish01/OpenUltron": {
+    "usage_zh": "想在 Windows 或安卓上离线零成本语音操控设备的个人用户。",
+    "inspiration_zh": "可为老人残障者做语音管家，用 Pilot 代订餐缴费并托管收费。"
+  },
+  "clipy-recorder/claude-watch-video": {
+    "usage_zh": "在 Claude Code 等 AI 编程工具里看视频，回答带时间戳",
+    "inspiration_zh": "命令行视频摘要助手，按时间戳总结录像和教程要点"
+  },
+  "Hillblackide95/the-pixel-farm-pftrack": {
+    "usage_zh": "适合影视特效与三维合成人员，用于实景拍摄的镜头反求与摄像机跟踪。",
+    "inspiration_zh": "为短片团队做自动镜头跟踪工具，接 MatchMove 外包。"
   }
 }
