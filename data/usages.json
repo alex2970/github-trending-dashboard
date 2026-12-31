@@ -1190,5 +1190,13 @@
   "Hillblackide95/the-pixel-farm-pftrack": {
     "usage_zh": "适合影视特效与三维合成人员，用于实景拍摄的镜头反求与摄像机跟踪。",
     "inspiration_zh": "为短片团队做自动镜头跟踪工具，接 MatchMove 外包。"
+  },
+  "ikennamitchell1709/lightwright": {
+    "usage_zh": "剧场与舞台灯光设计师用它管理灯具表、灯位文书和数据交换",
+    "inspiration_zh": "做个国产剧场灯光文书工具，导出 Excel/PDF 灯具表卖给剧团"
+  },
+  "antonaraujo28/gap": {
+    "usage_zh": "适合 Windows 上维护 Rust/Cargo 项目的开发者",
+    "inspiration_zh": "借鉴其 diff 思路，做跨平台依赖审计工具，主打企业供应链安全"
   }
 }
