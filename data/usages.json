@@ -1198,5 +1198,41 @@
   "antonaraujo28/gap": {
     "usage_zh": "适合 Windows 上维护 Rust/Cargo 项目的开发者",
     "inspiration_zh": "借鉴其 diff 思路，做跨平台依赖审计工具，主打企业供应链安全"
+  },
+  "AffPapa/Kaban": {
+    "usage_zh": "适合 Mac 多账号办公者，每窗口独立 cookie、代理、密码。",
+    "inspiration_zh": "借鉴每窗口独立配置思路，做多账号切换工具或卖隔离浏览器。"
+  },
+  "SethiRachel/obsidian-onyx": {
+    "usage_zh": "Windows 上用 Obsidian 记笔记、需反向链接的用户。",
+    "inspiration_zh": "借鉴本地优先思路，做离线 Markdown 双链笔记工具。"
+  },
+  "Panniantong/Agent-Reach": {
+    "usage_zh": "给 AI 助手接全网信息源，适合行情监控、竞品跟踪的个人开发者",
+    "inspiration_zh": "零 API 费抓多平台内容，做每日热门日报或行业选题监控"
+  },
+  "vixhal-baraiya/microgpt-blood": {
+    "usage_zh": "用 Blood 零依赖实现 GPT 训练推理，从零理解大模型原理。",
+    "inspiration_zh": "可仿做一个无依赖单文件迷你 GPT 教学工具或端侧生成小玩具。"
+  },
+  "nunesrodrigo572/instructor-ai": {
+    "usage_zh": "面向培训师与教育者，在 Windows 单仪表板建课程与测验。",
+    "inspiration_zh": "借鉴思路做企业内训 AI 课件生成器，自动出大纲题库并订阅收费。"
+  },
+  "yahorbarkouski/bodylang": {
+    "usage_zh": "用 3D 模型逐分钟演示饮食行为对身体的生理变化",
+    "inspiration_zh": "可做健康科普展示或健身饮食教练应用，接入 GPT 问答"
+  },
+  "clipy-recorder/claude-code-screen-recorder": {
+    "usage_zh": "开发者录屏讲解问题报 bug，AI 能读取语音、点击和屏幕内容。",
+    "inspiration_zh": "可做客服远程指导或教学演示，AI 据录屏语音整理操作与问题清单。"
+  },
+  "firehillsnow/strongdm": {
+    "usage_zh": "适合运维和安全团队统一管理数据库与服务器访问权限，凭据集中托管不外发。",
+    "inspiration_zh": "可借鉴其中央代理思路，做个内网数据库审计与临时授权的小工具。"
+  },
+  "dedimendoza/nsa-ghidra": {
+    "usage_zh": "适合在 Windows 上反汇编恶意样本、审计闭源二进制。",
+    "inspiration_zh": "基于 Ghidra 做恶意样本自动分析或批量提取固件敏感信息。"
   }
 }
