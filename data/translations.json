@@ -503,5 +503,10 @@
   "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.": "用于移动和 Apple 开发的开源执行结构：Linux x86sim/KVM/Android、出站 Mac/设备网格、策略路由、.simtrace/.simstate 和视觉扫描。",
   "Connect AI assistants to ClickUp and call API operations through a local MCP server.": "将AI助手连接到ClickUp并通过本地MCP服务器调用API操作。",
   "Videocopilot Orb is a particle and 3D scene tool for After Effects that builds animated motion graphics elements directly inside compositions.": "Videocopilot Orb 是 After Effects 的粒子和 3D 场景工具，可直接在合成内构建动画运动图形元素。",
-  "For developers using AI coding agents, Cursor Rules is the rules file collection that encodes project conventions and constraints for consistent agent output.": "对于使用 AI 编码代理的开发人员来说，游标规则是规则文件集合，它对项目约定和约束进行编码，以实现一致的代理输出。"
+  "For developers using AI coding agents, Cursor Rules is the rules file collection that encodes project conventions and constraints for consistent agent output.": "对于使用 AI 编码代理的开发人员来说，游标规则是规则文件集合，它对项目约定和约束进行编码，以实现一致的代理输出。",
+  "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.": "Microsoft PowerToys 的轻量级、直接替代品，用 Rust 编写：一个小进程中的 42 个 Windows 实用程序。",
+  "Know why your code is slow, and whether your fix worked. Performance analysis for developers and AI agents.": "了解您的代码为何缓慢以及您的修复是否有效。开发人员和人工智能代理的性能分析。",
+  "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. Reuse your coding agent subscription or connect live voice and vision models.": "适用于 Linux、macOS 和 Windows 的 OpenAI Skydive (<= 25 MiB) 的本机 Rust 替代品。重复使用您的编码代理订阅或连接实时语音和视觉模型。",
+  "An OS for your agents. Pretty sloppy. Early alpha. Be careful.": "适合您的代理的操作系统。相当马虎。早期阿尔法。当心。",
+  "AI learning roadmap with 76,767 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.": "AI 学习路线图包含 76 项技能的 76,767 个资源。探索人工智能代理、本地法学硕士、机器学习和生成人工智能。"
 }
