@@ -1234,5 +1234,17 @@
   "dedimendoza/nsa-ghidra": {
     "usage_zh": "适合在 Windows 上反汇编恶意样本、审计闭源二进制。",
     "inspiration_zh": "基于 Ghidra 做恶意样本自动分析或批量提取固件敏感信息。"
+  },
+  "SenmuuuuW/dsh-Grind": {
+    "usage_zh": "适合备考 DSH 的德语学习者，圈住没懂的白板内容直接问 AI 导师。",
+    "inspiration_zh": "可仿照它给网课笔记做圈选答疑插件，圈住难点即可追问讲解。"
+  },
+  "Lakebirdwest8184/redgiant-vfx-spot-clone-tracker": {
+    "usage_zh": "适合 Windows 上的 VFX 剪辑师逐帧去除画面污点瑕疵。",
+    "inspiration_zh": "可仿其思路用 Rust 做逐帧跟踪克隆的图片去瑕小工具接外包活。"
+  },
+  "rainlogicapi/videocopilot-orb": {
+    "usage_zh": "适合 AE 动效设计师，在合成内直接做粒子与 3D 球体运动图形。",
+    "inspiration_zh": "可做插件使用教程或预设合集，卖给短视频与片头包装制作者。"
   }
 }
